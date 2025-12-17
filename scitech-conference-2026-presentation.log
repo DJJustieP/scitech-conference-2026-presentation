@@ -1,0 +1,3593 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (MiKTeX 24.4) (preloaded format=pdflatex 2024.11.18)  17 DEC 2025 15:15
+entering extended mode
+ restricted \write18 enabled.
+ %&-line parsing enabled.
+**./scitech-conference-2026-presentation.tex
+(scitech-conference-2026-presentation.tex
+LaTeX2e <2024-06-01> patch level 2
+L3 programming layer <2024-09-10>
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamer.cls
+Document Class: beamer 2024/01/06 v3.71 A class for typesetting presentations
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasemodes.
+sty
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolbox.sty
+Package: etoolbox 2020/10/05 v2.5k e-TeX tools for LaTeX (JAW)
+\etb@tempcnta=\count194
+)
+\beamer@tempbox=\box52
+\beamer@tempcount=\count195
+\c@beamerpauses=\count196
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasedecode
+.sty
+\beamer@slideinframe=\count197
+\beamer@minimum=\count198
+\beamer@decode@box=\box53
+)
+\beamer@commentbox=\box54
+\beamer@modecount=\count199
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty
+Package: iftex 2022/02/03 v1.0f TeX engine tests
+)
+\headdp=\dimen141
+\footheight=\dimen142
+\sidebarheight=\dimen143
+\beamer@tempdim=\dimen144
+\beamer@finalheight=\dimen145
+\beamer@animht=\dimen146
+\beamer@animdp=\dimen147
+\beamer@animwd=\dimen148
+\beamer@leftmargin=\dimen149
+\beamer@rightmargin=\dimen150
+\beamer@leftsidebar=\dimen151
+\beamer@rightsidebar=\dimen152
+\beamer@boxsize=\dimen153
+\beamer@vboxoffset=\dimen154
+\beamer@descdefault=\dimen155
+\beamer@descriptionwidth=\dimen156
+\beamer@lastskip=\skip49
+\beamer@areabox=\box55
+\beamer@animcurrent=\box56
+\beamer@animshowbox=\box57
+\beamer@sectionbox=\box58
+\beamer@logobox=\box59
+\beamer@linebox=\box60
+\beamer@sectioncount=\count266
+\beamer@subsubsectionmax=\count267
+\beamer@subsectionmax=\count268
+\beamer@sectionmax=\count269
+\beamer@totalheads=\count270
+\beamer@headcounter=\count271
+\beamer@partstartpage=\count272
+\beamer@sectionstartpage=\count273
+\beamer@subsectionstartpage=\count274
+\beamer@animationtempa=\count275
+\beamer@animationtempb=\count276
+\beamer@xpos=\count277
+\beamer@ypos=\count278
+\beamer@ypos@offset=\count279
+\beamer@showpartnumber=\count280
+\beamer@currentsubsection=\count281
+\beamer@coveringdepth=\count282
+\beamer@sectionadjust=\count283
+\beamer@toclastsection=\count284
+\beamer@tocsectionnumber=\count285
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbaseoption
+s.sty
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty
+Package: keyval 2022/05/29 v1.15 key=value parser (DPC)
+\KV@toks@=\toks17
+))
+\beamer@paperwidth=\skip50
+\beamer@paperheight=\skip51
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.sty
+Package: geometry 2020/01/02 v5.9 Page Geometry
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifvtex.sty
+Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
+)
+\Gm@cnth=\count286
+\Gm@cntv=\count287
+\c@Gm@tempcnt=\count288
+\Gm@bindingoffset=\dimen157
+\Gm@wd@mp=\dimen158
+\Gm@odd@mp=\dimen159
+\Gm@even@mp=\dimen160
+\Gm@layoutwidth=\dimen161
+\Gm@layoutheight=\dimen162
+\Gm@layouthoffset=\dimen163
+\Gm@layoutvoffset=\dimen164
+\Gm@dimlist=\toks18
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.cfg))
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/pgf/math\pgfmath.sty
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgfrcs.st
+y
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfutil
+-common.tex
+\pgfutil@everybye=\toks19
+\pgfutil@tempdima=\dimen165
+\pgfutil@tempdimb=\dimen166
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfutil
+-latex.def
+\pgfutil@abb=\box61
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfrcs.
+code.tex
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/pgf\pgf.revision.tex)
+Package: pgfrcs 2023-01-15 v3.1.10 (3.1.10)
+))
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgfkeys.s
+ty
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkeys
+.code.tex
+\pgfkeys@pathtoks=\toks20
+\pgfkeys@temptoks=\toks21
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkeys
+libraryfiltered.code.tex
+\pgfkeys@tmptoks=\toks22
+)))
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmath.code
+.tex
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathutil.
+code.tex
+\pgf@x=\dimen167
+\pgf@xa=\dimen168
+\pgf@xb=\dimen169
+\pgf@xc=\dimen170
+\pgf@y=\dimen171
+\pgf@ya=\dimen172
+\pgf@yb=\dimen173
+\pgf@yc=\dimen174
+\c@pgf@counta=\count289
+\c@pgf@countb=\count290
+\c@pgf@countc=\count291
+\c@pgf@countd=\count292
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathparse
+r.code.tex
+\pgfmath@dimen=\dimen175
+\pgfmath@count=\count293
+\pgfmath@box=\box62
+\pgfmath@toks=\toks23
+\pgfmath@stack@operand=\toks24
+\pgfmath@stack@operation=\toks25
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+ions.code.tex)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+ions.basic.code.tex)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+ions.trigonometric.code.tex)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+ions.random.code.tex)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+ions.comparison.code.tex)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+ions.base.code.tex)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+ions.round.code.tex)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+ions.misc.code.tex)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+ions.integerarithmetics.code.tex)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathcalc.
+code.tex)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfloat
+.code.tex
+\c@pgfmathroundto@lastzeros=\count294
+)))
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/base\size11.clo
+File: size11.clo 2024/02/08 v1.4n Standard LaTeX file (size option)
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/pgf/basiclayer\pgfcore.
+sty
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.sty
+Package: graphicx 2021/09/16 v1.2d Enhanced LaTeX Graphics (DPC,SPQR)
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.sty
+Package: graphics 2024/05/23 v1.4g Standard LaTeX Graphics (DPC,SPQR)
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty
+Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graphics.c
+fg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: pdftex.def on input line 106.
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\pdftex.def
+File: pdftex.def 2024/04/13 v1.2c Graphics/color driver for pdftex
+))
+\Gin@req@height=\dimen176
+\Gin@req@width=\dimen177
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/pgf/systemlayer\pgfsys.
+sty
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
+s.code.tex
+Package: pgfsys 2023-01-15 v3.1.10 (3.1.10)
+\pgf@x=\dimen178
+\pgf@y=\dimen179
+\pgf@xa=\dimen180
+\pgf@ya=\dimen181
+\pgf@xb=\dimen182
+\pgf@yb=\dimen183
+\pgf@xc=\dimen184
+\pgf@yc=\dimen185
+\pgf@xd=\dimen186
+\pgf@yd=\dimen187
+\w@pgf@writea=\write3
+\r@pgf@reada=\read2
+\c@pgf@counta=\count295
+\c@pgf@countb=\count296
+\c@pgf@countc=\count297
+\c@pgf@countd=\count298
+\t@pgf@toka=\toks26
+\t@pgf@tokb=\toks27
+\t@pgf@tokc=\toks28
+\pgf@sys@id@count=\count299
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgf.c
+fg
+File: pgf.cfg 2023-01-15 v3.1.10 (3.1.10)
+)
+Driver file for pgf: pgfsys-pdftex.def
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
+s-pdftex.def
+File: pgfsys-pdftex.def 2023-01-15 v3.1.10 (3.1.10)
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
+s-common-pdf.def
+File: pgfsys-common-pdf.def 2023-01-15 v3.1.10 (3.1.10)
+)))
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
+ssoftpath.code.tex
+File: pgfsyssoftpath.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfsyssoftpath@smallbuffer@items=\count300
+\pgfsyssoftpath@bigbuffer@items=\count301
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
+sprotocol.code.tex
+File: pgfsysprotocol.code.tex 2023-01-15 v3.1.10 (3.1.10)
+))
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/xcolor\xcolor.sty
+Package: xcolor 2024/09/29 v3.02 LaTeX color extensions (UK)
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package xcolor Info: Driver file: pdftex.def on input line 274.
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/graphics\mathcolor.ltx)
+Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1349.
+Package xcolor Info: Model `hsb' substituted by `rgb' on input line 1353.
+Package xcolor Info: Model `RGB' extended on input line 1365.
+Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1367.
+Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1368.
+Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1369.
+Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1370.
+Package xcolor Info: Model `Gray' substituted by `gray' on input line 1371.
+Package xcolor Info: Model `wave' substituted by `hsb' on input line 1372.
+) (C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/xcolor\svgnam.def
+File: svgnam.def 2024/09/29 v3.02 Predefined colors according to SVG 1.1 (UK)
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+e.code.tex
+Package: pgfcore 2023-01-15 v3.1.10 (3.1.10)
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfint.code.
+tex)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+epoints.code.tex
+File: pgfcorepoints.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@picminx=\dimen188
+\pgf@picmaxx=\dimen189
+\pgf@picminy=\dimen190
+\pgf@picmaxy=\dimen191
+\pgf@pathminx=\dimen192
+\pgf@pathmaxx=\dimen193
+\pgf@pathminy=\dimen194
+\pgf@pathmaxy=\dimen195
+\pgf@xx=\dimen196
+\pgf@xy=\dimen197
+\pgf@yx=\dimen198
+\pgf@yy=\dimen199
+\pgf@zx=\dimen256
+\pgf@zy=\dimen257
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+epathconstruct.code.tex
+File: pgfcorepathconstruct.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@path@lastx=\dimen258
+\pgf@path@lasty=\dimen259
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+epathusage.code.tex
+File: pgfcorepathusage.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@shorten@end@additional=\dimen260
+\pgf@shorten@start@additional=\dimen261
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+escopes.code.tex
+File: pgfcorescopes.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfpic=\box63
+\pgf@hbox=\box64
+\pgf@layerbox@main=\box65
+\pgf@picture@serial@count=\count302
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+egraphicstate.code.tex
+File: pgfcoregraphicstate.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgflinewidth=\dimen262
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+etransformations.code.tex
+File: pgfcoretransformations.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@pt@x=\dimen263
+\pgf@pt@y=\dimen264
+\pgf@pt@temp=\dimen265
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+equick.code.tex
+File: pgfcorequick.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+eobjects.code.tex
+File: pgfcoreobjects.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+epathprocessing.code.tex
+File: pgfcorepathprocessing.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+earrows.code.tex
+File: pgfcorearrows.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfarrowsep=\dimen266
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+eshade.code.tex
+File: pgfcoreshade.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@max=\dimen267
+\pgf@sys@shading@range@num=\count303
+\pgf@shadingcount=\count304
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+eimage.code.tex
+File: pgfcoreimage.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+eexternal.code.tex
+File: pgfcoreexternal.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfexternal@startupbox=\box66
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+elayers.code.tex
+File: pgfcorelayers.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+etransparency.code.tex
+File: pgfcoretransparency.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+epatterns.code.tex
+File: pgfcorepatterns.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+erdf.code.tex
+File: pgfcorerdf.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)))
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\xxcolor.s
+ty
+Package: xxcolor 2003/10/24 ver 0.1
+\XC@nummixins=\count305
+\XC@countmixins=\count306
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/base\atbegshi-ltx.sty
+Package: atbegshi-ltx 2021/01/10 v1.0c Emulation of the original atbegshi
+package with kernel methods
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperref.sty
+Package: hyperref 2024-07-10 v7.01j Hypertext links for LaTeX
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.sty
+Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/kvdefinekeys\kvdefine
+keys.sty
+Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/pdfescape\pdfescape.s
+ty
+Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty
+Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/pdftexcmds\pdftexcmds
+.sty
+Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO
+)
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/infwarerr\infwarerr.s
+ty
+Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
+)
+Package pdftexcmds Info: \pdf@primitive is available.
+Package pdftexcmds Info: \pdf@ifprimitive is available.
+Package pdftexcmds Info: \pdfdraftmode found.
+))
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/hycolor\hycolor.sty
+Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\nameref.sty
+Package: nameref 2023-11-26 v2.56 Cross-referencing by name of section
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/refcount\refcount.sty
+Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/gettitlestring\gettit
+lestring.sty
+Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvoptions.sty
+Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
+))
+\c@section@level=\count307
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/stringenc\stringenc.s
+ty
+Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO
+)
+)
+\@linkdim=\dimen268
+\Hy@linkcounter=\count308
+\Hy@pagecounter=\count309
+ (C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\pd1enc.def
+File: pd1enc.def 2024-07-10 v7.01j Hyperref: PDFDocEncoding definition (HO)
+Now handling font encoding PD1 ...
+... no UTF-8 mapping file for font encoding PD1
+) (C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/intcalc\intcalc.sty
+Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
+)
+\Hy@SavedSpaceFactor=\count310
+ (C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\puenc.def
+File: puenc.def 2024-07-10 v7.01j Hyperref: PDF Unicode definition (HO)
+Now handling font encoding PU ...
+... no UTF-8 mapping file for font encoding PU
+)
+Package hyperref Info: Option `bookmarks' set `true' on input line 4040.
+Package hyperref Info: Option `bookmarksopen' set `true' on input line 4040.
+Package hyperref Info: Option `implicit' set `false' on input line 4040.
+Package hyperref Info: Hyper figures OFF on input line 4157.
+Package hyperref Info: Link nesting OFF on input line 4162.
+Package hyperref Info: Hyper index ON on input line 4165.
+Package hyperref Info: Plain pages OFF on input line 4172.
+Package hyperref Info: Backreferencing OFF on input line 4177.
+Package hyperref Info: Implicit mode OFF; no redefinition of LaTeX internals.
+Package hyperref Info: Bookmarks ON on input line 4424.
+\c@Hy@tempcnt=\count311
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty
+\Urlmuskip=\muskip17
+Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
+)
+LaTeX Info: Redefining \url on input line 4763.
+\XeTeXLinkMargin=\dimen269
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/bitset\bitset.sty
+Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/bigintcalc\bigintcalc
+.sty
+Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO
+)
+))
+\Fld@menulength=\count312
+\Field@Width=\dimen270
+\Fld@charsize=\dimen271
+Package hyperref Info: Hyper figures OFF on input line 6042.
+Package hyperref Info: Link nesting OFF on input line 6047.
+Package hyperref Info: Hyper index ON on input line 6050.
+Package hyperref Info: backreferencing OFF on input line 6057.
+Package hyperref Info: Link coloring OFF on input line 6062.
+Package hyperref Info: Link coloring with OCG OFF on input line 6067.
+Package hyperref Info: PDF/A mode OFF on input line 6072.
+\Hy@abspage=\count313
+
+
+Package hyperref Message: Stopped early.
+
+)
+Package hyperref Info: Driver (autodetected): hpdftex.
+ (C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hpdftex.def
+File: hpdftex.def 2024-07-10 v7.01j Hyperref driver for pdfTeX
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/base\atveryend-ltx.sty
+Package: atveryend-ltx 2020/08/19 v1.0a Emulation of the original atveryend pac
+kage
+with kernel methods
+)
+\Fld@listcount=\count314
+\c@bookmark@seq@number=\count315
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/rerunfilecheck\rerunfil
+echeck.sty
+Package: rerunfilecheck 2022-07-10 v1.10 Rerun checks for auxiliary files (HO)
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/uniquecounter\uniquec
+ounter.sty
+Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
+)
+Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
+85.
+))
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbaserequir
+es.sty
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasecompat
+ibility.sty)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasefont.s
+ty (C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amssymb.sty
+Package: amssymb 2013/01/14 v3.01 AMS font symbols
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amsfonts.sty
+Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
+\@emptytoks=\toks29
+\symAMSa=\mathgroup4
+\symAMSb=\mathgroup5
+LaTeX Font Info:    Redeclaring math symbol \hbar on input line 98.
+LaTeX Font Info:    Overwriting math alphabet `\mathfrak' in version `bold'
+(Font)                  U/euf/m/n --> U/euf/b/n on input line 106.
+))
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/sansmathaccent\sansmath
+accent.sty
+Package: sansmathaccent 2020/01/31
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/koma-script\scrlfile.st
+y
+Package: scrlfile 2024/10/24 v3.43 KOMA-Script package (file load hooks)
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/koma-script\scrlfile-ho
+ok.sty
+Package: scrlfile-hook 2024/10/24 v3.43 KOMA-Script package (using LaTeX hooks)
+
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/koma-script\scrlogo.sty
+Package: scrlogo 2024/10/24 v3.43 KOMA-Script package (logo)
+)))))
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasetransl
+ator.sty
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/translator\translator.s
+ty
+Package: translator 2021-05-31 v1.12d Easy translation of strings in LaTeX
+))
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasemisc.s
+ty)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasetwoscr
+eens.sty)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbaseoverla
+y.sty
+\beamer@argscount=\count316
+\beamer@lastskipcover=\skip52
+\beamer@trivlistdepth=\count317
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasetitle.
+sty)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasesectio
+n.sty
+\c@lecture=\count318
+\c@part=\count319
+\c@section=\count320
+\c@subsection=\count321
+\c@subsubsection=\count322
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbaseframe.
+sty
+\beamer@framebox=\box67
+\beamer@frametitlebox=\box68
+\beamer@zoombox=\box69
+\beamer@zoomcount=\count323
+\beamer@zoomframecount=\count324
+\beamer@frametextheight=\dimen272
+\c@subsectionslide=\count325
+\beamer@frametopskip=\skip53
+\beamer@framebottomskip=\skip54
+\beamer@frametopskipautobreak=\skip55
+\beamer@framebottomskipautobreak=\skip56
+\beamer@envbody=\toks30
+\framewidth=\dimen273
+\c@framenumber=\count326
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbaseverbat
+im.sty
+\beamer@verbatimfileout=\write4
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbaseframes
+ize.sty
+\beamer@splitbox=\box70
+\beamer@autobreakcount=\count327
+\beamer@autobreaklastheight=\dimen274
+\beamer@frametitletoks=\toks31
+\beamer@framesubtitletoks=\toks32
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbaseframec
+omponents.sty
+\beamer@footins=\box71
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasecolor.
+sty)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasenotes.
+sty
+\beamer@frameboxcopy=\box72
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasetoc.st
+y)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasetempla
+tes.sty
+\beamer@sbttoks=\toks33
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbaseauxtem
+plates.sty
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbaseboxes.
+sty
+\bmb@box=\box73
+\bmb@colorbox=\box74
+\bmb@boxwidth=\dimen275
+\bmb@boxheight=\dimen276
+\bmb@prevheight=\dimen277
+\bmb@temp=\dimen278
+\bmb@dima=\dimen279
+\bmb@dimb=\dimen280
+\bmb@prevheight=\dimen281
+)
+\beamer@blockheadheight=\dimen282
+))
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbaselocals
+tructure.sty
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/tools\enumerate.sty
+Package: enumerate 2023/07/04 v3.00 enumerate extensions (DPC)
+\@enLab=\toks34
+)
+\beamer@bibiconwidth=\skip57
+\c@figure=\count328
+\c@table=\count329
+\abovecaptionskip=\skip58
+\belowcaptionskip=\skip59
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasenaviga
+tion.sty
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasenaviga
+tionsymbols.tex)
+\beamer@section@min@dim=\dimen283
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasetheore
+ms.sty
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsmath.sty
+Package: amsmath 2024/05/23 v2.17q AMS math features
+\@mathmargin=\skip60
+
+For additional information on amsmath, use the `?' option.
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amstext.sty
+Package: amstext 2021/08/26 v2.01 AMS text
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsgen.sty
+File: amsgen.sty 1999/11/30 v2.0 generic functions
+\@emptytoks=\toks35
+\ex@=\dimen284
+))
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsbsy.sty
+Package: amsbsy 1999/11/29 v1.2d Bold Symbols
+\pmbraise@=\dimen285
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsopn.sty
+Package: amsopn 2022/04/08 v2.04 operator names
+)
+\inf@bad=\count330
+LaTeX Info: Redefining \frac on input line 233.
+\uproot@=\count331
+\leftroot@=\count332
+LaTeX Info: Redefining \overline on input line 398.
+LaTeX Info: Redefining \colon on input line 409.
+\classnum@=\count333
+\DOTSCASE@=\count334
+LaTeX Info: Redefining \ldots on input line 495.
+LaTeX Info: Redefining \dots on input line 498.
+LaTeX Info: Redefining \cdots on input line 619.
+\Mathstrutbox@=\box75
+\strutbox@=\box76
+LaTeX Info: Redefining \big on input line 721.
+LaTeX Info: Redefining \Big on input line 722.
+LaTeX Info: Redefining \bigg on input line 723.
+LaTeX Info: Redefining \Bigg on input line 724.
+\big@size=\dimen286
+LaTeX Font Info:    Redeclaring font encoding OML on input line 742.
+LaTeX Font Info:    Redeclaring font encoding OMS on input line 743.
+\macc@depth=\count335
+LaTeX Info: Redefining \bmod on input line 904.
+LaTeX Info: Redefining \pmod on input line 909.
+LaTeX Info: Redefining \smash on input line 939.
+LaTeX Info: Redefining \relbar on input line 969.
+LaTeX Info: Redefining \Relbar on input line 970.
+\c@MaxMatrixCols=\count336
+\dotsspace@=\muskip18
+\c@parentequation=\count337
+\dspbrk@lvl=\count338
+\tag@help=\toks36
+\row@=\count339
+\column@=\count340
+\maxfields@=\count341
+\andhelp@=\toks37
+\eqnshift@=\dimen287
+\alignsep@=\dimen288
+\tagshift@=\dimen289
+\tagwidth@=\dimen290
+\totwidth@=\dimen291
+\lineht@=\dimen292
+\@envbody=\toks38
+\multlinegap=\skip61
+\multlinetaggap=\skip62
+\mathdisplay@stack=\toks39
+LaTeX Info: Redefining \[ on input line 2953.
+LaTeX Info: Redefining \] on input line 2954.
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/amscls\amsthm.sty
+Package: amsthm 2020/05/29 v2.20.6
+\thm@style=\toks40
+\thm@bodyfont=\toks41
+\thm@headfont=\toks42
+\thm@notefont=\toks43
+\thm@headpunct=\toks44
+\thm@preskip=\skip63
+\thm@postskip=\skip64
+\thm@headsep=\skip65
+\dth@everypar=\toks45
+)
+\c@theorem=\count342
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasethemes
+.sty))
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerthemedefau
+lt.sty
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerfontthemed
+efault.sty)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamercolortheme
+default.sty)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerinnertheme
+default.sty
+\beamer@dima=\dimen293
+\beamer@dimb=\dimen294
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beameroutertheme
+default.sty)))
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/base\inputenc.sty
+Package: inputenc 2024/02/08 v1.3d Input encoding file
+\inpenc@prehook=\toks46
+\inpenc@posthook=\toks47
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/booktabs\booktabs.sty
+Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
+\heavyrulewidth=\dimen295
+\lightrulewidth=\dimen296
+\cmidrulewidth=\dimen297
+\belowrulesep=\dimen298
+\belowbottomsep=\dimen299
+\aboverulesep=\dimen300
+\abovetopsep=\dimen301
+\cmidrulesep=\dimen302
+\cmidrulekern=\dimen303
+\defaultaddspace=\dimen304
+\@cmidla=\count343
+\@cmidlb=\count344
+\@aboverulesep=\dimen305
+\@belowrulesep=\dimen306
+\@thisruleclass=\count345
+\@lastruleclass=\count346
+\@thisrulewidth=\dimen307
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/comment\comment.sty
+\CommentStream=\write5
+
+Excluding comment 'comment')
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/tools\array.sty
+Package: array 2024/06/14 v2.6d Tabular extension package (FMi)
+\col@sep=\dimen308
+\ar@mcellbox=\box77
+\extrarowheight=\dimen309
+\NC@list=\toks48
+\extratabsurround=\skip66
+\backup@length=\skip67
+\ar@cellbox=\box78
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/textpos\textpos.sty
+Package: textpos 2022/07/23 v1.10.1
+Package textpos Info: choosing support for LaTeX3 on input line 60.
+\TP@textbox=\box79
+\TP@holdbox=\box80
+\TPHorizModule=\dimen310
+\TPVertModule=\dimen311
+\TP@margin=\dimen312
+\TP@absmargin=\dimen313
+
+Grid set 16 x 16 = 22.7622pt x 17.07166pt
+\TPboxrulesize=\dimen314
+\TP@ox=\dimen315
+\TP@oy=\dimen316
+\TP@tbargs=\toks49
+TextBlockOrigin set to 0pt x 0pt
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgfpages.
+sty
+Package: pgfpages 2011/01/05 ver 0.02
+ (C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/tools\calc.sty
+Package: calc 2023/07/08 v4.3 Infix arithmetic (KKT,FJ)
+\calc@Acount=\count347
+\calc@Bcount=\count348
+\calc@Adimen=\dimen317
+\calc@Bdimen=\dimen318
+\calc@Askip=\skip68
+\calc@Bskip=\skip69
+LaTeX Info: Redefining \setlength on input line 80.
+LaTeX Info: Redefining \addtolength on input line 81.
+\calc@Ccount=\count349
+\calc@Cskip=\skip70
+)
+\pgf@logicalpages=\count350
+\pgf@firstshipout=\count351
+\pgf@lastshipout=\count352
+\pgf@currentshipout=\count353
+\pgf@cpn=\count354
+\pgf@shipoutnextto=\count355
+\pgfphysicalheight=\dimen319
+\pgfphysicalwidth=\dimen320
+\pgfpages@shipoutbox=\box81
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption.sty
+Package: caption 2023/08/05 v3.6o Customizing captions (AR)
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption3.sty
+Package: caption3 2023/07/31 v2.4d caption3 kernel (AR)
+\caption@tempdima=\dimen321
+\captionmargin=\dimen322
+\caption@leftmargin=\dimen323
+\caption@rightmargin=\dimen324
+\caption@width=\dimen325
+\caption@indent=\dimen326
+\caption@parindent=\dimen327
+\caption@hangindent=\dimen328
+Package caption Info: beamer document class detected.
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption-beamer.
+sto
+File: caption-beamer.sto 2022/01/06 v2.0c Adaption of the caption package to th
+e beamer document classes (AR)
+))
+\c@caption@flags=\count356
+\c@continuedfloat=\count357
+Package caption Info: hyperref package is loaded.
+Package caption Info: Hyperref support is turned off
+(caption)             because hyperref has stopped early.
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/tools\tabularx.sty
+Package: tabularx 2023/12/11 v2.12a `tabularx' package (DPC)
+\TX@col@width=\dimen329
+\TX@old@table=\dimen330
+\TX@old@col=\dimen331
+\TX@target=\dimen332
+\TX@delta=\dimen333
+\TX@cols=\count358
+\TX@ftn=\toks50
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/animate\animate.sty
+Package: animate 2024/10/14 PDF & SVG animations from files and inline graphics
+
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/base\ifthen.sty
+Package: ifthen 2024/03/16 v1.1e Standard LaTeX ifthen package (DPC)
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/oberdiek\ifdraft.sty
+Package: ifdraft 2016/05/16 v1.4 Detect class options draft and final (HO)
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/media9\pdfbase.sty
+Package: pdfbase 2024/09/16 v0.59 driver independent access to low-level PDF fe
+atures
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-pdf
+tex.def
+File: l3backend-pdftex.def 2024-05-08 L3 backend support: PDF output (pdfTeX)
+\l__color_backend_stack_int=\count359
+\l__pdf_internal_box=\box82
+)
+\g_pbs_page_int=\count360
+\g_pbs_oc_int=\count361
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/zref\zref-abspage.sty
+Package: zref-abspage 2023-09-14 v2.35 Module abspage for zref (HO)
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/zref\zref-base.sty
+Package: zref-base 2023-09-14 v2.35 Module base for zref (HO)
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/etexcmds\etexcmds.sty
+Package: etexcmds 2019/12/15 v1.7 Avoid name clashes with e-TeX commands (HO)
+) (C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/auxhook\auxhook.sty
+Package: auxhook 2019-12-17 v1.6 Hooks for auxiliary files (HO)
+)
+Package zref Info: New property list: main on input line 767.
+Package zref Info: New property: default on input line 768.
+Package zref Info: New property: page on input line 769.
+)
+\c@abspage=\count362
+Package zref Info: New property: abspage on input line 67.
+) (C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/ocgx2\ocgbase.sty
+Package: ocgbase 2024/09/15 v0.24 support package for ocgx2.sty
+)
+\@anim@box=\box83
+\@anim@measbox=\box84
+\@anim@tmpdima=\dimen334
+\@anim@tmpdimb=\dimen335
+\@anim@num=\count363
+\@anim@curframe=\count364
+\@anim@curframe@zb=\count365
+\@anim@resizeflags=\count366
+\@anim@skipfram=\count367
+\@anim@mulframecnt=\count368
+\@anim@@tmlnfile=\read3
+\@anim@tmpcnt=\count369
+\c@@anim@ltxcnt=\count370
+\@anim@curlayer=\count371
+\@anim@lineno=\count372
+\@anim@curfield=\count373
+\@anim@@resizeflags=\count374
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/csquotes\csquotes.sty
+Package: csquotes 2024-04-04 v5.2o context-sensitive quotations (JAW)
+\csq@reset=\count375
+\csq@gtype=\count376
+\csq@glevel=\count377
+\csq@qlevel=\count378
+\csq@maxlvl=\count379
+\csq@tshold=\count380
+\csq@ltx@everypar=\toks51
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/csquotes\csquotes.def
+File: csquotes.def 2024-04-04 v5.2o csquotes generic definitions (JAW)
+)
+Package csquotes Info: Trying to load configuration file 'csquotes.cfg'...
+Package csquotes Info: ... configuration file loaded successfully.
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/csquotes\csquotes.cfg
+File: csquotes.cfg 
+)) (C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/cancel\cancel.sty
+Package: cancel 2013/04/12 v2.2 Cancel math terms
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/pgf/frontendlayer\tikz.
+sty
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/pgf/basiclayer\pgf.sty
+Package: pgf 2023-01-15 v3.1.10 (3.1.10)
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodule
+shapes.code.tex
+File: pgfmoduleshapes.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfnodeparttextbox=\box85
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodule
+plot.code.tex
+File: pgfmoduleplot.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/pgf/compatibility\pgfco
+mp-version-0-65.sty
+Package: pgfcomp-version-0-65 2023-01-15 v3.1.10 (3.1.10)
+\pgf@nodesepstart=\dimen336
+\pgf@nodesepend=\dimen337
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/pgf/compatibility\pgfco
+mp-version-1-18.sty
+Package: pgfcomp-version-1-18 2023-01-15 v3.1.10 (3.1.10)
+))
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgffor.st
+y
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgffor.
+code.tex
+Package: pgffor 2023-01-15 v3.1.10 (3.1.10)
+\pgffor@iter=\dimen338
+\pgffor@skip=\dimen339
+\pgffor@stack=\toks52
+\pgffor@toks=\toks53
+))
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
+z\tikz.code.tex
+Package: tikz 2023-01-15 v3.1.10 (3.1.10)
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflibr
+aryplothandlers.code.tex
+File: pgflibraryplothandlers.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@plot@mark@count=\count381
+\pgfplotmarksize=\dimen340
+)
+\tikz@lastx=\dimen341
+\tikz@lasty=\dimen342
+\tikz@lastxsaved=\dimen343
+\tikz@lastysaved=\dimen344
+\tikz@lastmovetox=\dimen345
+\tikz@lastmovetoy=\dimen346
+\tikzleveldistance=\dimen347
+\tikzsiblingdistance=\dimen348
+\tikz@figbox=\box86
+\tikz@figbox@bg=\box87
+\tikz@tempbox=\box88
+\tikz@tempbox@bg=\box89
+\tikztreelevel=\count382
+\tikznumberofchildren=\count383
+\tikznumberofcurrentchild=\count384
+\tikz@fig@count=\count385
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodule
+matrix.code.tex
+File: pgfmodulematrix.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfmatrixcurrentrow=\count386
+\pgfmatrixcurrentcolumn=\count387
+\pgf@matrix@numberofcolumns=\count388
+)
+\tikz@expandcount=\count389
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
+z/libraries\tikzlibrarytopaths.code.tex
+File: tikzlibrarytopaths.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)))
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/mathalpha\mathalpha.sty
+Package: mathalpha 2021/11/18 - 1.143mathalpha (License LPPL) Michael Sharpe
+`mathalpha' v1.143, 2021/11/18, a renaming of mathalfa (msharpe)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/xkeyval\xkeyval.sty
+Package: xkeyval 2022/06/16 v2.9 package option processing (HA)
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/xkeyval\xkeyval.tex
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/xkeyval\xkvutils.tex
+\XKV@toks=\toks54
+\XKV@tempa@toks=\toks55
+)
+\XKV@depth=\count390
+File: xkeyval.tex 2014/12/03 v2.7a key=value parser (HA)
+)))
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/caption\subcaption.sty
+Package: subcaption 2023/07/28 v1.6b Sub-captions (AR)
+Package caption Info: New subtype `subfigure' on input line 238.
+\c@subfigure=\count391
+Package caption Info: New subtype `subtable' on input line 238.
+\c@subtable=\count392
+) (C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/gensymb\gensymb.sty
+Package: gensymb 2022/10/17 v1.0.2 (KJH)
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/tcolorbox\tcolorbox.sty
+Package: tcolorbox 2024/09/27 version 6.4.0 text color boxes
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/tools\verbatim.sty
+Package: verbatim 2024-01-22 v1.5x LaTeX2e package for verbatim enhancements
+\every@verbatim=\toks56
+\verbatim@line=\toks57
+\verbatim@in@stream=\read4
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/environ\environ.sty
+Package: environ 2014/05/04 v0.3 A new way to define environments
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/trimspaces\trimspaces.s
+ty
+Package: trimspaces 2009/09/17 v1.1 Trim spaces around a token list
+))
+\tcb@titlebox=\box90
+\tcb@upperbox=\box91
+\tcb@lowerbox=\box92
+\tcb@phantombox=\box93
+\c@tcbbreakpart=\count393
+\c@tcblayer=\count394
+\c@tcolorbox@number=\count395
+\l__tcobox_tmpa_box=\box94
+\l__tcobox_tmpa_dim=\dimen349
+\tcb@temp=\box95
+\tcb@temp=\box96
+\tcb@temp=\box97
+\tcb@temp=\box98
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/tcolorbox\tcbraster.cod
+e.tex
+Library (tcolorbox): 'tcbraster.code.tex' version '6.4.0'
+\c@tcbrastercolumn=\count396
+\c@tcbrasterrow=\count397
+\c@tcbrasternum=\count398
+\c@tcbraster=\count399
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/tcolorbox\tcbskins.code
+.tex
+Library (tcolorbox): 'tcbskins.code.tex' version '6.4.0'
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/tikzfill\tikzfill.image
+.sty
+Package: tikzfill.image 2023/08/08 v1.0.1 Image filling library for TikZ
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/tikzfill\tikzfill-commo
+n.sty
+Package: tikzfill-common 2023/08/08 v1.0.1 Auxiliary code for tikzfill
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/tikzfill\tikzlibraryfil
+l.image.code.tex
+File: tikzlibraryfill.image.code.tex 2023/08/08 v1.0.1 Image filling library
+\l__tikzfill_img_box=\box99
+))
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/tcolorbox\tcbskinsjigsa
+w.code.tex
+Library (tcolorbox): 'tcbskinsjigsaw.code.tex' version '6.4.0'
+))
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/tcolorbox\tcbbreakable.
+code.tex
+Library (tcolorbox): 'tcbbreakable.code.tex' version '6.4.0'
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/pdfcol\pdfcol.sty
+Package: pdfcol 2022-09-21 v1.7 Handle new color stacks for pdfTeX (HO)
+)
+Package pdfcol Info: New color stack `tcb@breakable' = 1 on input line 23.
+\tcb@testbox=\box100
+\tcb@totalupperbox=\box101
+\tcb@totallowerbox=\box102
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/tcolorbox\tcbhooks.code
+.tex
+Library (tcolorbox): 'tcbhooks.code.tex' version '6.4.0'
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/tcolorbox\tcbtheorems.c
+ode.tex
+Library (tcolorbox): 'tcbtheorems.code.tex' version '6.4.0'
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/tcolorbox\tcbfitting.co
+de.tex
+Library (tcolorbox): 'tcbfitting.code.tex' version '6.4.0'
+\tcbfitdim=\dimen350
+\tcb@lowerfitdim=\dimen351
+\tcb@upperfitdim=\dimen352
+\tcb@cur@hbadness=\count400
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/tcolorbox\tcblistingsut
+f8.code.tex
+Library (tcolorbox): 'tcblistingsutf8.code.tex' version '6.4.0'
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/tcolorbox\tcblistings.c
+ode.tex
+Library (tcolorbox): 'tcblistings.code.tex' version '6.4.0'
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/listings\listings.sty
+\lst@mode=\count401
+\lst@gtempboxa=\box103
+\lst@token=\toks58
+\lst@length=\count402
+\lst@currlwidth=\dimen353
+\lst@column=\count403
+\lst@pos=\count404
+\lst@lostspace=\dimen354
+\lst@width=\dimen355
+\lst@newlines=\count405
+\lst@lineno=\count406
+\lst@maxwidth=\dimen356
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstpatch.sty
+File: lstpatch.sty 2024/09/23 1.10c (Carsten Heinz)
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstmisc.sty
+File: lstmisc.sty 2024/09/23 1.10c (Carsten Heinz)
+\c@lstnumber=\count407
+\lst@skipnumbers=\count408
+\lst@framebox=\box104
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/listings\listings.cfg
+File: listings.cfg 2024/09/23 1.10c listings configuration
+))
+Package: listings 2024/09/23 1.10c (Carsten Heinz)
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/tcolorbox\tcblistingsco
+re.code.tex
+Library (tcolorbox): 'tcblistingscore.code.tex' version '6.4.0'
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/tcolorbox\tcbprocessing
+.code.tex
+Library (tcolorbox): 'tcbprocessing.code.tex' version '6.4.0'
+)
+\c@tcblisting=\count409
+))
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/listingsutf8\listingsut
+f8.sty
+Package: listingsutf8 2019-12-10 v1.5 Allow UTF-8 in listings input (HO)
+))
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/tcolorbox\tcbexternal.c
+ode.tex
+Library (tcolorbox): 'tcbexternal.code.tex' version '6.4.0'
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/tcolorbox\tcbmagazine.c
+ode.tex
+Library (tcolorbox): 'tcbmagazine.code.tex' version '6.4.0'
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/tcolorbox\tcbvignette.c
+ode.tex
+Library (tcolorbox): 'tcbvignette.code.tex' version '6.4.0'
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
+z/libraries\tikzlibraryfadings.code.tex
+File: tikzlibraryfadings.code.tex 2023-01-15 v3.1.10 (3.1.10)
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflibr
+aryfadings.code.tex
+File: pgflibraryfadings.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)))
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/tcolorbox\tcbposter.cod
+e.tex
+Library (tcolorbox): 'tcbposter.code.tex' version '6.4.0'
+))
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/tabularray\tabularray.s
+ty (C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/l3kernel\expl3.sty
+Package: expl3 2024-09-10 L3 programming layer (loader) 
+)
+Package: tabularray 2024-02-16 v2024A Typeset tabulars and arrays with LaTeX3
+\l__tblr_a_int=\count410
+\l__tblr_c_int=\count411
+\l__tblr_r_int=\count412
+\l__tblr_d_dim=\dimen357
+\l__tblr_h_dim=\dimen358
+\l__tblr_o_dim=\dimen359
+\l__tblr_p_dim=\dimen360
+\l__tblr_q_dim=\dimen361
+\l__tblr_r_dim=\dimen362
+\l__tblr_s_dim=\dimen363
+\l__tblr_t_dim=\dimen364
+\l__tblr_v_dim=\dimen365
+\l__tblr_w_dim=\dimen366
+\l__tblr_a_box=\box105
+\l__tblr_b_box=\box106
+\l__tblr_c_box=\box107
+\l__tblr_d_box=\box108
+\g__tblr_table_count_int=\count413
+\c@rownum=\count414
+\c@colnum=\count415
+\c@rowcount=\count416
+\c@colcount=\count417
+\abovesep=\dimen367
+\belowsep=\dimen368
+\leftsep=\dimen369
+\rightsep=\dimen370
+\g_tblr_level_int=\count418
+\g__tblr_data_row_key_count_int=\count419
+\g__tblr_data_column_key_count_int=\count420
+\g__tblr_data_cell_key_count_int=\count421
+\g__tblr_array_int=\count422
+\l__tblr_key_count_int=\count423
+\l__tblr_key_quotient_int=\count424
+\l__tblr_key_quotient_two_int=\count425
+\l__tblr_key_remainder_int=\count426
+\g__tblr_data_str_value_count_int=\count427
+\rulewidth=\dimen371
+\l__tblr_strut_dp_dim=\dimen372
+\l__tblr_strut_ht_dim=\dimen373
+\g__tblr_cell_wd_dim=\dimen374
+\g__tblr_cell_ht_dim=\dimen375
+\g__tblr_cell_head_dim=\dimen376
+\g__tblr_cell_foot_dim=\dimen377
+\l__column_target_dim=\dimen378
+\l__tblr_caption_box=\box109
+\l__tblr_caption_left_box=\box110
+\l__tblr_row_head_box=\box111
+\l__tblr_row_foot_box=\box112
+\l__tblr_row_head_foot_dim=\dimen379
+\tablewidth=\dimen380
+\l__tblr_table_firsthead_box=\box113
+\l__tblr_table_middlehead_box=\box114
+\l__tblr_table_lasthead_box=\box115
+\l__tblr_table_firstfoot_box=\box116
+\l__tblr_table_middlefoot_box=\box117
+\l__tblr_table_lastfoot_box=\box118
+\l__tblr_remain_height_dim=\dimen381
+\l__tblr_long_from_int=\count428
+\l__tblr_long_to_int=\count429
+\l__tblr_curr_i_int=\count430
+\l__tblr_prev_i_int=\count431
+\l__tblr_table_page_int=\count432
+\l__tblr_table_head_box=\box119
+\l__tblr_table_foot_box=\box120
+\l__tblr_table_head_foot_dim=\dimen382
+\l__tblr_table_head_body_foot_dim=\dimen383
+\l__tblr_table_box=\box121
+\l__tblr_table_hlines_box=\box122
+\l__tblr_hline_box=\box123
+\l__tblr_row_box=\box124
+\l__tblr_col_o_wd_dim=\dimen384
+\l__tblr_col_b_wd_dim=\dimen385
+\l__tblr_hline_leftskip_dim=\dimen386
+\l__tblr_hline_rightskip_dim=\dimen387
+\l__tblr_row_ht_dim=\dimen388
+\l__tblr_row_dp_dim=\dimen389
+\l__tblr_row_abovesep_dim=\dimen390
+\l__tblr_row_belowsep_dim=\dimen391
+\l__tblr_row_vlines_box=\box125
+\l__tblr_vline_box=\box126
+\l__tblr_cell_box=\box127
+\l__row_upper_dim=\dimen392
+\l__row_lower_dim=\dimen393
+\l__row_vpace_dim=\dimen394
+\l__tblr_vline_aboveskip_dim=\dimen395
+\l__tblr_vline_belowskip_dim=\dimen396
+\l__tblr_cell_wd_dim=\dimen397
+\l__tblr_cell_ht_dim=\dimen398
+\l__tblr_diag_box=\box128
+) (C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\pifont.sty
+Package: pifont 2020/03/25 PSNFSS-v9.3 Pi font support (SPQR) 
+LaTeX Font Info:    Trying to load font information for U+pzd on input line 63.
+
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\upzd.fd
+File: upzd.fd 2001/06/04 font definitions for U/pzd.
+)
+LaTeX Font Info:    Trying to load font information for U+psy on input line 64.
+
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\upsy.fd
+File: upsy.fd 2001/06/04 font definitions for U/psy.
+))
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/biblatex\biblatex.sty
+Package: biblatex 2024/03/21 v3.20 programmable bibliographies (PK/MW)
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/logreq\logreq.sty
+Package: logreq 2010/08/04 v1.0 xml request logger
+\lrq@indent=\count433
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/logreq\logreq.def
+File: logreq.def 2010/08/04 v1.0 logreq spec v1.0
+))
+\c@tabx@nest=\count434
+\c@listtotal=\count435
+\c@listcount=\count436
+\c@liststart=\count437
+\c@liststop=\count438
+\c@citecount=\count439
+\c@citetotal=\count440
+\c@multicitecount=\count441
+\c@multicitetotal=\count442
+\c@instcount=\count443
+\c@maxnames=\count444
+\c@minnames=\count445
+\c@maxitems=\count446
+\c@minitems=\count447
+\c@citecounter=\count448
+\c@maxcitecounter=\count449
+\c@savedcitecounter=\count450
+\c@uniquelist=\count451
+\c@uniquename=\count452
+\c@refsection=\count453
+\c@refsegment=\count454
+\c@maxextratitle=\count455
+\c@maxextratitleyear=\count456
+\c@maxextraname=\count457
+\c@maxextradate=\count458
+\c@maxextraalpha=\count459
+\c@abbrvpenalty=\count460
+\c@highnamepenalty=\count461
+\c@lownamepenalty=\count462
+\c@maxparens=\count463
+\c@parenlevel=\count464
+\blx@tempcnta=\count465
+\blx@tempcntb=\count466
+\blx@tempcntc=\count467
+\c@blx@maxsection=\count468
+\blx@maxsegment@0=\count469
+\blx@notetype=\count470
+\blx@parenlevel@text=\count471
+\blx@parenlevel@foot=\count472
+\blx@sectionciteorder@0=\count473
+\blx@sectionciteorderinternal@0=\count474
+\blx@entrysetcounter=\count475
+\blx@biblioinstance=\count476
+\labelnumberwidth=\skip71
+\labelalphawidth=\skip72
+\biblabelsep=\skip73
+\bibitemsep=\skip74
+\bibnamesep=\skip75
+\bibinitsep=\skip76
+\bibparsep=\skip77
+\bibhang=\skip78
+\blx@bcfin=\read5
+\blx@bcfout=\write6
+\blx@langwohyphens=\language79
+\c@mincomprange=\count477
+\c@maxcomprange=\count478
+\c@mincompwidth=\count479
+Package biblatex Info: Trying to load biblatex default data model...
+Package biblatex Info: ... file 'blx-dm.def' found.
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/biblatex\blx-dm.def
+File: blx-dm.def 2024/03/21 v3.20 biblatex datamodel (PK/MW)
+)
+Package biblatex Info: Trying to load biblatex style data model...
+Package biblatex Info: ... file 'numeric.dbx' not found.
+Package biblatex Info: Trying to load biblatex custom data model...
+Package biblatex Info: ... file 'biblatex-dm.cfg' not found.
+\c@afterword=\count480
+\c@savedafterword=\count481
+\c@annotator=\count482
+\c@savedannotator=\count483
+\c@author=\count484
+\c@savedauthor=\count485
+\c@bookauthor=\count486
+\c@savedbookauthor=\count487
+\c@commentator=\count488
+\c@savedcommentator=\count489
+\c@editor=\count490
+\c@savededitor=\count491
+\c@editora=\count492
+\c@savededitora=\count493
+\c@editorb=\count494
+\c@savededitorb=\count495
+\c@editorc=\count496
+\c@savededitorc=\count497
+\c@foreword=\count498
+\c@savedforeword=\count499
+\c@holder=\count500
+\c@savedholder=\count501
+\c@introduction=\count502
+\c@savedintroduction=\count503
+\c@namea=\count504
+\c@savednamea=\count505
+\c@nameb=\count506
+\c@savednameb=\count507
+\c@namec=\count508
+\c@savednamec=\count509
+\c@translator=\count510
+\c@savedtranslator=\count511
+\c@shortauthor=\count512
+\c@savedshortauthor=\count513
+\c@shorteditor=\count514
+\c@savedshorteditor=\count515
+\c@labelname=\count516
+\c@savedlabelname=\count517
+\c@institution=\count518
+\c@savedinstitution=\count519
+\c@lista=\count520
+\c@savedlista=\count521
+\c@listb=\count522
+\c@savedlistb=\count523
+\c@listc=\count524
+\c@savedlistc=\count525
+\c@listd=\count526
+\c@savedlistd=\count527
+\c@liste=\count528
+\c@savedliste=\count529
+\c@listf=\count530
+\c@savedlistf=\count531
+\c@location=\count532
+\c@savedlocation=\count533
+\c@organization=\count534
+\c@savedorganization=\count535
+\c@origlocation=\count536
+\c@savedoriglocation=\count537
+\c@origpublisher=\count538
+\c@savedorigpublisher=\count539
+\c@publisher=\count540
+\c@savedpublisher=\count541
+\c@language=\count542
+\c@savedlanguage=\count543
+\c@origlanguage=\count544
+\c@savedoriglanguage=\count545
+\c@pageref=\count546
+\c@savedpageref=\count547
+\shorthandwidth=\skip79
+\shortjournalwidth=\skip80
+\shortserieswidth=\skip81
+\shorttitlewidth=\skip82
+\shortauthorwidth=\skip83
+\shorteditorwidth=\skip84
+\locallabelnumberwidth=\skip85
+\locallabelalphawidth=\skip86
+\localshorthandwidth=\skip87
+\localshortjournalwidth=\skip88
+\localshortserieswidth=\skip89
+\localshorttitlewidth=\skip90
+\localshortauthorwidth=\skip91
+\localshorteditorwidth=\skip92
+Package biblatex Info: Trying to load compatibility code...
+Package biblatex Info: ... file 'blx-compat.def' found.
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/biblatex\blx-compat.def
+File: blx-compat.def 2024/03/21 v3.20 biblatex compatibility (PK/MW)
+)
+Package biblatex Info: Trying to load generic definitions...
+Package biblatex Info: ... file 'biblatex.def' found.
+ (C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/biblatex\biblatex.def
+File: biblatex.def 2024/03/21 v3.20 biblatex compatibility (PK/MW)
+\c@textcitecount=\count548
+\c@textcitetotal=\count549
+\c@textcitemaxnames=\count550
+\c@biburlbigbreakpenalty=\count551
+\c@biburlbreakpenalty=\count552
+\c@biburlnumpenalty=\count553
+\c@biburlucpenalty=\count554
+\c@biburllcpenalty=\count555
+\biburlbigskip=\muskip19
+\biburlnumskip=\muskip20
+\biburlucskip=\muskip21
+\biburllcskip=\muskip22
+\c@smartand=\count556
+)
+Package biblatex Info: Trying to load bibliography style 'numeric'...
+Package biblatex Info: ... file 'numeric.bbx' found.
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/biblatex/bbx\numeric.bb
+x
+File: numeric.bbx 2024/03/21 v3.20 biblatex bibliography style (PK/MW)
+Package biblatex Info: Trying to load bibliography style 'standard'...
+Package biblatex Info: ... file 'standard.bbx' found.
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/biblatex/bbx\standard.b
+bx
+File: standard.bbx 2024/03/21 v3.20 biblatex bibliography style (PK/MW)
+\c@bbx:relatedcount=\count557
+\c@bbx:relatedtotal=\count558
+))
+Package biblatex Info: Trying to load citation style 'numeric'...
+Package biblatex Info: ... file 'numeric.cbx' found.
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/biblatex/cbx\numeric.cb
+x
+File: numeric.cbx 2024/03/21 v3.20 biblatex citation style (PK/MW)
+Package biblatex Info: Redefining '\cite'.
+Package biblatex Info: Redefining '\parencite'.
+Package biblatex Info: Redefining '\footcite'.
+Package biblatex Info: Redefining '\footcitetext'.
+Package biblatex Info: Redefining '\smartcite'.
+Package biblatex Info: Redefining '\supercite'.
+Package biblatex Info: Redefining '\textcite'.
+Package biblatex Info: Redefining '\textcites'.
+Package biblatex Info: Redefining '\cites'.
+Package biblatex Info: Redefining '\parencites'.
+Package biblatex Info: Redefining '\smartcites'.
+)
+Package biblatex Info: Trying to load configuration file...
+Package biblatex Info: ... file 'biblatex.cfg' found.
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/biblatex\biblatex.cfg
+File: biblatex.cfg 
+)
+Package biblatex Info: Input encoding 'utf8' detected.
+Package biblatex Info: Document encoding is UTF8 ....
+Package biblatex Info: ... and expl3
+(biblatex)             2024-09-10 L3 programming layer (loader) 
+(biblatex)             is new enough (at least 2020/04/06),
+(biblatex)             setting 'casechanger=expl3'.
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/biblatex\blx-case-expl3
+.sty
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/l3packages/xparse\xpars
+e.sty
+Package: xparse 2024-08-16 L3 Experimental document command parser
+)
+Package: blx-case-expl3 2024/03/21 v3.20 expl3 case changing code for biblatex
+))
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerthemeMadri
+d.sty
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamercolortheme
+whale.sty)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamercolortheme
+orchid.sty)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerinnertheme
+rounded.sty)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beameroutertheme
+infolines.sty))
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamercolortheme
+structure.sty)
+Package csquotes Info: Checking for multilingual support...
+Package csquotes Info: ... none found.
+ (scitech-conference-2026-presentation.aux)
+\openout1 = `scitech-conference-2026-presentation.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 63.
+LaTeX Font Info:    ... okay on input line 63.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 63.
+LaTeX Font Info:    ... okay on input line 63.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 63.
+LaTeX Font Info:    ... okay on input line 63.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 63.
+LaTeX Font Info:    ... okay on input line 63.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 63.
+LaTeX Font Info:    ... okay on input line 63.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 63.
+LaTeX Font Info:    ... okay on input line 63.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 63.
+LaTeX Font Info:    ... okay on input line 63.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 63.
+LaTeX Font Info:    ... okay on input line 63.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 63.
+LaTeX Font Info:    ... okay on input line 63.
+
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+*geometry* verbose mode - [ preamble ] result:
+* driver: pdftex
+* paper: custom
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: includehead includefoot 
+* h-part:(L,W,R)=(10.95003pt, 342.2953pt, 10.95003pt)
+* v-part:(T,H,B)=(0.0pt, 273.14662pt, 0.0pt)
+* \paperwidth=364.19536pt
+* \paperheight=273.14662pt
+* \textwidth=342.2953pt
+* \textheight=244.6939pt
+* \oddsidemargin=-61.31996pt
+* \evensidemargin=-61.31996pt
+* \topmargin=-72.26999pt
+* \headheight=14.22636pt
+* \headsep=0.0pt
+* \topskip=11.0pt
+* \footskip=14.22636pt
+* \marginparwidth=4.0pt
+* \marginparsep=10.0pt
+* \columnsep=10.0pt
+* \skip\footins=10.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.mk
+ii
+[Loading MPS to PDF converter (version 2006.09.02).]
+\scratchcounter=\count559
+\scratchdimen=\dimen399
+\scratchbox=\box129
+\nofMPsegments=\count560
+\nofMParguments=\count561
+\everyMPshowfont=\toks59
+\MPscratchCnt=\count562
+\MPscratchDim=\dimen400
+\MPnumerator=\count563
+\makeMPintoPDFobject=\count564
+\everyMPtoPDFconversion=\toks60
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-b
+ase.sty
+Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
+85.
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys.c
+fg
+File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
+))
+Package hyperref Info: Link coloring OFF on input line 63.
+ (scitech-conference-2026-presentation.out)
+(scitech-conference-2026-presentation.out)
+\@outlinefile=\write7
+\openout7 = `scitech-conference-2026-presentation.out'.
+
+LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
+(Font)                  OT1/cmr/m/n --> OT1/cmss/m/n on input line 63.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
+(Font)                  OT1/cmr/bx/n --> OT1/cmss/b/n on input line 63.
+\symnumbers=\mathgroup6
+\sympureletters=\mathgroup7
+LaTeX Font Info:    Overwriting math alphabet `\mathrm' in version `normal'
+(Font)                  OT1/cmss/m/n --> OT1/cmr/m/n on input line 63.
+LaTeX Font Info:    Redeclaring math alphabet \mathbf on input line 63.
+LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
+(Font)                  OT1/cmr/bx/n --> OT1/cmss/b/n on input line 63.
+LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `bold'
+(Font)                  OT1/cmr/bx/n --> OT1/cmss/b/n on input line 63.
+LaTeX Font Info:    Redeclaring math alphabet \mathsf on input line 63.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
+(Font)                  OT1/cmss/m/n --> OT1/cmss/m/n on input line 63.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
+(Font)                  OT1/cmss/bx/n --> OT1/cmss/m/n on input line 63.
+LaTeX Font Info:    Redeclaring math alphabet \mathit on input line 63.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
+(Font)                  OT1/cmr/m/it --> OT1/cmss/m/it on input line 63.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
+(Font)                  OT1/cmr/bx/it --> OT1/cmss/m/it on input line 63.
+LaTeX Font Info:    Redeclaring math alphabet \mathtt on input line 63.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
+(Font)                  OT1/cmtt/m/n --> OT1/cmtt/m/n on input line 63.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
+(Font)                  OT1/cmtt/m/n --> OT1/cmtt/m/n on input line 63.
+LaTeX Font Info:    Overwriting symbol font `numbers' in version `bold'
+(Font)                  OT1/cmss/m/n --> OT1/cmss/b/n on input line 63.
+LaTeX Font Info:    Overwriting symbol font `pureletters' in version `bold'
+(Font)                  OT1/cmss/m/it --> OT1/cmss/b/it on input line 63.
+LaTeX Font Info:    Overwriting math alphabet `\mathrm' in version `bold'
+(Font)                  OT1/cmss/b/n --> OT1/cmr/b/n on input line 63.
+LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `bold'
+(Font)                  OT1/cmss/b/n --> OT1/cmss/b/n on input line 63.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
+(Font)                  OT1/cmss/m/n --> OT1/cmss/b/n on input line 63.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
+(Font)                  OT1/cmss/m/it --> OT1/cmss/b/it on input line 63.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
+(Font)                  OT1/cmtt/m/n --> OT1/cmtt/b/n on input line 63.
+LaTeX Font Info:    Redeclaring symbol font `pureletters' on input line 63.
+LaTeX Font Info:    Overwriting symbol font `pureletters' in version `normal'
+(Font)                  OT1/cmss/m/it --> OT1/mathkerncmss/m/sl on input line 6
+3.
+LaTeX Font Info:    Overwriting symbol font `pureletters' in version `bold'
+(Font)                  OT1/cmss/b/it --> OT1/mathkerncmss/m/sl on input line 6
+3.
+LaTeX Font Info:    Overwriting symbol font `pureletters' in version `bold'
+(Font)                  OT1/mathkerncmss/m/sl --> OT1/mathkerncmss/bx/sl on inp
+ut line 63.
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/translator\translator-b
+asic-dictionary-English.dict
+Dictionary: translator-basic-dictionary, Language: English 
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/translator\translator-b
+ibliography-dictionary-English.dict
+Dictionary: translator-bibliography-dictionary, Language: English 
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/translator\translator-e
+nvironment-dictionary-English.dict
+Dictionary: translator-environment-dictionary, Language: English 
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/translator\translator-m
+onths-dictionary-English.dict
+Dictionary: translator-months-dictionary, Language: English 
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/translator\translator-n
+umbers-dictionary-English.dict
+Dictionary: translator-numbers-dictionary, Language: English 
+)
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/translator\translator-t
+heorem-dictionary-English.dict
+Dictionary: translator-theorem-dictionary, Language: English 
+)
+Package caption Info: Begin \AtBeginDocument code.
+Package caption Info: listings package is loaded.
+Package caption Info: End \AtBeginDocument code.
+LaTeX Info: Redefining \celsius on input line 63.
+Package gensymb Info: Faking symbols for \degree and \celsius on input line 63.
+
+
+
+Package gensymb Warning: Not defining \perthousand.
+
+LaTeX Info: Redefining \ohm on input line 63.
+Package gensymb Info: Using \Omega for \ohm on input line 63.
+
+Package gensymb Warning: Not defining \micro.
+
+\c@lstlisting=\count565
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/ninecolors\ninecolors.s
+ty
+Package: ninecolors 2022-02-13 v2022D Select colors with proper color contrast
+)
+Package biblatex Info: Trying to load language 'english'...
+Package biblatex Info: ... file 'english.lbx' found.
+
+(C:\Users\pascu\AppData\Local\Programs\MiKTeX\tex/latex/biblatex/lbx\english.lb
+x
+File: english.lbx 2024/03/21 v3.20 biblatex localization (PK/MW)
+)
+Package biblatex Info: Input encoding 'utf8' detected.
+Package biblatex Info: Automatic encoding selection.
+(biblatex)             Assuming data encoding 'utf8'.
+\openout6 = `scitech-conference-2026-presentation.bcf'.
+
+Package biblatex Info: Trying to load bibliographic data...
+Package biblatex Info: ... file 'scitech-conference-2026-presentation.bbl' foun
+d.
+ (scitech-conference-2026-presentation.bbl)
+Package biblatex Info: Reference section=0 on input line 63.
+Package biblatex Info: Reference segment=0 on input line 63.
+
+(scitech-conference-2026-presentation.nav)
+
+[1
+
+{C:/Users/pascu/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}]
+<frames/frame_0001.png, id=77, 1927.2pt x 1084.05pt>
+File: frames/frame_0001.png Graphic file (type png)
+<use frames/frame_0001.png>
+Package pdftex.def Info: frames/frame_0001.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0001.png> <a0,fr0>
+<frames/frame_0002.png, id=80, 1927.2pt x 1084.05pt>
+File: frames/frame_0002.png Graphic file (type png)
+<use frames/frame_0002.png>
+Package pdftex.def Info: frames/frame_0002.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0002.png> <a0,fr1>
+<frames/frame_0003.png, id=83, 1927.2pt x 1084.05pt>
+File: frames/frame_0003.png Graphic file (type png)
+<use frames/frame_0003.png>
+Package pdftex.def Info: frames/frame_0003.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0003.png> <a0,fr2>
+<frames/frame_0004.png, id=86, 1927.2pt x 1084.05pt>
+File: frames/frame_0004.png Graphic file (type png)
+<use frames/frame_0004.png>
+Package pdftex.def Info: frames/frame_0004.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0004.png> <a0,fr3>
+<frames/frame_0005.png, id=89, 1927.2pt x 1084.05pt>
+File: frames/frame_0005.png Graphic file (type png)
+<use frames/frame_0005.png>
+Package pdftex.def Info: frames/frame_0005.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0005.png>
+<a0,fr4> <a0,fr5>
+<frames/frame_0007.png, id=92, 1927.2pt x 1084.05pt>
+File: frames/frame_0007.png Graphic file (type png)
+<use frames/frame_0007.png>
+Package pdftex.def Info: frames/frame_0007.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0007.png> <a0,fr6> <a0,fr7> <a0,fr8>
+<a0,fr9> <a0,fr10> <a0,fr11> <a0,fr12> <a0,fr13> <a0,fr14> <a0,fr15> <a0,fr16>
+<a0,fr17> <a0,fr18> <a0,fr19> <a0,fr20> <a0,fr21> <a0,fr22> <a0,fr23>
+<a0,fr24> <a0,fr25> <a0,fr26> <a0,fr27> <a0,fr28> <a0,fr29> <a0,fr30>
+<a0,fr31> <a0,fr32> <a0,fr33> <a0,fr34> <a0,fr35> <a0,fr36> <a0,fr37>
+<a0,fr38> <a0,fr39> <a0,fr40> <a0,fr41> <a0,fr42> <a0,fr43> <a0,fr44>
+<a0,fr45> <a0,fr46> <a0,fr47> <a0,fr48>
+<frames/frame_0050.png, id=95, 1927.2pt x 1084.05pt>
+File: frames/frame_0050.png Graphic file (type png)
+<use frames/frame_0050.png>
+Package pdftex.def Info: frames/frame_0050.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0050.png> <a0,fr49>
+<frames/frame_0051.png, id=98, 1927.2pt x 1084.05pt>
+File: frames/frame_0051.png Graphic file (type png)
+<use frames/frame_0051.png>
+Package pdftex.def Info: frames/frame_0051.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0051.png> <a0,fr50>
+<frames/frame_0052.png, id=101, 1927.2pt x 1084.05pt>
+File: frames/frame_0052.png Graphic file (type png)
+<use frames/frame_0052.png>
+Package pdftex.def Info: frames/frame_0052.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0052.png> <a0,fr51>
+<frames/frame_0053.png, id=104, 1927.2pt x 1084.05pt>
+File: frames/frame_0053.png Graphic file (type png)
+<use frames/frame_0053.png>
+Package pdftex.def Info: frames/frame_0053.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0053.png> <a0,fr52>
+<frames/frame_0054.png, id=107, 1927.2pt x 1084.05pt>
+File: frames/frame_0054.png Graphic file (type png)
+<use frames/frame_0054.png>
+Package pdftex.def Info: frames/frame_0054.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0054.png> <a0,fr53>
+<frames/frame_0055.png, id=110, 1927.2pt x 1084.05pt>
+File: frames/frame_0055.png Graphic file (type png)
+<use frames/frame_0055.png>
+Package pdftex.def Info: frames/frame_0055.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0055.png> <a0,fr54> <a0,fr55> <a0,fr56> <a0,fr57> <a0,fr58>
+<frames/frame_0060.png, id=113, 1927.2pt x 1084.05pt>
+File: frames/frame_0060.png Graphic file (type png)
+<use frames/frame_0060.png>
+Package pdftex.def Info: frames/frame_0060.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0060.png> <a0,fr59>
+<frames/frame_0061.png, id=116, 1927.2pt x 1084.05pt>
+File: frames/frame_0061.png Graphic file (type png)
+<use frames/frame_0061.png>
+Package pdftex.def Info: frames/frame_0061.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0061.png> <a0,fr60>
+<frames/frame_0062.png, id=119, 1927.2pt x 1084.05pt>
+File: frames/frame_0062.png Graphic file (type png)
+<use frames/frame_0062.png>
+Package pdftex.def Info: frames/frame_0062.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0062.png>
+<a0,fr61>
+<frames/frame_0063.png, id=122, 1927.2pt x 1084.05pt>
+File: frames/frame_0063.png Graphic file (type png)
+<use frames/frame_0063.png>
+Package pdftex.def Info: frames/frame_0063.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0063.png> <a0,fr62>
+<frames/frame_0064.png, id=125, 1927.2pt x 1084.05pt>
+File: frames/frame_0064.png Graphic file (type png)
+<use frames/frame_0064.png>
+Package pdftex.def Info: frames/frame_0064.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0064.png>
+<a0,fr63>
+<frames/frame_0065.png, id=128, 1927.2pt x 1084.05pt>
+File: frames/frame_0065.png Graphic file (type png)
+<use frames/frame_0065.png>
+Package pdftex.def Info: frames/frame_0065.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0065.png> <a0,fr64>
+<frames/frame_0066.png, id=131, 1927.2pt x 1084.05pt>
+File: frames/frame_0066.png Graphic file (type png)
+<use frames/frame_0066.png>
+Package pdftex.def Info: frames/frame_0066.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0066.png>
+<a0,fr65>
+<frames/frame_0067.png, id=134, 1927.2pt x 1084.05pt>
+File: frames/frame_0067.png Graphic file (type png)
+<use frames/frame_0067.png>
+Package pdftex.def Info: frames/frame_0067.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0067.png> <a0,fr66>
+<frames/frame_0068.png, id=137, 1927.2pt x 1084.05pt>
+File: frames/frame_0068.png Graphic file (type png)
+<use frames/frame_0068.png>
+Package pdftex.def Info: frames/frame_0068.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0068.png>
+<a0,fr67>
+<frames/frame_0069.png, id=140, 1927.2pt x 1084.05pt>
+File: frames/frame_0069.png Graphic file (type png)
+<use frames/frame_0069.png>
+Package pdftex.def Info: frames/frame_0069.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0069.png> <a0,fr68>
+<frames/frame_0070.png, id=143, 1927.2pt x 1084.05pt>
+File: frames/frame_0070.png Graphic file (type png)
+<use frames/frame_0070.png>
+Package pdftex.def Info: frames/frame_0070.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0070.png>
+<a0,fr69>
+<frames/frame_0071.png, id=146, 1927.2pt x 1084.05pt>
+File: frames/frame_0071.png Graphic file (type png)
+<use frames/frame_0071.png>
+Package pdftex.def Info: frames/frame_0071.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0071.png> <a0,fr70>
+<frames/frame_0072.png, id=149, 1927.2pt x 1084.05pt>
+File: frames/frame_0072.png Graphic file (type png)
+<use frames/frame_0072.png>
+Package pdftex.def Info: frames/frame_0072.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0072.png>
+<a0,fr71>
+<frames/frame_0073.png, id=152, 1927.2pt x 1084.05pt>
+File: frames/frame_0073.png Graphic file (type png)
+<use frames/frame_0073.png>
+Package pdftex.def Info: frames/frame_0073.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0073.png> <a0,fr72>
+<frames/frame_0074.png, id=155, 1927.2pt x 1084.05pt>
+File: frames/frame_0074.png Graphic file (type png)
+<use frames/frame_0074.png>
+Package pdftex.def Info: frames/frame_0074.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0074.png>
+<a0,fr73>
+<frames/frame_0075.png, id=158, 1927.2pt x 1084.05pt>
+File: frames/frame_0075.png Graphic file (type png)
+<use frames/frame_0075.png>
+Package pdftex.def Info: frames/frame_0075.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0075.png> <a0,fr74>
+<frames/frame_0076.png, id=161, 1927.2pt x 1084.05pt>
+File: frames/frame_0076.png Graphic file (type png)
+<use frames/frame_0076.png>
+Package pdftex.def Info: frames/frame_0076.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0076.png>
+<a0,fr75>
+<frames/frame_0077.png, id=164, 1927.2pt x 1084.05pt>
+File: frames/frame_0077.png Graphic file (type png)
+<use frames/frame_0077.png>
+Package pdftex.def Info: frames/frame_0077.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0077.png> <a0,fr76>
+<frames/frame_0078.png, id=167, 1927.2pt x 1084.05pt>
+File: frames/frame_0078.png Graphic file (type png)
+<use frames/frame_0078.png>
+Package pdftex.def Info: frames/frame_0078.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0078.png>
+<a0,fr77>
+<frames/frame_0079.png, id=170, 1927.2pt x 1084.05pt>
+File: frames/frame_0079.png Graphic file (type png)
+<use frames/frame_0079.png>
+Package pdftex.def Info: frames/frame_0079.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0079.png> <a0,fr78>
+<frames/frame_0080.png, id=173, 1927.2pt x 1084.05pt>
+File: frames/frame_0080.png Graphic file (type png)
+<use frames/frame_0080.png>
+Package pdftex.def Info: frames/frame_0080.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0080.png>
+<a0,fr79>
+<frames/frame_0081.png, id=176, 1927.2pt x 1084.05pt>
+File: frames/frame_0081.png Graphic file (type png)
+<use frames/frame_0081.png>
+Package pdftex.def Info: frames/frame_0081.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0081.png> <a0,fr80>
+<frames/frame_0082.png, id=179, 1927.2pt x 1084.05pt>
+File: frames/frame_0082.png Graphic file (type png)
+<use frames/frame_0082.png>
+Package pdftex.def Info: frames/frame_0082.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0082.png>
+<a0,fr81>
+<frames/frame_0083.png, id=182, 1927.2pt x 1084.05pt>
+File: frames/frame_0083.png Graphic file (type png)
+<use frames/frame_0083.png>
+Package pdftex.def Info: frames/frame_0083.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0083.png> <a0,fr82>
+<frames/frame_0084.png, id=185, 1927.2pt x 1084.05pt>
+File: frames/frame_0084.png Graphic file (type png)
+<use frames/frame_0084.png>
+Package pdftex.def Info: frames/frame_0084.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0084.png>
+<a0,fr83>
+<frames/frame_0085.png, id=188, 1927.2pt x 1084.05pt>
+File: frames/frame_0085.png Graphic file (type png)
+<use frames/frame_0085.png>
+Package pdftex.def Info: frames/frame_0085.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0085.png> <a0,fr84>
+<frames/frame_0086.png, id=191, 1927.2pt x 1084.05pt>
+File: frames/frame_0086.png Graphic file (type png)
+<use frames/frame_0086.png>
+Package pdftex.def Info: frames/frame_0086.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0086.png>
+<a0,fr85>
+<frames/frame_0087.png, id=194, 1927.2pt x 1084.05pt>
+File: frames/frame_0087.png Graphic file (type png)
+<use frames/frame_0087.png>
+Package pdftex.def Info: frames/frame_0087.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0087.png> <a0,fr86>
+<frames/frame_0088.png, id=197, 1927.2pt x 1084.05pt>
+File: frames/frame_0088.png Graphic file (type png)
+<use frames/frame_0088.png>
+Package pdftex.def Info: frames/frame_0088.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0088.png>
+<a0,fr87>
+<frames/frame_0089.png, id=200, 1927.2pt x 1084.05pt>
+File: frames/frame_0089.png Graphic file (type png)
+<use frames/frame_0089.png>
+Package pdftex.def Info: frames/frame_0089.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0089.png> <a0,fr88>
+<frames/frame_0090.png, id=203, 1927.2pt x 1084.05pt>
+File: frames/frame_0090.png Graphic file (type png)
+<use frames/frame_0090.png>
+Package pdftex.def Info: frames/frame_0090.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0090.png>
+<a0,fr89>
+<frames/frame_0091.png, id=206, 1927.2pt x 1084.05pt>
+File: frames/frame_0091.png Graphic file (type png)
+<use frames/frame_0091.png>
+Package pdftex.def Info: frames/frame_0091.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0091.png> <a0,fr90>
+<frames/frame_0092.png, id=209, 1927.2pt x 1084.05pt>
+File: frames/frame_0092.png Graphic file (type png)
+<use frames/frame_0092.png>
+Package pdftex.def Info: frames/frame_0092.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0092.png>
+<a0,fr91>
+<frames/frame_0093.png, id=212, 1927.2pt x 1084.05pt>
+File: frames/frame_0093.png Graphic file (type png)
+<use frames/frame_0093.png>
+Package pdftex.def Info: frames/frame_0093.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0093.png> <a0,fr92>
+<frames/frame_0094.png, id=215, 1927.2pt x 1084.05pt>
+File: frames/frame_0094.png Graphic file (type png)
+<use frames/frame_0094.png>
+Package pdftex.def Info: frames/frame_0094.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0094.png>
+<a0,fr93>
+<frames/frame_0095.png, id=218, 1927.2pt x 1084.05pt>
+File: frames/frame_0095.png Graphic file (type png)
+<use frames/frame_0095.png>
+Package pdftex.def Info: frames/frame_0095.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0095.png> <a0,fr94>
+<frames/frame_0096.png, id=221, 1927.2pt x 1084.05pt>
+File: frames/frame_0096.png Graphic file (type png)
+<use frames/frame_0096.png>
+Package pdftex.def Info: frames/frame_0096.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0096.png>
+<a0,fr95>
+<frames/frame_0097.png, id=224, 1927.2pt x 1084.05pt>
+File: frames/frame_0097.png Graphic file (type png)
+<use frames/frame_0097.png>
+Package pdftex.def Info: frames/frame_0097.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0097.png> <a0,fr96>
+<frames/frame_0098.png, id=227, 1927.2pt x 1084.05pt>
+File: frames/frame_0098.png Graphic file (type png)
+<use frames/frame_0098.png>
+Package pdftex.def Info: frames/frame_0098.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0098.png>
+<a0,fr97>
+<frames/frame_0099.png, id=230, 1927.2pt x 1084.05pt>
+File: frames/frame_0099.png Graphic file (type png)
+<use frames/frame_0099.png>
+Package pdftex.def Info: frames/frame_0099.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0099.png> <a0,fr98>
+<frames/frame_0100.png, id=233, 1927.2pt x 1084.05pt>
+File: frames/frame_0100.png Graphic file (type png)
+<use frames/frame_0100.png>
+Package pdftex.def Info: frames/frame_0100.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0100.png>
+<a0,fr99>
+<frames/frame_0101.png, id=236, 1927.2pt x 1084.05pt>
+File: frames/frame_0101.png Graphic file (type png)
+<use frames/frame_0101.png>
+Package pdftex.def Info: frames/frame_0101.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0101.png> <a0,fr100>
+<frames/frame_0102.png, id=239, 1927.2pt x 1084.05pt>
+File: frames/frame_0102.png Graphic file (type png)
+<use frames/frame_0102.png>
+Package pdftex.def Info: frames/frame_0102.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0102.png>
+<a0,fr101>
+<frames/frame_0103.png, id=242, 1927.2pt x 1084.05pt>
+File: frames/frame_0103.png Graphic file (type png)
+<use frames/frame_0103.png>
+Package pdftex.def Info: frames/frame_0103.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0103.png> <a0,fr102>
+<frames/frame_0104.png, id=245, 1927.2pt x 1084.05pt>
+File: frames/frame_0104.png Graphic file (type png)
+<use frames/frame_0104.png>
+Package pdftex.def Info: frames/frame_0104.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0104.png>
+<a0,fr103>
+<frames/frame_0105.png, id=248, 1927.2pt x 1084.05pt>
+File: frames/frame_0105.png Graphic file (type png)
+<use frames/frame_0105.png>
+Package pdftex.def Info: frames/frame_0105.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0105.png> <a0,fr104>
+<frames/frame_0106.png, id=251, 1927.2pt x 1084.05pt>
+File: frames/frame_0106.png Graphic file (type png)
+<use frames/frame_0106.png>
+Package pdftex.def Info: frames/frame_0106.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0106.png>
+<a0,fr105>
+<frames/frame_0107.png, id=254, 1927.2pt x 1084.05pt>
+File: frames/frame_0107.png Graphic file (type png)
+<use frames/frame_0107.png>
+Package pdftex.def Info: frames/frame_0107.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0107.png> <a0,fr106>
+<frames/frame_0108.png, id=257, 1927.2pt x 1084.05pt>
+File: frames/frame_0108.png Graphic file (type png)
+<use frames/frame_0108.png>
+Package pdftex.def Info: frames/frame_0108.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0108.png>
+<a0,fr107>
+<frames/frame_0109.png, id=260, 1927.2pt x 1084.05pt>
+File: frames/frame_0109.png Graphic file (type png)
+<use frames/frame_0109.png>
+Package pdftex.def Info: frames/frame_0109.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0109.png> <a0,fr108>
+<frames/frame_0110.png, id=263, 1927.2pt x 1084.05pt>
+File: frames/frame_0110.png Graphic file (type png)
+<use frames/frame_0110.png>
+Package pdftex.def Info: frames/frame_0110.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0110.png>
+<a0,fr109>
+<frames/frame_0111.png, id=266, 1927.2pt x 1084.05pt>
+File: frames/frame_0111.png Graphic file (type png)
+<use frames/frame_0111.png>
+Package pdftex.def Info: frames/frame_0111.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0111.png> <a0,fr110>
+<frames/frame_0112.png, id=269, 1927.2pt x 1084.05pt>
+File: frames/frame_0112.png Graphic file (type png)
+<use frames/frame_0112.png>
+Package pdftex.def Info: frames/frame_0112.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0112.png>
+<a0,fr111>
+<frames/frame_0113.png, id=272, 1927.2pt x 1084.05pt>
+File: frames/frame_0113.png Graphic file (type png)
+<use frames/frame_0113.png>
+Package pdftex.def Info: frames/frame_0113.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0113.png> <a0,fr112>
+<frames/frame_0114.png, id=275, 1927.2pt x 1084.05pt>
+File: frames/frame_0114.png Graphic file (type png)
+<use frames/frame_0114.png>
+Package pdftex.def Info: frames/frame_0114.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0114.png>
+<a0,fr113>
+<frames/frame_0115.png, id=278, 1927.2pt x 1084.05pt>
+File: frames/frame_0115.png Graphic file (type png)
+<use frames/frame_0115.png>
+Package pdftex.def Info: frames/frame_0115.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0115.png> <a0,fr114>
+<frames/frame_0116.png, id=281, 1927.2pt x 1084.05pt>
+File: frames/frame_0116.png Graphic file (type png)
+<use frames/frame_0116.png>
+Package pdftex.def Info: frames/frame_0116.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0116.png>
+<a0,fr115>
+<frames/frame_0117.png, id=284, 1927.2pt x 1084.05pt>
+File: frames/frame_0117.png Graphic file (type png)
+<use frames/frame_0117.png>
+Package pdftex.def Info: frames/frame_0117.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0117.png> <a0,fr116>
+<frames/frame_0118.png, id=287, 1927.2pt x 1084.05pt>
+File: frames/frame_0118.png Graphic file (type png)
+<use frames/frame_0118.png>
+Package pdftex.def Info: frames/frame_0118.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0118.png>
+<a0,fr117>
+<frames/frame_0119.png, id=290, 1927.2pt x 1084.05pt>
+File: frames/frame_0119.png Graphic file (type png)
+<use frames/frame_0119.png>
+Package pdftex.def Info: frames/frame_0119.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0119.png> <a0,fr118>
+<frames/frame_0120.png, id=293, 1927.2pt x 1084.05pt>
+File: frames/frame_0120.png Graphic file (type png)
+<use frames/frame_0120.png>
+Package pdftex.def Info: frames/frame_0120.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0120.png>
+<a0,fr119>
+<frames/frame_0121.png, id=296, 1927.2pt x 1084.05pt>
+File: frames/frame_0121.png Graphic file (type png)
+<use frames/frame_0121.png>
+Package pdftex.def Info: frames/frame_0121.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0121.png> <a0,fr120>
+<frames/frame_0122.png, id=299, 1927.2pt x 1084.05pt>
+File: frames/frame_0122.png Graphic file (type png)
+<use frames/frame_0122.png>
+Package pdftex.def Info: frames/frame_0122.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0122.png>
+<a0,fr121>
+<frames/frame_0123.png, id=302, 1927.2pt x 1084.05pt>
+File: frames/frame_0123.png Graphic file (type png)
+<use frames/frame_0123.png>
+Package pdftex.def Info: frames/frame_0123.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0123.png> <a0,fr122>
+<frames/frame_0124.png, id=305, 1927.2pt x 1084.05pt>
+File: frames/frame_0124.png Graphic file (type png)
+<use frames/frame_0124.png>
+Package pdftex.def Info: frames/frame_0124.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0124.png>
+<a0,fr123>
+<frames/frame_0125.png, id=308, 1927.2pt x 1084.05pt>
+File: frames/frame_0125.png Graphic file (type png)
+<use frames/frame_0125.png>
+Package pdftex.def Info: frames/frame_0125.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0125.png> <a0,fr124>
+<frames/frame_0126.png, id=311, 1927.2pt x 1084.05pt>
+File: frames/frame_0126.png Graphic file (type png)
+<use frames/frame_0126.png>
+Package pdftex.def Info: frames/frame_0126.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0126.png>
+<a0,fr125>
+<frames/frame_0127.png, id=314, 1927.2pt x 1084.05pt>
+File: frames/frame_0127.png Graphic file (type png)
+<use frames/frame_0127.png>
+Package pdftex.def Info: frames/frame_0127.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0127.png> <a0,fr126>
+<frames/frame_0128.png, id=317, 1927.2pt x 1084.05pt>
+File: frames/frame_0128.png Graphic file (type png)
+<use frames/frame_0128.png>
+Package pdftex.def Info: frames/frame_0128.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0128.png>
+<a0,fr127>
+<frames/frame_0129.png, id=320, 1927.2pt x 1084.05pt>
+File: frames/frame_0129.png Graphic file (type png)
+<use frames/frame_0129.png>
+Package pdftex.def Info: frames/frame_0129.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0129.png> <a0,fr128>
+<frames/frame_0130.png, id=323, 1927.2pt x 1084.05pt>
+File: frames/frame_0130.png Graphic file (type png)
+<use frames/frame_0130.png>
+Package pdftex.def Info: frames/frame_0130.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0130.png>
+<a0,fr129>
+<frames/frame_0131.png, id=326, 1927.2pt x 1084.05pt>
+File: frames/frame_0131.png Graphic file (type png)
+<use frames/frame_0131.png>
+Package pdftex.def Info: frames/frame_0131.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0131.png> <a0,fr130>
+<frames/frame_0132.png, id=329, 1927.2pt x 1084.05pt>
+File: frames/frame_0132.png Graphic file (type png)
+<use frames/frame_0132.png>
+Package pdftex.def Info: frames/frame_0132.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0132.png>
+<a0,fr131>
+<frames/frame_0133.png, id=332, 1927.2pt x 1084.05pt>
+File: frames/frame_0133.png Graphic file (type png)
+<use frames/frame_0133.png>
+Package pdftex.def Info: frames/frame_0133.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0133.png> <a0,fr132>
+<frames/frame_0134.png, id=335, 1927.2pt x 1084.05pt>
+File: frames/frame_0134.png Graphic file (type png)
+<use frames/frame_0134.png>
+Package pdftex.def Info: frames/frame_0134.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0134.png>
+<a0,fr133>
+<frames/frame_0135.png, id=338, 1927.2pt x 1084.05pt>
+File: frames/frame_0135.png Graphic file (type png)
+<use frames/frame_0135.png>
+Package pdftex.def Info: frames/frame_0135.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0135.png> <a0,fr134>
+<frames/frame_0136.png, id=341, 1927.2pt x 1084.05pt>
+File: frames/frame_0136.png Graphic file (type png)
+<use frames/frame_0136.png>
+Package pdftex.def Info: frames/frame_0136.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0136.png>
+<a0,fr135>
+<frames/frame_0137.png, id=344, 1927.2pt x 1084.05pt>
+File: frames/frame_0137.png Graphic file (type png)
+<use frames/frame_0137.png>
+Package pdftex.def Info: frames/frame_0137.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0137.png> <a0,fr136>
+<frames/frame_0138.png, id=347, 1927.2pt x 1084.05pt>
+File: frames/frame_0138.png Graphic file (type png)
+<use frames/frame_0138.png>
+Package pdftex.def Info: frames/frame_0138.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0138.png>
+<a0,fr137>
+<frames/frame_0139.png, id=350, 1927.2pt x 1084.05pt>
+File: frames/frame_0139.png Graphic file (type png)
+<use frames/frame_0139.png>
+Package pdftex.def Info: frames/frame_0139.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0139.png> <a0,fr138>
+<frames/frame_0140.png, id=353, 1927.2pt x 1084.05pt>
+File: frames/frame_0140.png Graphic file (type png)
+<use frames/frame_0140.png>
+Package pdftex.def Info: frames/frame_0140.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0140.png>
+<a0,fr139>
+<frames/frame_0141.png, id=356, 1927.2pt x 1084.05pt>
+File: frames/frame_0141.png Graphic file (type png)
+<use frames/frame_0141.png>
+Package pdftex.def Info: frames/frame_0141.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0141.png> <a0,fr140>
+<frames/frame_0142.png, id=359, 1927.2pt x 1084.05pt>
+File: frames/frame_0142.png Graphic file (type png)
+<use frames/frame_0142.png>
+Package pdftex.def Info: frames/frame_0142.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0142.png>
+<a0,fr141>
+<frames/frame_0143.png, id=362, 1927.2pt x 1084.05pt>
+File: frames/frame_0143.png Graphic file (type png)
+<use frames/frame_0143.png>
+Package pdftex.def Info: frames/frame_0143.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0143.png> <a0,fr142>
+<frames/frame_0144.png, id=365, 1927.2pt x 1084.05pt>
+File: frames/frame_0144.png Graphic file (type png)
+<use frames/frame_0144.png>
+Package pdftex.def Info: frames/frame_0144.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0144.png>
+<a0,fr143>
+<frames/frame_0145.png, id=368, 1927.2pt x 1084.05pt>
+File: frames/frame_0145.png Graphic file (type png)
+<use frames/frame_0145.png>
+Package pdftex.def Info: frames/frame_0145.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0145.png> <a0,fr144>
+<frames/frame_0146.png, id=371, 1927.2pt x 1084.05pt>
+File: frames/frame_0146.png Graphic file (type png)
+<use frames/frame_0146.png>
+Package pdftex.def Info: frames/frame_0146.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0146.png>
+<a0,fr145>
+<frames/frame_0147.png, id=374, 1927.2pt x 1084.05pt>
+File: frames/frame_0147.png Graphic file (type png)
+<use frames/frame_0147.png>
+Package pdftex.def Info: frames/frame_0147.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0147.png> <a0,fr146>
+<frames/frame_0148.png, id=377, 1927.2pt x 1084.05pt>
+File: frames/frame_0148.png Graphic file (type png)
+<use frames/frame_0148.png>
+Package pdftex.def Info: frames/frame_0148.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0148.png>
+<a0,fr147>
+<frames/frame_0149.png, id=380, 1927.2pt x 1084.05pt>
+File: frames/frame_0149.png Graphic file (type png)
+<use frames/frame_0149.png>
+Package pdftex.def Info: frames/frame_0149.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0149.png> <a0,fr148>
+<frames/frame_0150.png, id=383, 1927.2pt x 1084.05pt>
+File: frames/frame_0150.png Graphic file (type png)
+<use frames/frame_0150.png>
+Package pdftex.def Info: frames/frame_0150.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0150.png>
+<a0,fr149>
+<frames/frame_0151.png, id=386, 1927.2pt x 1084.05pt>
+File: frames/frame_0151.png Graphic file (type png)
+<use frames/frame_0151.png>
+Package pdftex.def Info: frames/frame_0151.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0151.png> <a0,fr150>
+<frames/frame_0152.png, id=389, 1927.2pt x 1084.05pt>
+File: frames/frame_0152.png Graphic file (type png)
+<use frames/frame_0152.png>
+Package pdftex.def Info: frames/frame_0152.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0152.png>
+<a0,fr151>
+<frames/frame_0153.png, id=392, 1927.2pt x 1084.05pt>
+File: frames/frame_0153.png Graphic file (type png)
+<use frames/frame_0153.png>
+Package pdftex.def Info: frames/frame_0153.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0153.png> <a0,fr152>
+<frames/frame_0154.png, id=395, 1927.2pt x 1084.05pt>
+File: frames/frame_0154.png Graphic file (type png)
+<use frames/frame_0154.png>
+Package pdftex.def Info: frames/frame_0154.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0154.png>
+<a0,fr153> <a0,fr154> <a0,fr155> <a0,fr156> <a0,fr157> <a0,fr158> <a0,fr159>
+<a0,fr160> <a0,fr161> <a0,fr162> <a0,fr163> <a0,fr164> <a0,fr165> <a0,fr166>
+<a0,fr167> <a0,fr168> <a0,fr169> <a0,fr170> <a0,fr171> <a0,fr172> <a0,fr173>
+<a0,fr174> <a0,fr175> <a0,fr176> <a0,fr177> <a0,fr178> <a0,fr179> <a0,fr180>
+<a0,fr181> <a0,fr182> <a0,fr183> <a0,fr184> <a0,fr185> <a0,fr186> <a0,fr187>
+<a0,fr188> <a0,fr189>
+<frames/frame_0191.png, id=398, 1927.2pt x 1084.05pt>
+File: frames/frame_0191.png Graphic file (type png)
+<use frames/frame_0191.png>
+Package pdftex.def Info: frames/frame_0191.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0191.png> <a0,fr190>
+<frames/frame_0192.png, id=401, 1927.2pt x 1084.05pt>
+File: frames/frame_0192.png Graphic file (type png)
+<use frames/frame_0192.png>
+Package pdftex.def Info: frames/frame_0192.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0192.png> <a0,fr191>
+<frames/frame_0193.png, id=404, 1927.2pt x 1084.05pt>
+File: frames/frame_0193.png Graphic file (type png)
+<use frames/frame_0193.png>
+Package pdftex.def Info: frames/frame_0193.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0193.png> <a0,fr192>
+<frames/frame_0194.png, id=407, 1927.2pt x 1084.05pt>
+File: frames/frame_0194.png Graphic file (type png)
+<use frames/frame_0194.png>
+Package pdftex.def Info: frames/frame_0194.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0194.png> <a0,fr193>
+<frames/frame_0195.png, id=410, 1927.2pt x 1084.05pt>
+File: frames/frame_0195.png Graphic file (type png)
+<use frames/frame_0195.png>
+Package pdftex.def Info: frames/frame_0195.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0195.png> <a0,fr194>
+<frames/frame_0196.png, id=413, 1927.2pt x 1084.05pt>
+File: frames/frame_0196.png Graphic file (type png)
+<use frames/frame_0196.png>
+Package pdftex.def Info: frames/frame_0196.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0196.png>
+<a0,fr195>
+<frames/frame_0197.png, id=416, 1927.2pt x 1084.05pt>
+File: frames/frame_0197.png Graphic file (type png)
+<use frames/frame_0197.png>
+Package pdftex.def Info: frames/frame_0197.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0197.png> <a0,fr196>
+<frames/frame_0198.png, id=419, 1927.2pt x 1084.05pt>
+File: frames/frame_0198.png Graphic file (type png)
+<use frames/frame_0198.png>
+Package pdftex.def Info: frames/frame_0198.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0198.png>
+<a0,fr197>
+<frames/frame_0199.png, id=422, 1927.2pt x 1084.05pt>
+File: frames/frame_0199.png Graphic file (type png)
+<use frames/frame_0199.png>
+Package pdftex.def Info: frames/frame_0199.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0199.png> <a0,fr198>
+<frames/frame_0200.png, id=425, 1927.2pt x 1084.05pt>
+File: frames/frame_0200.png Graphic file (type png)
+<use frames/frame_0200.png>
+Package pdftex.def Info: frames/frame_0200.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0200.png>
+<a0,fr199>
+<frames/frame_0201.png, id=428, 1927.2pt x 1084.05pt>
+File: frames/frame_0201.png Graphic file (type png)
+<use frames/frame_0201.png>
+Package pdftex.def Info: frames/frame_0201.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0201.png> <a0,fr200>
+<frames/frame_0202.png, id=431, 1927.2pt x 1084.05pt>
+File: frames/frame_0202.png Graphic file (type png)
+<use frames/frame_0202.png>
+Package pdftex.def Info: frames/frame_0202.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0202.png>
+<a0,fr201>
+<frames/frame_0203.png, id=434, 1927.2pt x 1084.05pt>
+File: frames/frame_0203.png Graphic file (type png)
+<use frames/frame_0203.png>
+Package pdftex.def Info: frames/frame_0203.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0203.png> <a0,fr202>
+<frames/frame_0204.png, id=437, 1927.2pt x 1084.05pt>
+File: frames/frame_0204.png Graphic file (type png)
+<use frames/frame_0204.png>
+Package pdftex.def Info: frames/frame_0204.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0204.png>
+<a0,fr203>
+<frames/frame_0205.png, id=440, 1927.2pt x 1084.05pt>
+File: frames/frame_0205.png Graphic file (type png)
+<use frames/frame_0205.png>
+Package pdftex.def Info: frames/frame_0205.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0205.png> <a0,fr204>
+<frames/frame_0206.png, id=443, 1927.2pt x 1084.05pt>
+File: frames/frame_0206.png Graphic file (type png)
+<use frames/frame_0206.png>
+Package pdftex.def Info: frames/frame_0206.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0206.png>
+<a0,fr205>
+<frames/frame_0207.png, id=446, 1927.2pt x 1084.05pt>
+File: frames/frame_0207.png Graphic file (type png)
+<use frames/frame_0207.png>
+Package pdftex.def Info: frames/frame_0207.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0207.png> <a0,fr206>
+<frames/frame_0208.png, id=449, 1927.2pt x 1084.05pt>
+File: frames/frame_0208.png Graphic file (type png)
+<use frames/frame_0208.png>
+Package pdftex.def Info: frames/frame_0208.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0208.png>
+<a0,fr207>
+<frames/frame_0209.png, id=452, 1927.2pt x 1084.05pt>
+File: frames/frame_0209.png Graphic file (type png)
+<use frames/frame_0209.png>
+Package pdftex.def Info: frames/frame_0209.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0209.png> <a0,fr208>
+<frames/frame_0210.png, id=455, 1927.2pt x 1084.05pt>
+File: frames/frame_0210.png Graphic file (type png)
+<use frames/frame_0210.png>
+Package pdftex.def Info: frames/frame_0210.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0210.png>
+<a0,fr209>
+<frames/frame_0211.png, id=458, 1927.2pt x 1084.05pt>
+File: frames/frame_0211.png Graphic file (type png)
+<use frames/frame_0211.png>
+Package pdftex.def Info: frames/frame_0211.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0211.png> <a0,fr210>
+<frames/frame_0212.png, id=461, 1927.2pt x 1084.05pt>
+File: frames/frame_0212.png Graphic file (type png)
+<use frames/frame_0212.png>
+Package pdftex.def Info: frames/frame_0212.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0212.png>
+<a0,fr211>
+<frames/frame_0213.png, id=464, 1927.2pt x 1084.05pt>
+File: frames/frame_0213.png Graphic file (type png)
+<use frames/frame_0213.png>
+Package pdftex.def Info: frames/frame_0213.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0213.png> <a0,fr212>
+<frames/frame_0214.png, id=467, 1927.2pt x 1084.05pt>
+File: frames/frame_0214.png Graphic file (type png)
+<use frames/frame_0214.png>
+Package pdftex.def Info: frames/frame_0214.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0214.png>
+<a0,fr213>
+<frames/frame_0215.png, id=470, 1927.2pt x 1084.05pt>
+File: frames/frame_0215.png Graphic file (type png)
+<use frames/frame_0215.png>
+Package pdftex.def Info: frames/frame_0215.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0215.png> <a0,fr214>
+<frames/frame_0216.png, id=473, 1927.2pt x 1084.05pt>
+File: frames/frame_0216.png Graphic file (type png)
+<use frames/frame_0216.png>
+Package pdftex.def Info: frames/frame_0216.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0216.png>
+<a0,fr215>
+<frames/frame_0217.png, id=476, 1927.2pt x 1084.05pt>
+File: frames/frame_0217.png Graphic file (type png)
+<use frames/frame_0217.png>
+Package pdftex.def Info: frames/frame_0217.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0217.png> <a0,fr216>
+<frames/frame_0218.png, id=479, 1927.2pt x 1084.05pt>
+File: frames/frame_0218.png Graphic file (type png)
+<use frames/frame_0218.png>
+Package pdftex.def Info: frames/frame_0218.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0218.png>
+<a0,fr217>
+<frames/frame_0219.png, id=482, 1927.2pt x 1084.05pt>
+File: frames/frame_0219.png Graphic file (type png)
+<use frames/frame_0219.png>
+Package pdftex.def Info: frames/frame_0219.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0219.png> <a0,fr218>
+<frames/frame_0220.png, id=485, 1927.2pt x 1084.05pt>
+File: frames/frame_0220.png Graphic file (type png)
+<use frames/frame_0220.png>
+Package pdftex.def Info: frames/frame_0220.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0220.png>
+<a0,fr219>
+<frames/frame_0221.png, id=488, 1927.2pt x 1084.05pt>
+File: frames/frame_0221.png Graphic file (type png)
+<use frames/frame_0221.png>
+Package pdftex.def Info: frames/frame_0221.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0221.png> <a0,fr220>
+<frames/frame_0222.png, id=491, 1927.2pt x 1084.05pt>
+File: frames/frame_0222.png Graphic file (type png)
+<use frames/frame_0222.png>
+Package pdftex.def Info: frames/frame_0222.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0222.png>
+<a0,fr221>
+<frames/frame_0223.png, id=494, 1927.2pt x 1084.05pt>
+File: frames/frame_0223.png Graphic file (type png)
+<use frames/frame_0223.png>
+Package pdftex.def Info: frames/frame_0223.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0223.png> <a0,fr222>
+<frames/frame_0224.png, id=497, 1927.2pt x 1084.05pt>
+File: frames/frame_0224.png Graphic file (type png)
+<use frames/frame_0224.png>
+Package pdftex.def Info: frames/frame_0224.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0224.png>
+<a0,fr223>
+<frames/frame_0225.png, id=500, 1927.2pt x 1084.05pt>
+File: frames/frame_0225.png Graphic file (type png)
+<use frames/frame_0225.png>
+Package pdftex.def Info: frames/frame_0225.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0225.png> <a0,fr224>
+<frames/frame_0226.png, id=503, 1927.2pt x 1084.05pt>
+File: frames/frame_0226.png Graphic file (type png)
+<use frames/frame_0226.png>
+Package pdftex.def Info: frames/frame_0226.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0226.png>
+<a0,fr225>
+<frames/frame_0227.png, id=506, 1927.2pt x 1084.05pt>
+File: frames/frame_0227.png Graphic file (type png)
+<use frames/frame_0227.png>
+Package pdftex.def Info: frames/frame_0227.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0227.png> <a0,fr226>
+<frames/frame_0228.png, id=509, 1927.2pt x 1084.05pt>
+File: frames/frame_0228.png Graphic file (type png)
+<use frames/frame_0228.png>
+Package pdftex.def Info: frames/frame_0228.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0228.png>
+<a0,fr227>
+<frames/frame_0229.png, id=512, 1927.2pt x 1084.05pt>
+File: frames/frame_0229.png Graphic file (type png)
+<use frames/frame_0229.png>
+Package pdftex.def Info: frames/frame_0229.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0229.png> <a0,fr228>
+<frames/frame_0230.png, id=515, 1927.2pt x 1084.05pt>
+File: frames/frame_0230.png Graphic file (type png)
+<use frames/frame_0230.png>
+Package pdftex.def Info: frames/frame_0230.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0230.png>
+<a0,fr229>
+<frames/frame_0231.png, id=518, 1927.2pt x 1084.05pt>
+File: frames/frame_0231.png Graphic file (type png)
+<use frames/frame_0231.png>
+Package pdftex.def Info: frames/frame_0231.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0231.png> <a0,fr230>
+<frames/frame_0232.png, id=521, 1927.2pt x 1084.05pt>
+File: frames/frame_0232.png Graphic file (type png)
+<use frames/frame_0232.png>
+Package pdftex.def Info: frames/frame_0232.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0232.png>
+<a0,fr231>
+<frames/frame_0233.png, id=524, 1927.2pt x 1084.05pt>
+File: frames/frame_0233.png Graphic file (type png)
+<use frames/frame_0233.png>
+Package pdftex.def Info: frames/frame_0233.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0233.png> <a0,fr232>
+<frames/frame_0234.png, id=527, 1927.2pt x 1084.05pt>
+File: frames/frame_0234.png Graphic file (type png)
+<use frames/frame_0234.png>
+Package pdftex.def Info: frames/frame_0234.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0234.png>
+<a0,fr233>
+<frames/frame_0235.png, id=530, 1927.2pt x 1084.05pt>
+File: frames/frame_0235.png Graphic file (type png)
+<use frames/frame_0235.png>
+Package pdftex.def Info: frames/frame_0235.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0235.png> <a0,fr234>
+<frames/frame_0236.png, id=533, 1927.2pt x 1084.05pt>
+File: frames/frame_0236.png Graphic file (type png)
+<use frames/frame_0236.png>
+Package pdftex.def Info: frames/frame_0236.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0236.png>
+<a0,fr235>
+<frames/frame_0237.png, id=536, 1927.2pt x 1084.05pt>
+File: frames/frame_0237.png Graphic file (type png)
+<use frames/frame_0237.png>
+Package pdftex.def Info: frames/frame_0237.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0237.png> <a0,fr236>
+<frames/frame_0238.png, id=539, 1927.2pt x 1084.05pt>
+File: frames/frame_0238.png Graphic file (type png)
+<use frames/frame_0238.png>
+Package pdftex.def Info: frames/frame_0238.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0238.png>
+<a0,fr237>
+<frames/frame_0239.png, id=542, 1927.2pt x 1084.05pt>
+File: frames/frame_0239.png Graphic file (type png)
+<use frames/frame_0239.png>
+Package pdftex.def Info: frames/frame_0239.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0239.png> <a0,fr238>
+<frames/frame_0240.png, id=545, 1927.2pt x 1084.05pt>
+File: frames/frame_0240.png Graphic file (type png)
+<use frames/frame_0240.png>
+Package pdftex.def Info: frames/frame_0240.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0240.png>
+<a0,fr239>
+<frames/frame_0241.png, id=548, 1927.2pt x 1084.05pt>
+File: frames/frame_0241.png Graphic file (type png)
+<use frames/frame_0241.png>
+Package pdftex.def Info: frames/frame_0241.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0241.png> <a0,fr240>
+<frames/frame_0242.png, id=551, 1927.2pt x 1084.05pt>
+File: frames/frame_0242.png Graphic file (type png)
+<use frames/frame_0242.png>
+Package pdftex.def Info: frames/frame_0242.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0242.png>
+<a0,fr241>
+<frames/frame_0243.png, id=554, 1927.2pt x 1084.05pt>
+File: frames/frame_0243.png Graphic file (type png)
+<use frames/frame_0243.png>
+Package pdftex.def Info: frames/frame_0243.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0243.png> <a0,fr242>
+<frames/frame_0244.png, id=557, 1927.2pt x 1084.05pt>
+File: frames/frame_0244.png Graphic file (type png)
+<use frames/frame_0244.png>
+Package pdftex.def Info: frames/frame_0244.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0244.png>
+<a0,fr243>
+<frames/frame_0245.png, id=560, 1927.2pt x 1084.05pt>
+File: frames/frame_0245.png Graphic file (type png)
+<use frames/frame_0245.png>
+Package pdftex.def Info: frames/frame_0245.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0245.png> <a0,fr244>
+<frames/frame_0246.png, id=563, 1927.2pt x 1084.05pt>
+File: frames/frame_0246.png Graphic file (type png)
+<use frames/frame_0246.png>
+Package pdftex.def Info: frames/frame_0246.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0246.png>
+<a0,fr245>
+<frames/frame_0247.png, id=566, 1927.2pt x 1084.05pt>
+File: frames/frame_0247.png Graphic file (type png)
+<use frames/frame_0247.png>
+Package pdftex.def Info: frames/frame_0247.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0247.png> <a0,fr246>
+<frames/frame_0248.png, id=569, 1927.2pt x 1084.05pt>
+File: frames/frame_0248.png Graphic file (type png)
+<use frames/frame_0248.png>
+Package pdftex.def Info: frames/frame_0248.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0248.png>
+<a0,fr247>
+<frames/frame_0249.png, id=572, 1927.2pt x 1084.05pt>
+File: frames/frame_0249.png Graphic file (type png)
+<use frames/frame_0249.png>
+Package pdftex.def Info: frames/frame_0249.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0249.png> <a0,fr248>
+<frames/frame_0250.png, id=575, 1927.2pt x 1084.05pt>
+File: frames/frame_0250.png Graphic file (type png)
+<use frames/frame_0250.png>
+Package pdftex.def Info: frames/frame_0250.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0250.png>
+<a0,fr249>
+<frames/frame_0251.png, id=578, 1927.2pt x 1084.05pt>
+File: frames/frame_0251.png Graphic file (type png)
+<use frames/frame_0251.png>
+Package pdftex.def Info: frames/frame_0251.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0251.png> <a0,fr250>
+<frames/frame_0252.png, id=581, 1927.2pt x 1084.05pt>
+File: frames/frame_0252.png Graphic file (type png)
+<use frames/frame_0252.png>
+Package pdftex.def Info: frames/frame_0252.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0252.png>
+<a0,fr251>
+<frames/frame_0253.png, id=584, 1927.2pt x 1084.05pt>
+File: frames/frame_0253.png Graphic file (type png)
+<use frames/frame_0253.png>
+Package pdftex.def Info: frames/frame_0253.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0253.png> <a0,fr252>
+<frames/frame_0254.png, id=587, 1927.2pt x 1084.05pt>
+File: frames/frame_0254.png Graphic file (type png)
+<use frames/frame_0254.png>
+Package pdftex.def Info: frames/frame_0254.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0254.png>
+<a0,fr253>
+<frames/frame_0255.png, id=590, 1927.2pt x 1084.05pt>
+File: frames/frame_0255.png Graphic file (type png)
+<use frames/frame_0255.png>
+Package pdftex.def Info: frames/frame_0255.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0255.png> <a0,fr254>
+<frames/frame_0256.png, id=593, 1927.2pt x 1084.05pt>
+File: frames/frame_0256.png Graphic file (type png)
+<use frames/frame_0256.png>
+Package pdftex.def Info: frames/frame_0256.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0256.png>
+<a0,fr255>
+<frames/frame_0257.png, id=596, 1927.2pt x 1084.05pt>
+File: frames/frame_0257.png Graphic file (type png)
+<use frames/frame_0257.png>
+Package pdftex.def Info: frames/frame_0257.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0257.png> <a0,fr256>
+<frames/frame_0258.png, id=599, 1927.2pt x 1084.05pt>
+File: frames/frame_0258.png Graphic file (type png)
+<use frames/frame_0258.png>
+Package pdftex.def Info: frames/frame_0258.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0258.png>
+<a0,fr257>
+<frames/frame_0259.png, id=602, 1927.2pt x 1084.05pt>
+File: frames/frame_0259.png Graphic file (type png)
+<use frames/frame_0259.png>
+Package pdftex.def Info: frames/frame_0259.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0259.png> <a0,fr258>
+<frames/frame_0260.png, id=605, 1927.2pt x 1084.05pt>
+File: frames/frame_0260.png Graphic file (type png)
+<use frames/frame_0260.png>
+Package pdftex.def Info: frames/frame_0260.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0260.png>
+<a0,fr259>
+<frames/frame_0261.png, id=608, 1927.2pt x 1084.05pt>
+File: frames/frame_0261.png Graphic file (type png)
+<use frames/frame_0261.png>
+Package pdftex.def Info: frames/frame_0261.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0261.png> <a0,fr260>
+<frames/frame_0262.png, id=611, 1927.2pt x 1084.05pt>
+File: frames/frame_0262.png Graphic file (type png)
+<use frames/frame_0262.png>
+Package pdftex.def Info: frames/frame_0262.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0262.png>
+<a0,fr261>
+<frames/frame_0263.png, id=614, 1927.2pt x 1084.05pt>
+File: frames/frame_0263.png Graphic file (type png)
+<use frames/frame_0263.png>
+Package pdftex.def Info: frames/frame_0263.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0263.png> <a0,fr262>
+<frames/frame_0264.png, id=617, 1927.2pt x 1084.05pt>
+File: frames/frame_0264.png Graphic file (type png)
+<use frames/frame_0264.png>
+Package pdftex.def Info: frames/frame_0264.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0264.png>
+<a0,fr263>
+<frames/frame_0265.png, id=620, 1927.2pt x 1084.05pt>
+File: frames/frame_0265.png Graphic file (type png)
+<use frames/frame_0265.png>
+Package pdftex.def Info: frames/frame_0265.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0265.png> <a0,fr264>
+<frames/frame_0266.png, id=623, 1927.2pt x 1084.05pt>
+File: frames/frame_0266.png Graphic file (type png)
+<use frames/frame_0266.png>
+Package pdftex.def Info: frames/frame_0266.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0266.png>
+<a0,fr265>
+<frames/frame_0267.png, id=626, 1927.2pt x 1084.05pt>
+File: frames/frame_0267.png Graphic file (type png)
+<use frames/frame_0267.png>
+Package pdftex.def Info: frames/frame_0267.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0267.png> <a0,fr266>
+<frames/frame_0268.png, id=629, 1927.2pt x 1084.05pt>
+File: frames/frame_0268.png Graphic file (type png)
+<use frames/frame_0268.png>
+Package pdftex.def Info: frames/frame_0268.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0268.png>
+<a0,fr267>
+<frames/frame_0269.png, id=632, 1927.2pt x 1084.05pt>
+File: frames/frame_0269.png Graphic file (type png)
+<use frames/frame_0269.png>
+Package pdftex.def Info: frames/frame_0269.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0269.png> <a0,fr268>
+<frames/frame_0270.png, id=635, 1927.2pt x 1084.05pt>
+File: frames/frame_0270.png Graphic file (type png)
+<use frames/frame_0270.png>
+Package pdftex.def Info: frames/frame_0270.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0270.png>
+<a0,fr269>
+<frames/frame_0271.png, id=638, 1927.2pt x 1084.05pt>
+File: frames/frame_0271.png Graphic file (type png)
+<use frames/frame_0271.png>
+Package pdftex.def Info: frames/frame_0271.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0271.png> <a0,fr270>
+<frames/frame_0272.png, id=641, 1927.2pt x 1084.05pt>
+File: frames/frame_0272.png Graphic file (type png)
+<use frames/frame_0272.png>
+Package pdftex.def Info: frames/frame_0272.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0272.png>
+<a0,fr271>
+<frames/frame_0273.png, id=644, 1927.2pt x 1084.05pt>
+File: frames/frame_0273.png Graphic file (type png)
+<use frames/frame_0273.png>
+Package pdftex.def Info: frames/frame_0273.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0273.png> <a0,fr272>
+<frames/frame_0274.png, id=647, 1927.2pt x 1084.05pt>
+File: frames/frame_0274.png Graphic file (type png)
+<use frames/frame_0274.png>
+Package pdftex.def Info: frames/frame_0274.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0274.png>
+<a0,fr273>
+<frames/frame_0275.png, id=650, 1927.2pt x 1084.05pt>
+File: frames/frame_0275.png Graphic file (type png)
+<use frames/frame_0275.png>
+Package pdftex.def Info: frames/frame_0275.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0275.png> <a0,fr274>
+<frames/frame_0276.png, id=653, 1927.2pt x 1084.05pt>
+File: frames/frame_0276.png Graphic file (type png)
+<use frames/frame_0276.png>
+Package pdftex.def Info: frames/frame_0276.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0276.png>
+<a0,fr275>
+<frames/frame_0277.png, id=656, 1927.2pt x 1084.05pt>
+File: frames/frame_0277.png Graphic file (type png)
+<use frames/frame_0277.png>
+Package pdftex.def Info: frames/frame_0277.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0277.png> <a0,fr276>
+<frames/frame_0278.png, id=659, 1927.2pt x 1084.05pt>
+File: frames/frame_0278.png Graphic file (type png)
+<use frames/frame_0278.png>
+Package pdftex.def Info: frames/frame_0278.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0278.png>
+<a0,fr277>
+<frames/frame_0279.png, id=662, 1927.2pt x 1084.05pt>
+File: frames/frame_0279.png Graphic file (type png)
+<use frames/frame_0279.png>
+Package pdftex.def Info: frames/frame_0279.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0279.png> <a0,fr278>
+<frames/frame_0280.png, id=665, 1927.2pt x 1084.05pt>
+File: frames/frame_0280.png Graphic file (type png)
+<use frames/frame_0280.png>
+Package pdftex.def Info: frames/frame_0280.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0280.png>
+<a0,fr279>
+<frames/frame_0281.png, id=668, 1927.2pt x 1084.05pt>
+File: frames/frame_0281.png Graphic file (type png)
+<use frames/frame_0281.png>
+Package pdftex.def Info: frames/frame_0281.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0281.png> <a0,fr280>
+<frames/frame_0282.png, id=671, 1927.2pt x 1084.05pt>
+File: frames/frame_0282.png Graphic file (type png)
+<use frames/frame_0282.png>
+Package pdftex.def Info: frames/frame_0282.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0282.png>
+<a0,fr281>
+<frames/frame_0283.png, id=674, 1927.2pt x 1084.05pt>
+File: frames/frame_0283.png Graphic file (type png)
+<use frames/frame_0283.png>
+Package pdftex.def Info: frames/frame_0283.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0283.png> <a0,fr282>
+<frames/frame_0284.png, id=677, 1927.2pt x 1084.05pt>
+File: frames/frame_0284.png Graphic file (type png)
+<use frames/frame_0284.png>
+Package pdftex.def Info: frames/frame_0284.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0284.png>
+<a0,fr283>
+<frames/frame_0285.png, id=680, 1927.2pt x 1084.05pt>
+File: frames/frame_0285.png Graphic file (type png)
+<use frames/frame_0285.png>
+Package pdftex.def Info: frames/frame_0285.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0285.png> <a0,fr284>
+<frames/frame_0286.png, id=683, 1927.2pt x 1084.05pt>
+File: frames/frame_0286.png Graphic file (type png)
+<use frames/frame_0286.png>
+Package pdftex.def Info: frames/frame_0286.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0286.png>
+<a0,fr285>
+<frames/frame_0287.png, id=686, 1927.2pt x 1084.05pt>
+File: frames/frame_0287.png Graphic file (type png)
+<use frames/frame_0287.png>
+Package pdftex.def Info: frames/frame_0287.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0287.png> <a0,fr286>
+<frames/frame_0288.png, id=689, 1927.2pt x 1084.05pt>
+File: frames/frame_0288.png Graphic file (type png)
+<use frames/frame_0288.png>
+Package pdftex.def Info: frames/frame_0288.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0288.png>
+<a0,fr287>
+<frames/frame_0289.png, id=692, 1927.2pt x 1084.05pt>
+File: frames/frame_0289.png Graphic file (type png)
+<use frames/frame_0289.png>
+Package pdftex.def Info: frames/frame_0289.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0289.png> <a0,fr288>
+<frames/frame_0290.png, id=695, 1927.2pt x 1084.05pt>
+File: frames/frame_0290.png Graphic file (type png)
+<use frames/frame_0290.png>
+Package pdftex.def Info: frames/frame_0290.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0290.png>
+<a0,fr289>
+<frames/frame_0291.png, id=698, 1927.2pt x 1084.05pt>
+File: frames/frame_0291.png Graphic file (type png)
+<use frames/frame_0291.png>
+Package pdftex.def Info: frames/frame_0291.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0291.png> <a0,fr290>
+<frames/frame_0292.png, id=701, 1927.2pt x 1084.05pt>
+File: frames/frame_0292.png Graphic file (type png)
+<use frames/frame_0292.png>
+Package pdftex.def Info: frames/frame_0292.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0292.png>
+<a0,fr291>
+<frames/frame_0293.png, id=704, 1927.2pt x 1084.05pt>
+File: frames/frame_0293.png Graphic file (type png)
+<use frames/frame_0293.png>
+Package pdftex.def Info: frames/frame_0293.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0293.png> <a0,fr292>
+<frames/frame_0294.png, id=707, 1927.2pt x 1084.05pt>
+File: frames/frame_0294.png Graphic file (type png)
+<use frames/frame_0294.png>
+Package pdftex.def Info: frames/frame_0294.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0294.png>
+<a0,fr293>
+<frames/frame_0295.png, id=710, 1927.2pt x 1084.05pt>
+File: frames/frame_0295.png Graphic file (type png)
+<use frames/frame_0295.png>
+Package pdftex.def Info: frames/frame_0295.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0295.png> <a0,fr294>
+<frames/frame_0296.png, id=713, 1927.2pt x 1084.05pt>
+File: frames/frame_0296.png Graphic file (type png)
+<use frames/frame_0296.png>
+Package pdftex.def Info: frames/frame_0296.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0296.png>
+<a0,fr295>
+<frames/frame_0297.png, id=716, 1927.2pt x 1084.05pt>
+File: frames/frame_0297.png Graphic file (type png)
+<use frames/frame_0297.png>
+Package pdftex.def Info: frames/frame_0297.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0297.png> <a0,fr296>
+<frames/frame_0298.png, id=719, 1927.2pt x 1084.05pt>
+File: frames/frame_0298.png Graphic file (type png)
+<use frames/frame_0298.png>
+Package pdftex.def Info: frames/frame_0298.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0298.png>
+<a0,fr297>
+<frames/frame_0299.png, id=722, 1927.2pt x 1084.05pt>
+File: frames/frame_0299.png Graphic file (type png)
+<use frames/frame_0299.png>
+Package pdftex.def Info: frames/frame_0299.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0299.png> <a0,fr298>
+<frames/frame_0300.png, id=725, 1927.2pt x 1084.05pt>
+File: frames/frame_0300.png Graphic file (type png)
+<use frames/frame_0300.png>
+Package pdftex.def Info: frames/frame_0300.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0300.png>
+<a0,fr299>
+<frames/frame_0301.png, id=728, 1927.2pt x 1084.05pt>
+File: frames/frame_0301.png Graphic file (type png)
+<use frames/frame_0301.png>
+Package pdftex.def Info: frames/frame_0301.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0301.png> <a0,fr300>
+<frames/frame_0302.png, id=731, 1927.2pt x 1084.05pt>
+File: frames/frame_0302.png Graphic file (type png)
+<use frames/frame_0302.png>
+Package pdftex.def Info: frames/frame_0302.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0302.png>
+<a0,fr301>
+<frames/frame_0303.png, id=734, 1927.2pt x 1084.05pt>
+File: frames/frame_0303.png Graphic file (type png)
+<use frames/frame_0303.png>
+Package pdftex.def Info: frames/frame_0303.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0303.png> <a0,fr302>
+<frames/frame_0304.png, id=737, 1927.2pt x 1084.05pt>
+File: frames/frame_0304.png Graphic file (type png)
+<use frames/frame_0304.png>
+Package pdftex.def Info: frames/frame_0304.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0304.png>
+<a0,fr303>
+<frames/frame_0305.png, id=740, 1927.2pt x 1084.05pt>
+File: frames/frame_0305.png Graphic file (type png)
+<use frames/frame_0305.png>
+Package pdftex.def Info: frames/frame_0305.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0305.png> <a0,fr304>
+<frames/frame_0306.png, id=743, 1927.2pt x 1084.05pt>
+File: frames/frame_0306.png Graphic file (type png)
+<use frames/frame_0306.png>
+Package pdftex.def Info: frames/frame_0306.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0306.png>
+<a0,fr305>
+<frames/frame_0307.png, id=746, 1927.2pt x 1084.05pt>
+File: frames/frame_0307.png Graphic file (type png)
+<use frames/frame_0307.png>
+Package pdftex.def Info: frames/frame_0307.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0307.png> <a0,fr306>
+<frames/frame_0308.png, id=749, 1927.2pt x 1084.05pt>
+File: frames/frame_0308.png Graphic file (type png)
+<use frames/frame_0308.png>
+Package pdftex.def Info: frames/frame_0308.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0308.png>
+<a0,fr307>
+<frames/frame_0309.png, id=752, 1927.2pt x 1084.05pt>
+File: frames/frame_0309.png Graphic file (type png)
+<use frames/frame_0309.png>
+Package pdftex.def Info: frames/frame_0309.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0309.png> <a0,fr308>
+<frames/frame_0310.png, id=755, 1927.2pt x 1084.05pt>
+File: frames/frame_0310.png Graphic file (type png)
+<use frames/frame_0310.png>
+Package pdftex.def Info: frames/frame_0310.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0310.png>
+<a0,fr309>
+<frames/frame_0311.png, id=758, 1927.2pt x 1084.05pt>
+File: frames/frame_0311.png Graphic file (type png)
+<use frames/frame_0311.png>
+Package pdftex.def Info: frames/frame_0311.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0311.png> <a0,fr310>
+<frames/frame_0312.png, id=761, 1927.2pt x 1084.05pt>
+File: frames/frame_0312.png Graphic file (type png)
+<use frames/frame_0312.png>
+Package pdftex.def Info: frames/frame_0312.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0312.png>
+<a0,fr311> <a0,fr312> <a0,fr313> <a0,fr314> <a0,fr315> <a0,fr316> <a0,fr317>
+<a0,fr318> <a0,fr319>
+<frames/frame_0321.png, id=764, 1927.2pt x 1084.05pt>
+File: frames/frame_0321.png Graphic file (type png)
+<use frames/frame_0321.png>
+Package pdftex.def Info: frames/frame_0321.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0321.png> <a0,fr320>
+<frames/frame_0322.png, id=767, 1927.2pt x 1084.05pt>
+File: frames/frame_0322.png Graphic file (type png)
+<use frames/frame_0322.png>
+Package pdftex.def Info: frames/frame_0322.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0322.png> <a0,fr321>
+<frames/frame_0323.png, id=770, 1927.2pt x 1084.05pt>
+File: frames/frame_0323.png Graphic file (type png)
+<use frames/frame_0323.png>
+Package pdftex.def Info: frames/frame_0323.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0323.png> <a0,fr322>
+<frames/frame_0324.png, id=773, 1927.2pt x 1084.05pt>
+File: frames/frame_0324.png Graphic file (type png)
+<use frames/frame_0324.png>
+Package pdftex.def Info: frames/frame_0324.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0324.png> <a0,fr323>
+<frames/frame_0325.png, id=776, 1927.2pt x 1084.05pt>
+File: frames/frame_0325.png Graphic file (type png)
+<use frames/frame_0325.png>
+Package pdftex.def Info: frames/frame_0325.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0325.png> <a0,fr324>
+<frames/frame_0326.png, id=779, 1927.2pt x 1084.05pt>
+File: frames/frame_0326.png Graphic file (type png)
+<use frames/frame_0326.png>
+Package pdftex.def Info: frames/frame_0326.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0326.png>
+<a0,fr325>
+<frames/frame_0327.png, id=782, 1927.2pt x 1084.05pt>
+File: frames/frame_0327.png Graphic file (type png)
+<use frames/frame_0327.png>
+Package pdftex.def Info: frames/frame_0327.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0327.png> <a0,fr326>
+<frames/frame_0328.png, id=785, 1927.2pt x 1084.05pt>
+File: frames/frame_0328.png Graphic file (type png)
+<use frames/frame_0328.png>
+Package pdftex.def Info: frames/frame_0328.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0328.png>
+<a0,fr327>
+<frames/frame_0329.png, id=788, 1927.2pt x 1084.05pt>
+File: frames/frame_0329.png Graphic file (type png)
+<use frames/frame_0329.png>
+Package pdftex.def Info: frames/frame_0329.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0329.png> <a0,fr328>
+<frames/frame_0330.png, id=791, 1927.2pt x 1084.05pt>
+File: frames/frame_0330.png Graphic file (type png)
+<use frames/frame_0330.png>
+Package pdftex.def Info: frames/frame_0330.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0330.png>
+<a0,fr329>
+<frames/frame_0331.png, id=794, 1927.2pt x 1084.05pt>
+File: frames/frame_0331.png Graphic file (type png)
+<use frames/frame_0331.png>
+Package pdftex.def Info: frames/frame_0331.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0331.png> <a0,fr330>
+<frames/frame_0332.png, id=797, 1927.2pt x 1084.05pt>
+File: frames/frame_0332.png Graphic file (type png)
+<use frames/frame_0332.png>
+Package pdftex.def Info: frames/frame_0332.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0332.png>
+<a0,fr331>
+<frames/frame_0333.png, id=800, 1927.2pt x 1084.05pt>
+File: frames/frame_0333.png Graphic file (type png)
+<use frames/frame_0333.png>
+Package pdftex.def Info: frames/frame_0333.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0333.png> <a0,fr332>
+<frames/frame_0334.png, id=803, 1927.2pt x 1084.05pt>
+File: frames/frame_0334.png Graphic file (type png)
+<use frames/frame_0334.png>
+Package pdftex.def Info: frames/frame_0334.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0334.png>
+<a0,fr333>
+<frames/frame_0335.png, id=806, 1927.2pt x 1084.05pt>
+File: frames/frame_0335.png Graphic file (type png)
+<use frames/frame_0335.png>
+Package pdftex.def Info: frames/frame_0335.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0335.png> <a0,fr334>
+<frames/frame_0336.png, id=809, 1927.2pt x 1084.05pt>
+File: frames/frame_0336.png Graphic file (type png)
+<use frames/frame_0336.png>
+Package pdftex.def Info: frames/frame_0336.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0336.png>
+<a0,fr335>
+<frames/frame_0337.png, id=812, 1927.2pt x 1084.05pt>
+File: frames/frame_0337.png Graphic file (type png)
+<use frames/frame_0337.png>
+Package pdftex.def Info: frames/frame_0337.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0337.png> <a0,fr336>
+<frames/frame_0338.png, id=815, 1927.2pt x 1084.05pt>
+File: frames/frame_0338.png Graphic file (type png)
+<use frames/frame_0338.png>
+Package pdftex.def Info: frames/frame_0338.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0338.png>
+<a0,fr337>
+<frames/frame_0339.png, id=818, 1927.2pt x 1084.05pt>
+File: frames/frame_0339.png Graphic file (type png)
+<use frames/frame_0339.png>
+Package pdftex.def Info: frames/frame_0339.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0339.png> <a0,fr338>
+<frames/frame_0340.png, id=821, 1927.2pt x 1084.05pt>
+File: frames/frame_0340.png Graphic file (type png)
+<use frames/frame_0340.png>
+Package pdftex.def Info: frames/frame_0340.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0340.png>
+<a0,fr339>
+<frames/frame_0341.png, id=824, 1927.2pt x 1084.05pt>
+File: frames/frame_0341.png Graphic file (type png)
+<use frames/frame_0341.png>
+Package pdftex.def Info: frames/frame_0341.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0341.png> <a0,fr340>
+<frames/frame_0342.png, id=827, 1927.2pt x 1084.05pt>
+File: frames/frame_0342.png Graphic file (type png)
+<use frames/frame_0342.png>
+Package pdftex.def Info: frames/frame_0342.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0342.png>
+<a0,fr341>
+<frames/frame_0343.png, id=830, 1927.2pt x 1084.05pt>
+File: frames/frame_0343.png Graphic file (type png)
+<use frames/frame_0343.png>
+Package pdftex.def Info: frames/frame_0343.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0343.png> <a0,fr342>
+<frames/frame_0344.png, id=833, 1927.2pt x 1084.05pt>
+File: frames/frame_0344.png Graphic file (type png)
+<use frames/frame_0344.png>
+Package pdftex.def Info: frames/frame_0344.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0344.png>
+<a0,fr343>
+<frames/frame_0345.png, id=836, 1927.2pt x 1084.05pt>
+File: frames/frame_0345.png Graphic file (type png)
+<use frames/frame_0345.png>
+Package pdftex.def Info: frames/frame_0345.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0345.png> <a0,fr344>
+<frames/frame_0346.png, id=839, 1927.2pt x 1084.05pt>
+File: frames/frame_0346.png Graphic file (type png)
+<use frames/frame_0346.png>
+Package pdftex.def Info: frames/frame_0346.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0346.png>
+<a0,fr345>
+<frames/frame_0347.png, id=842, 1927.2pt x 1084.05pt>
+File: frames/frame_0347.png Graphic file (type png)
+<use frames/frame_0347.png>
+Package pdftex.def Info: frames/frame_0347.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0347.png> <a0,fr346>
+<frames/frame_0348.png, id=845, 1927.2pt x 1084.05pt>
+File: frames/frame_0348.png Graphic file (type png)
+<use frames/frame_0348.png>
+Package pdftex.def Info: frames/frame_0348.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0348.png>
+<a0,fr347>
+<frames/frame_0349.png, id=848, 1927.2pt x 1084.05pt>
+File: frames/frame_0349.png Graphic file (type png)
+<use frames/frame_0349.png>
+Package pdftex.def Info: frames/frame_0349.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0349.png> <a0,fr348>
+<frames/frame_0350.png, id=851, 1927.2pt x 1084.05pt>
+File: frames/frame_0350.png Graphic file (type png)
+<use frames/frame_0350.png>
+Package pdftex.def Info: frames/frame_0350.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0350.png>
+<a0,fr349>
+<frames/frame_0351.png, id=854, 1927.2pt x 1084.05pt>
+File: frames/frame_0351.png Graphic file (type png)
+<use frames/frame_0351.png>
+Package pdftex.def Info: frames/frame_0351.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0351.png> <a0,fr350>
+<frames/frame_0352.png, id=857, 1927.2pt x 1084.05pt>
+File: frames/frame_0352.png Graphic file (type png)
+<use frames/frame_0352.png>
+Package pdftex.def Info: frames/frame_0352.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0352.png>
+<a0,fr351>
+<frames/frame_0353.png, id=860, 1927.2pt x 1084.05pt>
+File: frames/frame_0353.png Graphic file (type png)
+<use frames/frame_0353.png>
+Package pdftex.def Info: frames/frame_0353.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0353.png> <a0,fr352>
+<frames/frame_0354.png, id=863, 1927.2pt x 1084.05pt>
+File: frames/frame_0354.png Graphic file (type png)
+<use frames/frame_0354.png>
+Package pdftex.def Info: frames/frame_0354.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0354.png>
+<a0,fr353>
+<frames/frame_0355.png, id=866, 1927.2pt x 1084.05pt>
+File: frames/frame_0355.png Graphic file (type png)
+<use frames/frame_0355.png>
+Package pdftex.def Info: frames/frame_0355.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0355.png> <a0,fr354> <a0,fr355> <a0,fr356>
+<a0,fr357> <a0,fr358> <a0,fr359> <a0,fr360> <a0,fr361> <a0,fr362> <a0,fr363>
+<a0,fr364> <a0,fr365> <a0,fr366> <a0,fr367> <a0,fr368> <a0,fr369> <a0,fr370>
+<a0,fr371> <a0,fr372> <a0,fr373> <a0,fr374>
+<frames/frame_0376.png, id=869, 1927.2pt x 1084.05pt>
+File: frames/frame_0376.png Graphic file (type png)
+<use frames/frame_0376.png>
+Package pdftex.def Info: frames/frame_0376.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0376.png>
+<a0,fr375>
+<frames/frame_0377.png, id=872, 1927.2pt x 1084.05pt>
+File: frames/frame_0377.png Graphic file (type png)
+<use frames/frame_0377.png>
+Package pdftex.def Info: frames/frame_0377.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0377.png> <a0,fr376>
+<frames/frame_0378.png, id=875, 1927.2pt x 1084.05pt>
+File: frames/frame_0378.png Graphic file (type png)
+<use frames/frame_0378.png>
+Package pdftex.def Info: frames/frame_0378.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0378.png>
+<a0,fr377>
+<frames/frame_0379.png, id=878, 1927.2pt x 1084.05pt>
+File: frames/frame_0379.png Graphic file (type png)
+<use frames/frame_0379.png>
+Package pdftex.def Info: frames/frame_0379.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0379.png> <a0,fr378>
+<frames/frame_0380.png, id=881, 1927.2pt x 1084.05pt>
+File: frames/frame_0380.png Graphic file (type png)
+<use frames/frame_0380.png>
+Package pdftex.def Info: frames/frame_0380.png  used on input line 74.
+(pdftex.def)             Requested size: 1927.19533pt x 1084.04736pt.
+ <./frames/frame_0380.png>
+<a0,fr379> <a0,fr380> <a0,fr381> <a0,fr382> <a0,fr383> <a0,fr384> <a0,fr385>
+<a0,fr386> <a0,fr387> <a0,fr388> <a0,fr389> <a0,fr390> <a0,fr391> <a0,fr392>
+<a0,fr393> <a0,fr394> <a0,fr395> <a0,fr396> <a0,fr397> <a0,fr398> <a0,fr399>
+<a0,fr400> <a0,fr401> <a0,fr402>
+
+[2
+
+]
+\tf@nav=\write8
+\openout8 = `scitech-conference-2026-presentation.nav'.
+
+\tf@toc=\write9
+\openout9 = `scitech-conference-2026-presentation.toc'.
+
+\tf@snm=\write10
+\openout10 = `scitech-conference-2026-presentation.snm'.
+
+ (scitech-conference-2026-presentation.aux)
+ ***********
+LaTeX2e <2024-06-01> patch level 2
+L3 programming layer <2024-09-10>
+ ***********
+Package rerunfilecheck Info: File `scitech-conference-2026-presentation.out' ha
+s not changed.
+(rerunfilecheck)             Checksum: D41D8CD98F00B204E9800998ECF8427E;0.
+Package logreq Info: Writing requests to 'scitech-conference-2026-presentation.
+run.xml'.
+\openout1 = `scitech-conference-2026-presentation.run.xml'.
+
+ ) 
+Here is how much of TeX's memory you used:
+ 49776 strings out of 473899
+ 1079045 string characters out of 5726499
+ 1806168 words of memory out of 5000000
+ 71903 multiletter control sequences out of 15000+600000
+ 560876 words of font info for 45 fonts, out of 8000000 for 9000
+ 1141 hyphenation exceptions out of 8191
+ 128i,15n,123p,1215b,1860s stack positions out of 10000i,1000n,20000p,200000b,200000s
+<C:/Users/pascu/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/
+cmss10.pfb><C:/Users/pascu/AppData/Local/Programs/MiKTeX/fonts/type1/public/ams
+fonts/cm/cmss12.pfb><C:/Users/pascu/AppData/Local/Programs/MiKTeX/fonts/type1/p
+ublic/amsfonts/cm/cmss8.pfb>
+Output written on scitech-conference-2026-presentation.pdf (2 pages, 25015409 b
+ytes).
+PDF statistics:
+ 1315 PDF objects out of 1440 (max. 8388607)
+ 5 named destinations out of 1000 (max. 500000)
+ 3206 words of extra memory for PDF output out of 10000 (max. 10000000)
+
