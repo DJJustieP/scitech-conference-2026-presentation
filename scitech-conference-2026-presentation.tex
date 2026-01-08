@@ -24,6 +24,8 @@
 \usepackage{tabularray}
 \usepackage{color}
 \usepackage{pifont}
+\usepackage{multimedia}
+\usepackage{multirow}
 \usepackage[backend=biber, style=numeric, isbn=false, url=false, eprint=false]{biblatex}
 
 % Theme and Color Configuration
@@ -52,11 +54,11 @@
 \renewcommand{\figurename}{}
 
 % Document Metadata
-\title[Flow Control: Methods and Applications III]{
-    Progress in the Application of an Aerodynamic Shape Optimization Capability using Hybrid Laminar Flow Control to Airfoils and Infinite Swept Wings
+\title[HLFC Technology and Prediction Methods]{
+    Advancements in Aerodynamic Shape Optimization with Hybrid Laminar Flow Control for Infinite Swept and Finite Wings at Cruise Conditions
 }
 \author[Justin Pascual]{Justin Pascual, Dr. David W. Zingg}
-\date{January 6, 2025}
+\date{January 13, 2025}
 \institute[]{University of Toronto Institute for Aerospace Studies \\}
 %\titlegraphic{\includegraphics[height=1.5cm]{UTIAS_logo.png}}
 
@@ -69,793 +71,362 @@
     \maketitle
 \end{frame}
 
-\begin{frame}{HD Animation}
-\animategraphics[autoplay,loop,width=\linewidth]{60}{frames/frame_}{0001}{0403}
+% Motivation Frame
+\begin{frame}
+    \frametitle{Motivation and Design Challenges}
+    \begin{itemize}
+        \item Hybrid laminar flow control (HLFC) combines the wing shaping aspect of natural laminar flow (NLF) with strategically applied suction
+        \item This technique delays transition, reducing viscous drag, which constitutes 50\% of the overall drag of an aircraft (Bushnell, 1992)
+        \item NLF application is limited to moderate Reynolds numbers and sweep applications due to conflicting pressure gradient requirements for Tollmien-Schlichting (TS) and crossflow (CF) instabilities
+        \item Boundary-layer suction suppresses both TS and CF instabilities, enabling designs at higher Reynolds numbers and sweep angles than possible with NLF
+        \item Implementation challenges include:
+        \begin{itemize}
+            \item Surface contamination
+            \item Weight of the suction system
+            \item Net power consumption
+        \end{itemize}
+    \end{itemize}
+\end{frame}
+
+% Background: Transition Mechanisms Frame
+\begin{frame}
+    \frametitle{Background: Transition Mechanisms}
+    \vspace{3mm}
+    \begin{columns}[T]
+        \column{.49\textwidth}
+        \centering
+        \textbf{Tollmien-Schlichting Instabilities}
+        \vspace{5mm}
+        \begin{itemize}
+            \item Viscous instability waves that occur in the streamwise direction and are amplified by freestream disturbances and adverse pressure gradients
+        \end{itemize}
+
+        \column{.49\textwidth}
+        \centering
+        \textbf{Crossflow Instabilities}
+        \vspace{5mm}
+        \begin{itemize}
+            \item Crossflow vortices destabilize a boundary layer by creating inflection points in the transverse velocity profile
+        \end{itemize}
+    \end{columns}
+    \begin{figure}
+        \centering
+        \includegraphics[height=\textheight, width=\textwidth, keepaspectratio]{instabilities_ts_cf.png}
+    \end{figure}
+\end{frame}
+
+% Objectives Frame
+\begin{frame}{Objectives}
+    \vspace{0.75cm}
+    \begin{beamercolorbox}[wd=\textwidth, rounded=true, shadow=true]{block body}
+        Integrate boundary-layer suction into aerodynamic shape optimization coupled to a boundary-layer transition-prediction model for application to the design of swept wings at operating conditions appropriate for HLFC.
+    \end{beamercolorbox}
+    \vspace{0.75cm}
+    Focus on:
+    \begin{itemize}
+        \item Validating the suction methodology through experimental benchmark cases for flat plates and airfoils
+        \item Demonstrating the effectiveness of boundary-layer suction at HLFC appropriate conditions
+    \end{itemize}
+\end{frame}
+
+% Methodology: Aerodynamic Shape Optimization
+\begin{frame} 
+    \frametitle{Methodology: Aerodynamic Shape Optimization}
+    \setbeamerfont{footnote}{size=\tiny}
+    \setcounter{footnote}{0}
+        \setlength\itemsep{1.5em}
+        Performed using the University of Toronto's high-fidelity aerodynamic shape optimization framework, Jetstream, with the following components:
+        \begin{itemize}
+            \setlength\itemsep{1.0em}
+            \item Newton-Krylov-Schur RANS-based flow solver 
+            \item SA-sLM2015cc transition prediction model\footfullcite{piotrowski_smooth_2021}\footfullcite{piotrowski_compressibility_2023}
+            \item Gradient-based optimization algorithm - SNOPT
+            \item Geometry control technique using axial and free-form deformation
+            \item Geometry parameterization via B-spline patches combined with integrated mesh deformation based on B-spline volumes
+            \item Suction boundary condition
+        \end{itemize}
+\end{frame}
+
+% Methodology: Transition Prediction Model
+\begin{frame} 
+    \frametitle{Methodology: Transition Prediction Model}
+    \setbeamerfont{footnote}{size=\tiny}
+    \setcounter{footnote}{0}
+    \textbf{SA-sLM2015cc Transition Model (Piotrowski and Zingg\footfullcite{piotrowski_smooth_2021} \footfullcite{piotrowski_compressibility_2023}):}
+    \begin{itemize}
+        \setlength\itemsep{1.5em}
+        \item Two-equation transport model based on the $\gamma-Re_{\theta t}$ model for TS and CF instabilities (Langtry and Menter, 2015)
+        \item Coupled with the one-equation Spalart-Allmaras (SA) turbulence model through the $\gamma$ term, where $\gamma$ scales the SA model production term
+        \item The non-smooth and stiff functions of the LM2015 model were replaced to create a smooth transition model, SA-sLM2015
+        \item Compressibility corrections were added to the transition model to approximate the stabilizing effect of flow compressibility at transonic flight conditions
+    \end{itemize}
+\end{frame}
+
+% Methodology: Suction Boundary Condition
+\begin{frame} 
+    \frametitle{Methodology: Suction Boundary Condition}
+    \setbeamerfont{footnote}{size=\tiny}
+    \setcounter{footnote}{0}
+    \vspace{5mm}
+    \begin{itemize}
+        \item Suction is modeled as a no-slip wall with a negative normal velocity and uses summation-by-parts operators and simultaneous approximation terms (SATs) to enforce the boundary condition
+        \item User-defined local suction coefficient, $C_Q$, is specified at each node
+        \[ C_Q = \frac{-v_w}{U_\infty} \]
+       	\item The drag over a suction region defined by Fehrs\footfullcite{Fehrs2020-qg} is defined as:
+       	\[ C_{\text{D,suc}} = 2 \cdot C_Q \]
+    \end{itemize}
 \end{frame}
 
 
-%% Motivation Frame
-%\begin{frame}
-%    \frametitle{Motivation and Design Challenges}
-%    \begin{itemize}
-%        \item Hybrid laminar flow control (HLFC) combines the wing shaping aspect of natural laminar flow (NLF) with strategically applied suction.
-%        \item This technique delays transition, reducing viscous drag, which constitutes 50\% of the overall drag of an aircraft (Bushnell, 1992).
-%        \item NLF application is limited to moderate Reynolds numbers and sweep applications due to conflicting pressure gradient requirements for Tollmien-Schlichting (TS) and crossflow (CF) instabilities.
-%        \item Boundary-layer suction suppresses both TS and CF instabilities, enabling designs at higher Reynolds numbers and sweep angles than possible with NLF.
-%        \item Implementation challenges include:
-%        \begin{itemize}
-%            \item Weather conditions
-%            \item Weight of the suction system
-%            \item Net power consumption
-%        \end{itemize}
-%    \end{itemize}
-%\end{frame}
-%
-%% Background: Transition Mechanisms Frame
-%\begin{frame}
-%    \frametitle{Background: Transition Mechanisms}
-%    \vspace{3mm}
-%    \begin{columns}[T]
-%        \column{.49\textwidth}
-%        \centering
-%        \textbf{Tollmien-Schlichting Instabilities}
-%        \vspace{5mm}
-%        \begin{itemize}
-%            \item Viscous instability waves that occur in the streamwise direction and are amplified by freestream disturbances and adverse pressure gradients.
-%        \end{itemize}
-%
-%        \column{.49\textwidth}
-%        \centering
-%        \textbf{Crossflow Instabilities}
-%        \vspace{5mm}
-%        \begin{itemize}
-%            \item Crossflow vortices destabilize a boundary layer by creating inflection points in the transverse velocity profile.
-%        \end{itemize}
-%    \end{columns}
-%    \begin{figure}
-%        \centering
-%        \includegraphics[height=\textheight, width=\textwidth, keepaspectratio]{instabilities_ts_cf.png}
-%    \end{figure}
-%\end{frame}
-%
-%% Objectives Frame
-%\begin{frame}{Objectives}
-%    \vspace{0.75cm}
-%    \begin{beamercolorbox}[wd=\textwidth, rounded=true, shadow=true]{block body}
-%        Integrate boundary-layer suction into aerodynamic shape optimization coupled to a boundary-layer transition-prediction model for application to the design of swept wings.
-%    \end{beamercolorbox}
-%    \vspace{0.75cm}
-%    Focus on:
-%    \begin{itemize}
-%        \item Develop an effective methodology to model boundary-layer suction.
-%        \item Demonstrate that this methodology performs as expected with a laminar-turbulent transition model.
-%    \end{itemize}
-%\end{frame}
-%
-%% Methodology: Aerodynamic Shape Optimization
-%\begin{frame} 
-%    \frametitle{Methodology: Aerodynamic Shape Optimization}
-%    \setbeamerfont{footnote}{size=\tiny}
-%    \setcounter{footnote}{0}
-%    \begin{itemize}
-%        \setlength\itemsep{1.5em}
-%        \item Performed using the University of Toronto's high-fidelity aerodynamic shape optimization framework, Jetstream, with the following components:
-%        \begin{itemize}
-%            \setlength\itemsep{1.0em}
-%            \item Newton-Krylov-Schur RANS-based flow solver 
-%            \item SA-sLM2015cc transition prediction model\footfullcite{piotrowski_smooth_2021}\footfullcite{piotrowski_compressibility_2023}
-%            \item Gradient-based optimization algorithm - SNOPT
-%            \item Geometry control technique using axial and free-form deformation (FFD)
-%            \item Geometry parameterization via B-spline patches combined with integrated mesh deformation based on B-spline volumes
-%            \item Suction boundary condition
-%        \end{itemize}
-%    \end{itemize}
-%\end{frame}
-%
-%% Methodology: Transition Prediction Model
-%\begin{frame} 
-%    \frametitle{Methodology: Transition Prediction Model}
-%    \setbeamerfont{footnote}{size=\tiny}
-%    \setcounter{footnote}{0}
-%    \textbf{SA-sLM2015cc Transition Model (Piotrowski and Zingg\footfullcite{piotrowski_smooth_2021}\footfullcite{piotrowski_compressibility_2023}):}
-%    \begin{itemize}
-%        \setlength\itemsep{1.5em}
-%        \item Based on the $\gamma-Re_{\theta t}$ model for TS and CF instabilities (Langtry and Menter, 2015).
-%        \item Consists of two transport equations; one for the momentum-thickness Reynolds number ($Re_{\theta t}$) and one for intermittency ($\gamma$).
-%        \item Coupled with the one-equation Spalart-Allmaras (SA) turbulence model through the $\gamma$ term, where $\gamma$ scales the SA model production term:
-%            \[
-%            \tilde{P}_{\tilde{\nu}} = \gamma P_{\tilde{\nu}}
-%            \]
-%    \end{itemize}
-%\end{frame}
-%
-%% Methodology: Additional Transition Prediction Details
-%\begin{frame} 
-%    \frametitle{Methodology: Transition Prediction Model}
-%    \setbeamerfont{footnote}{size=\tiny}
-%    \setcounter{footnote}{0}
-%    \textbf{SA-sLM2015cc Transition Model (Piotrowski and Zingg\footfullcite{piotrowski_smooth_2021}\footfullcite{piotrowski_compressibility_2023}):}
-%    \begin{itemize}
-%        \setlength\itemsep{1.5em}
-%        \item The non-smooth and stiff functions of the LM2015 model were replaced to create a smooth transition model, SA-sLM2015, that ensures a smooth design space and better numerical performance   
-%   		\item Compressibility corrections were added to the transition model to approximate the stabilizing effect of flow compressibility on TS instabilities and CF instabilities at transonic flight conditions and create the SA-sLM2015cc model
-%    \end{itemize}
-%\end{frame}
-%
-%% Methodology: Suction Boundary Condition
-%\begin{frame} 
-%    \frametitle{Methodology: Suction Boundary Condition}
-%    \vspace{5mm}
-%    \begin{itemize}
-%        \item Suction is modeled as a no-slip wall with a negative normal velocity and uses summation-by-parts operators and simultaneous approximate terms (SATs) to enforce the boundary condition.
-%        \item User-defined local suction speed, $v_{\text{suc}}$, is specified at each node.
-%    \end{itemize}
-%    \centering
-%    \animategraphics[loop, autoplay, width=0.8\linewidth]{30}{GIFs/suction_boundary_}{1}{189}
-%\end{frame}
-%
-%
-%% Methodology: Suction Boundary Condition
-%\begin{frame} 
-%  \frametitle{Methodology: Suction Boundary Condition}
-%  \begin{itemize}
-%    \item The solution vector, $\textbf{Q}_{\text{target}}$, is modified to model suction and is defined as:
-%  \end{itemize} 
-%  \begin{scriptsize}
-%    \[	
-%		\textbf{Q}_{\text{wall}} = \begin{bmatrix}
-%		\vspace{0.3 cm}
-%		\rho \\ \vspace{0.3 cm}
-%		\hspace{0.25 cm} 0 \hspace{0.25 cm}\\ \vspace{0.3 cm}
-%		0 \\ \vspace{0.3 cm}
-%		0 \\ \vspace{0.3 cm}
-%		e
-%		\end{bmatrix}
-%		\rightarrow
-%		\textbf{Q}_{\text{target}} = \begin{bmatrix}
-%		\vspace{0.3 cm}
-%		\rho \\ \vspace{0.3 cm}
-%		\displaystyle \hat{n}_x \cdot \rho \cdot v_{\text{suc}}\\ \vspace{0.3 cm}
-%		\displaystyle \hat{n}_y \cdot \rho \cdot v_{\text{suc}} \\ \vspace{0.3 cm}
-%		\displaystyle \hat{n}_z \cdot \rho \cdot v_{\text{suc}} \\ \vspace{0.3 cm}
-%		e
-%		\end{bmatrix}
-%	\] 
-%  \end{scriptsize}
-%  \begin{itemize}
-%  	\item This boundary condition is enforced by both an inviscid SAT and a viscous SAT
-%  	\begin{itemize}
-%  		 \item The viscous portion has both a viscous flux penalty and a viscous surface penalty
-%  	\end{itemize}
-%  \end{itemize}
-%\end{frame}
-%
-%\begin{frame}
-%    \frametitle{Airfoil Studies}
-%    \begin{itemize}
-%        \item RAE2822 airfoil geometry
-%        \item 6 FFD-volume control point pairs and 1 axial curve
-%        \item Operating conditions:
-%        \begin{itemize}
-%            \item $M = 0.6$
-%            \item $Re = 10 \times 10^6$
-%            \item $C_L = 0.42$
-%        \end{itemize}
-%    \end{itemize}
-%    \vspace{-5mm}
-%    \begin{figure}
-%        \centering
-%        \includegraphics[width=0.35\textwidth]{infiniteFFD.png}
-%        \caption*{Airfoil geometry embedded in a FFD volume}
-%    \end{figure}
-%\end{frame}
-%
-%\begin{frame}{Application of Suction at the Updated Transition Location}
-%    \begin{columns}[T]
-%        \column{.45\textwidth}
-%        \centering
-%        \vspace{5mm}
-%        \includegraphics[height=\textheight, width=\textwidth, keepaspectratio]{updated_transition_0.001_base.png}
-%
-%        \column{.63\textwidth}
-%        \vspace{10mm}
-%        \centering
-%        \animategraphics[loop, autoplay, width=\linewidth]{20}{GIFs/suction1_bg_}{1}{1}
-%    \end{columns}
-%\end{frame}
-%
-%\begin{frame}{Application of Suction at the Updated Transition Location}
-%    \begin{columns}[T]
-%        \column{.45\textwidth}
-%        \centering
-%        \vspace{5mm}
-%        \includegraphics[height=\textheight, width=\textwidth, keepaspectratio]{updated_transition_0.001_base.png}
-%
-%        \column{.63\textwidth}
-%        \vspace{10mm}
-%        \centering
-%        \animategraphics[loop, autoplay, width=\linewidth]{20}{GIFs/suction1_bg_}{1}{61}
-%    \end{columns}
-%\end{frame}
-%
-%\begin{frame}{Application of Suction at the Updated Transition Location}
-%    \addtocounter{framenumber}{-1}
-%    \begin{columns}[T]
-%        \column{.45\textwidth}
-%        \centering
-%        \vspace{5mm}
-%        \includegraphics[height=\textheight, width=\textwidth, keepaspectratio]{updated_transition_0.001_1.png}
-%
-%        \column{.63\textwidth}
-%        \vspace{10mm}
-%        \centering
-%        \animategraphics[loop, autoplay, width=\linewidth]{20}{GIFs/suction2_bg_}{1}{95}
-%    \end{columns}
-%\end{frame}
-%
-%\begin{frame}{Application of Suction at the Updated Transition Location}
-%    \addtocounter{framenumber}{-1}
-%    \begin{columns}[T]
-%        \column{.45\textwidth}
-%        \centering
-%        \vspace{5mm}
-%        \includegraphics[height=\textheight, width=\textwidth, keepaspectratio]{updated_transition_0.001_2.png}
-%
-%        \column{.63\textwidth}
-%        \vspace{10mm}
-%        \centering
-%        \animategraphics[autoplay, width=\linewidth]{20}{GIFs/suction2_bg_}{1}{95}
-%    \end{columns}
-%\end{frame}
-%
-%
-%
-%
-%\begin{frame}{Application of Suction at the Updated Transition Location}
-%    \begin{columns}[T]
-%        \column{.49\textwidth}
-%        \centering
-%        \vspace{5mm}
-%        \includegraphics[height=\textheight, width=\textwidth, keepaspectratio]{dash8-suction-4nodes-upper-01-trim.pdf}
-%        \captionof{figure}{$\mathbf{v_{\text{suc}} = 0.1\% \:V_\infty}$}
-%
-%        \column{.49\textwidth}
-%        \centering
-%        \vspace{5mm}
-%        \includegraphics[height=\textheight, width=\textwidth, keepaspectratio]{dash8-suction-4nodes-upper-05-trim.pdf}
-%        \captionof{figure}{$\mathbf{v_{\text{suc}} = 0.5\% \:V_\infty}$}
-%    \end{columns}
-%\end{frame}
-%
-%\begin{frame}{Application of Suction at the Updated Transition Location}
-%    \vspace{10mm}
-%    \begin{table}[!t]
-%        \centering
-%        \label{tab:dash8-suction-4nodes-upper-trim}
-%        \begin{tabular}{cccc}
-%            \toprule
-%            Configuration & $C_D$ (counts) & $L/D$ & AOA\\
-%            \midrule
-%            \textbf{Baseline} & 54.45 & 77.13 & 1.34$^\circ$\\
-%            \midrule
-%            $\mathbf{v_{\text{suc}} = 0.1\% \:V_\infty}$ \\
-%            Suction at 21\% $x/c$ & 51.06 (-6.22\%) & 82.27 & 1.30$^\circ$\\
-%            Added Suction at 28\% $x/c$ & 47.38 (-13.00\%) & 88.65 & 1.26$^\circ$\\
-%            \midrule
-%            $\mathbf{v_{\text{suc}} = 0.5\% \:V_\infty}$ \\
-%            Suction at 21\% $x/c$ & 46.80 (-14.05\%) & 89.75 & 1.24$^\circ$\\
-%            Added Suction at 34\% $x/c$ & 42.78 (-21.43\%) & 98.17 & 1.19$^\circ$\\
-%            \bottomrule
-%        \end{tabular}
-%    \end{table}
-%\end{frame}
-%
-%\begin{frame}{Optimization with Fixed Suction Boundary Condition}
-%    \begin{itemize}
-%        \item Suction is applied upstream of the transition location and the geometry is then optimized
-%    \end{itemize}
-%    \centering
-%    \animategraphics[loop, autoplay, width=0.8\linewidth]{60}{GIFs/optimization_bg_}{1}{267}
-%\end{frame}
-%
-%\begin{frame}{Optimization with Fixed Suction Boundary Condition}
-%    \textbf{Problem Definition:}
-%    \begin{align*}
-%        \min_{\textbf{X}} \quad \quad &C_D(\textbf{X}) \quad \quad \\
-%        \text{s.t.} \quad \quad
-%            &C_L =  0.42  \\
-%            &A \geq A_{\text{baseline}} \\
-%            &t/c \geq 0.15 (t/c)_{\text{init}}\\
-%    \end{align*}
-%    \vspace{-2mm}
-%    \textbf{Results:}
-%    \begin{table}
-%        \centering
-%        \label{tab:dash8-suction-4nodes-upper-opt}
-%        \begin{tabular}{cccc}
-%            \toprule
-%            Configuration & $C_D$ (counts) & $L/D$ & AOA\\
-%            \midrule 
-%            Baseline & 54.45 & 77.13  & 1.34$^\circ$\\
-%            Optimized & 30.70 (-43.62\%) & 136.83 & 2.03$^\circ$ \\ 
-%            \midrule
-%            Baseline with Suction & 51.06 (-6.22\%) & 82.28 & 1.30$^\circ$\\
-%            Optimized with Suction & 30.57 (-43.86\%) & 137.18 & 2.53$^\circ$\\
-%            \bottomrule
-%        \end{tabular}
-%    \end{table}
-%\end{frame}
-%
-%\begin{frame}{Optimization with Fixed Suction Boundary Condition}
-%    \begin{figure}
-%        \centering
-%        \includegraphics[height=7.5cm, width=\textwidth, keepaspectratio]{dash8-suction-4nodes-upper-opt1.pdf}
-%    \end{figure}
-%\end{frame}
-%
-%\begin{frame}{Application of Suction to a Previously Optimized Geometry}
-%    \begin{itemize}
-%        \item Geometry is first optimized and suction is then applied upstream of the resulting transition location
-%    \end{itemize}
-%    \centering
-%    \animategraphics[loop, autoplay, width=0.8\linewidth]{20}{GIFs/suction+opt_bg_}{1}{189}
-%\end{frame}
-%
-%\begin{frame}{Application of Suction to a Previously Optimized Geometry}
-%    \begin{table}
-%        \centering	
-%        \resizebox{0.5\textwidth}{!}{
-%            \begin{tabular}{cccc}
-%                \toprule
-%            Configuration & $C_D$ (counts) & $L/D$ & AOA \\
-%            \midrule 
-%            Baseline & 54.45 & 77.13 & 1.34$^\circ$ \\
-%            Optimized & 30.70 (-43.62\%) & 136.83 & 2.03$^\circ$ \\
-%            \midrule
-%            $v_{\text{suc}} = 0.1\% \:V_\infty$ & 29.86 (-45.16\%) & 140.68 & 2.03$^\circ$ \\
-%            $v_{\text{suc}} = 0.5\% \:V_\infty$ & 28.43 (-47.79\%) & 147.74 & 2.03$^\circ$ \\
-%            \bottomrule
-%            \end{tabular}
-%        }
-%    \end{table}
-%    \vspace{-3mm}
-%    \begin{figure}
-%        \centering
-%        \includegraphics[height=5.65cm, keepaspectratio]{dash8-opt_suction-4nodes-upper-trim.pdf}
-%    \end{figure}
-%\end{frame}
-%
-%\begin{frame}{Infinite Swept Wing Studies}
-%    \begin{itemize}
-%        \item RAE2822 geometry extruded one chord length at a sweep angle of $25^\circ$.
-%        \item 6 FFD-volume control point pairs and 1 axial curve.
-%        \item Operating conditions:
-%        \begin{itemize}
-%            \item $M = 0.78$
-%            \item $Re = 15 \times 10^6$
-%            \item $C_L = 0.492$
-%        \end{itemize}
-%        \item Optimization Problem Definition:
-%        \begin{align*}
-%            \min_{\textbf{X}} \quad \quad &C_D(\textbf{X}) \quad \quad \\
-%            \text{s.t.} \quad \quad
-%                &C_L = 0.492 \\
-%                &A \geq A_{\text{baseline}} \\
-%                &t/c \geq 0.15 (t/c)_{\text{init}}\\
-%        \end{align*}
-%    \end{itemize}
-%\end{frame}
-%
-%\begin{frame}{Application of Suction to a Previously Optimized Geometry}
-%    \begin{table}
-%        \centering	
-%        \resizebox{0.5\textwidth}{!}{
-%            \begin{tabular}{cccc}
-%                \toprule
-%                Configuration & $C_D$ (counts) & $L/D$ & AOA \\
-%                \midrule 
-%                Baseline & 55.23 & 89.08 & 1.48$^\circ$\\
-%                Optimized & 52.48 (-4.98\%) & 93.75 & 1.61$^\circ$\\ 
-%                \midrule
-%                $v_{\text{suc}} = 0.1\% \:V_\infty$ & 51.37 (-6.99\%) & 95.78 & 1.56$^\circ$\\
-%                $v_{\text{suc}} = 0.5\% \:V_\infty$ & 50.21 (-9.09\%) & 98.00 & 1.53$^\circ$\\
-%                \bottomrule
-%            \end{tabular}
-%        }
-%    \end{table}
-%    \vspace{-3mm}
-%    \begin{figure}
-%        \centering
-%        \includegraphics[height=5.65cm, width=\textwidth, keepaspectratio]{b737-opt_suction-4nodes-lower-opt1.pdf}
-%    \end{figure}
-%\end{frame}
-%
-%%\begin{frame}{Optimization while Varying Suction Extents}
-%%    \begin{itemize}
-%%        \item Suction is applied upstream of the transition location with a suction zone size of $0.5\%c$.
-%%        \item Suction zone size used in the previous case was $1.0\%c$.
-%%    \end{itemize}
-%%    \centering
-%%    \vspace{-5mm}
-%%    \animategraphics[loop, autoplay, width=0.8\linewidth]{30}{GIFs/dash8_extents_swept_}{1}{237}
-%%\end{frame}
-%%
-%%\begin{frame}{Optimization while Varying Suction Extents}
-%%    \centering
-%%    \resizebox{0.5\textwidth}{!}{
-%%        \begin{tabular}{cccc}
-%%            \toprule
-%%            Configuration & $C_D$ (counts) & $L/D$ & AOA \\
-%%            \midrule 
-%%            Baseline & 55.23 & 89.08 & 1.48$^\circ$ \\
-%%            Optimized & 52.48 (-4.98\%) & 93.75 & 1.61$^\circ$ \\
-%%            \midrule
-%%            $0.5\%c$ & 50.99 (-7.66\%) & 96.48 & 1.54$^\circ$ \\
-%%            $1.0\%c$ & 49.97 (-9.58\%) & 98.44 & 1.53$^\circ$ \\
-%%            \bottomrule
-%%        \end{tabular}
-%%    }
-%%    \begin{figure}[!ht]
-%%        \centering
-%%        \includegraphics[height=5.75cm, width=\textwidth, keepaspectratio]{b737-suction-1node-upper-opt3.pdf}
-%%    \end{figure}
-%%\end{frame}
-%
-%\begin{frame}{Conclusions}
-%    \vspace{5mm}
-%    \begin{itemize}
-%        \item The addition of boundary-layer suction to the free-transition optimization framework is effective in delaying transition on airfoils and infinite swept wings through the suppression of both Tollmien-Schlichting and crossflow instabilities.
-%        \item The developed suction methodology effectively captures the underlying physics of suction and can be used in the optimization of hybrid laminar flow control wings.
-%        \item Future work:
-%        \begin{itemize}
-%            \item Achieve a further reduction in drag through the optimization of suction velocity and location, while providing a net decrease in power.
-%            \item Demonstrate this active laminar flow control capability in the context of swept finite wings.
-%        \end{itemize}
-%    \end{itemize}
-%\end{frame}
-%
-%% Methodology: Boundary Condition
-%\begin{frame}[noframenumbering]
-%  \frametitle{Methodology: Boundary Condition}
-%  \vspace{10mm}
-%  This new target value for $\textbf{Q}_{\text{target}}$ is used, and the inviscid portion of the SAT is defined as:
-%  \[
-%  \text{SAT}_{\text{inv\_suction}} = -H_b^{-1}J^{-1}A_\xi^+\left( \textbf{Q} - \textbf{Q}_{\text{target}} \right)
-%  \]
-%  where $H_b$ is the boundary node element of the diagonal norm matrix $H$, 
-%  \[
-%  A_\xi^+ = \frac{A_\xi + |A_\xi|}{2}, \quad A_\xi = \frac{\partial \hat{\textbf{E}}}{\partial \hat{\textbf{Q}}}
-%  \]
-%\end{frame}
-%
-%% Methodology: Suction Boundary Condition
-%\begin{frame}[noframenumbering]
-%  	\frametitle{Methodology: Boundary Condition}
-%	The overall form of the viscous SAT uses a surface penalty and the viscous flux penalty and is defined as:
-%	\[
-%	\centering
-%	\text{SAT}_{\text{suction\_visc\_overall}} = \frac{H_b^{-1}}{Re}\left[\sigma^W (\textbf{Q}-\textbf{Q}_{\text{target}})+ \sigma^V \left(\hat{\textbf{E}}_\text{v} - \hat{\textbf{E}}_\text{v,target}\right)  \right]
-%	\]
-%	where:
-%	\begin{scriptsize}
-%		\[
-%		\centering
-%		\underbrace{\text{SAT}_{\text{visc\_surface}} = \frac{H_b^{-1}\sigma^W}{Re}(\textbf{Q}-\textbf{Q}_{\text{target}})}_{\text{Surface Penalty}}
-%		\hspace{1 cm}
-%		\underbrace{\text{SAT}_{\text{visc\_flux}} = \frac{H_b^{-1}\sigma^V}{Re}\left(\hat{\textbf{E}}_\text{v} - \hat{\textbf{E}}_\text{v,target}\right)}_{\text{Viscous Flux Penalty}}
-%		\]
-%	\end{scriptsize}
-%	\begin{columns}[T]
-%  \column{.49\textwidth}
-%  \raggedright
-%  where:
-%\begin{itemize}
-%    \item \textbf{Q} is the flow variables in the current block
-%    \item $\sigma^W = - \frac{\xi_x^2 + \xi_y^2 + \xi_z^2}{J} \frac{\mu}{2\rho}\text{max}\left(\frac{\gamma}{Pr}, \frac{5}{3} \right)$
-%\end{itemize}
-%
-%  \column{.49\textwidth}
-%  \raggedright
-%  where:
-%\begin{itemize}
-%    \item $\sigma^V = 1$ at the low-side boundary 
-%    \item $\sigma^V = -1$ at the high-side boundary
-%\end{itemize}
-%\end{columns}
-%\end{frame}
+% Methodology: Suction Boundary Condition
+\begin{frame} 
+  \frametitle{Methodology: Suction Boundary Condition}
+  \begin{itemize}
+    \item The solution vector, $\textbf{Q}_{\text{suction}}$, is modified to model suction and is defined as:
+  \end{itemize} 
+  \begin{scriptsize}
+    \[	
+		\textbf{Q}_{\text{no-slip wall}} = \begin{bmatrix}
+		\vspace{0.3 cm}
+		\rho \\ \vspace{0.3 cm}
+		\hspace{0.25 cm} 0 \hspace{0.25 cm}\\ \vspace{0.3 cm}
+		0 \\ \vspace{0.3 cm}
+		0 \\ \vspace{0.3 cm}
+		e
+		\end{bmatrix}
+		\rightarrow
+		\textbf{Q}_{\text{suction}} = \begin{bmatrix}
+		\vspace{0.3 cm}
+		\rho \\ \vspace{0.3 cm}
+		\displaystyle \hat{n}_x \cdot \rho \cdot C_Q \cdot U_\infty \\ \vspace{0.3 cm}
+		\displaystyle \hat{n}_y \cdot \rho \cdot C_Q \cdot U_\infty \\ \vspace{0.3 cm}
+		\displaystyle \hat{n}_z \cdot \rho \cdot C_Q \cdot U_\infty \\ \vspace{0.3 cm}
+		e
+		\end{bmatrix}
+	\] 
+  \end{scriptsize}
+  \begin{itemize}
+  	\item This boundary condition is enforced by both an inviscid SAT and a viscous SAT
+  	\begin{itemize}
+  		 \item[$\diamond$] The viscous portion has both a viscous flux penalty and a viscous surface penalty
+  	\end{itemize}
+  \end{itemize}
+\end{frame}
+
+\begin{frame}
+    \frametitle{Validation: Flat Plate Validation Case}
+    \setbeamerfont{footnote}{size=\tiny}
+    \setcounter{footnote}{0}
+    \vspace{1cm}
+    \begin{itemize}
+    		\item Fehrs\footfullcite{Fehrs2020-qg} performed flat plate cases computationally using the DLR-TAU code with suction applied across the entire surface
+    		\item Compared the computational results with the analytical solution derived by Schlichting\footfullcite{Schlichting-BL-book}
+        \item Operating conditions:
+        \begin{itemize}
+            \item $U_\infty = 40 \text{ m/s}$
+            \item $Re = 6.62 \times 10^6$
+        \end{itemize}
+    \end{itemize}
+\end{frame}
+
+\begin{frame}
+    \frametitle{Validation: Flat Plate Validation Case}   
+    \begin{itemize}
+    		\item Boundary-layer profiles were captured at approximately 80\% chord
+    \end{itemize}	
+    		\centering
+    		\scriptsize
+			\begin{tabular}{ccc}
+			\toprule
+			Case & $C_Q$ & $v_w$ (m/s)\\
+			\midrule 
+			1 & $8.33 \times 10^{-4}$ & - 0.03342 \\
+			2 & $4.16 \times 10^{-3}$ & - 0.16712 \\
+			\bottomrule
+			\end{tabular}		
+    \begin{figure}[!t]
+		\centering
+		\includegraphics[height = 5.5cm, width = \textwidth, keepaspectratio]{fehrs_flat_plate.pdf}
+	\end{figure}
+\end{frame}
+
+% Results: Validation (NACA64A010)
+\begin{frame}
+    \frametitle{Validation: Wind Tunnel LFC Experiments}
+    \setbeamerfont{footnote}{size=\tiny}
+    \setcounter{footnote}{0}
+    \begin{itemize}
+        \item Braslow et al.\footfullcite{Braslow1951} conducted LFC experiments used NACA 64A010 airfoil with a sintered bronze surface 
+        \item Operated at: $M \approx 0.3$, $Re = 6 \times 10^6$, $\alpha = 0^\circ$
+    \end{itemize}
+	\centering
+    \animategraphics[width=0.65\linewidth]{25}{GIFs/frames_}{1}{300}
+    \end{frame}
+
+% Results: Validation (NACA64A010)
+\begin{frame}
+    \frametitle{Validation: Wind Tunnel LFC Experiments}
+    \setbeamerfont{footnote}{size=\tiny}
+    \setcounter{footnote}{0}
+    \begin{itemize}
+        \item Boundary-layer profiles were captured on the upper surface at 75\% chord
+        \item Close agreement between the experimental and computational work
+    \end{itemize}
+    		\centering
+		\only<1>{\includegraphics[height=6.5cm, width = \textwidth, keepaspectratio]{bl_profiles_1.pdf}}
+		\only<2>{\includegraphics[height=6.5cm, width = \textwidth, keepaspectratio]{bl_profiles_2.pdf}}
+		\only<3>{\includegraphics[height=6.5cm, width = \textwidth, keepaspectratio]{bl_profiles.pdf}}
+\end{frame}
+
+
+% Results: Validation (NACA64A010)
+\begin{frame}
+    \frametitle{Validation: Wind Tunnel LFC Experiments}
+    \setbeamerfont{footnote}{size=\tiny}
+    \setcounter{footnote}{0}
+    \begin{itemize}
+        \item Fehrs\footfullcite{Fehrs2020-qg} performed this experiment computationally using the DLR-TAU code
+        \item To match the transition location of the experimental results \textbf{when $C_Q = 0$}, Fehrs used a turbulence intensity of $Tu = 0.6\%$, while the present work uses $Tu = 0.63\%$
+			\centering
+			\only<1>{\includegraphics[height=5cm, width = \textwidth, keepaspectratio]{schwartzberg_extents.pdf}}
+			\only<2>{\includegraphics[height=5cm, width = \textwidth, keepaspectratio]{schwartzberg_extents_points.pdf}}
+    \end{itemize}
+\end{frame}
+
+
+\begin{frame}
+    \frametitle{Suction Applied to an Optimized NLF Geometry}
+
+    \begin{itemize}
+        \item RAE2822 airfoil geometry on a 360 x 120 O-grid
+        \item 11 FFD control point pairs and 1 axial curve
+        \item Estimated A340 operating conditions:
+        \begin{itemize}
+            \item $M = 0.82$
+            \item $Re = 45.34 \times 10^6$
+            \item $\Lambda = 30^\circ$
+            \item $C_L = 0.512$
+        \end{itemize}
+    \end{itemize}
+
+    \vspace{0.3cm}
+
+    \begin{columns}[T, onlytextwidth]
+        % Left column: Equations
+        \begin{column}{0.55\textwidth}
+            \begin{align*}
+                \min_{\textbf{X}} \quad & C_D(\textbf{X}) \\
+                \text{s.t.} \quad & C_L = 0.512  \\
+                & A \geq A_{\text{init}} \\
+                & t/c \geq 0.15 (t/c)_{\text{init}}
+            \end{align*}
+        \end{column}
+
+        % Right column: Figure
+        \begin{column}{0.45\textwidth}
+        \vspace{-2.5cm}
+            \centering
+            \includegraphics[width=\linewidth]{ISW_11FFD.png}
+        \end{column}
+    \end{columns}
+
+\end{frame}
+
+\begin{frame}
+    \frametitle{Suction Applied to an Optimized NLF Geometry}
+    \begin{itemize}
+    		\item The geometry is \textbf{first} optimized using NLF \textbf{without suction}
+    		\item Transition location is analyzed and suction is applied upstream on the leading edge
+        \item Suction is applied on the \textbf{upper and lower surfaces} of the leading edge
+        \end{itemize}
+        \centering
+    \animategraphics[width=0.65\linewidth]{25}{GIFs/infinite_swept_}{1}{178}
+\end{frame}
+
+\begin{frame}
+\frametitle{Suction Applied to an Optimized NLF Geometry}
+\vspace{1cm}
+\begin{columns}[c]
+
+\column{0.55\textwidth}
+\centering
+{\scriptsize
+\setlength{\tabcolsep}{3pt}
+
+\begin{tabular}{ccc}
+\toprule
+Configuration & $C_D$ & L/D \\
+\midrule
+Baseline & 70.8 & 72.4 \\
+Turbulent Optimized & 66.5 & 77.1 \\
+NLF Optimized & 62.4 (-5.7\%) & 82.0 \\
+\midrule
+$C_Q = 0.0001$ & 59.2 (-10.9\%) & 87.7 \\
+$C_Q = 0.0005$ & 57.3 (-13.8\%) & 92.2 \\
+$C_Q = 0.0010$ & 56.6 (-14.9\%) & 94.4 \\
+\bottomrule
+\end{tabular}
+}
+
+\column{0.50\textwidth}
+\centering
+\includegraphics[width=\linewidth, keepaspectratio]{a340-transition-plot1.pdf}
+
+\end{columns}
+\end{frame}
+
+\begin{frame}
+    \frametitle{Suction at the Updated Transition Location}
+    \begin{itemize}
+    		\item The transition location is analyzed, and suction is applied upstream, with an extent of 3\% chord, on \textbf{both the upper and lower surfaces}
+        \item Suction is \textbf{still} applied on the upper and lower surface of the leading edge
+        \item This is a \textbf{repeatable process} to stabilize the boundary layer where necessary
+        \end{itemize}
+    \centering
+    \animategraphics[width=0.65\linewidth]{25}{GIFs/infinite_swept_}{178}{300}
+\end{frame}
+
+\begin{frame}
+	\frametitle{Suction at the Updated Transition Location}	
+\centering
+\begin{figure}[!t]
+\centering
+\includegraphics[height = 5cm, width = \textwidth, keepaspectratio]{a340_suction2.png}
+\end{figure}
+\scriptsize
+\begin{tabular}{cccc}
+\toprule
+\multirow{2}{*}{Suction Coefficient} & \multicolumn{2}{c}{Additional Suction Location (x/c)} & \multirow{2}{*}{$C_D$ (counts)} \\
+& Upper Surface     & Lower Surface    & \\
+\midrule
+$C_Q = 0.0001$ & 12.0\% -- 15.0\% & 2.5\% -- 3.7\% &  58.46 \textbf{(-12.1\%)} \\
+$C_Q = 0.0005$ & 16.5\% -- 19.5\% & 3.5\% -- 6.5\% & 55.71 \textbf{(-16.2\%)}  \\
+$C_Q = 0.0010$ & 18.0\% -- 21.0\% & 5.3\% -- 8.3\% & 53.79 \textbf{(-19.1\%)}  \\
+\bottomrule
+\end{tabular}
+\end{frame}
+
+% Conclusions
+\begin{frame}
+    \frametitle{Conclusions}
+    \begin{itemize}
+        \item Validated a boundary-layer suction methodology showing \textbf{close agreement with experimental flat plate and airfoil cases}
+        \item At high Reynolds number and sweep angle combinations:
+        \begin{itemize}
+        		\item[$\diamond$] NLF alone offers a \textbf{limited (6\%) reduction in profile drag}
+        		\item[$\diamond$] Suction offers \textbf{up to a 19\% reduction in profile drag}
+        \end{itemize}         
+        
+        \item Results demonstrate the strong potential of HLFC to be used at operating conditions \textbf{beyond what is achievable with NLF}
+    \end{itemize}
+    Future work:
+    \begin{itemize}
+    		\item Extend framework to finite wings to capture spanwise and planform effects
+    		\item Optimize suction location and power to balance drag reduction and energy cost
+    \end{itemize}
+        
+\end{frame}
 
 \end{document}
 
-% ORIGINAL CODE BEGINS
 
-%\documentclass{beamer}
-%
-%%=====================================================================
-%% Theme
-%\usetheme{CFD}
-%%=====================================================================
-%
-%%=====================================================================
-%% Packages
-%\usepackage[utf8]{inputenc}
-%\usepackage{graphicx}
-%\usepackage{tikz}
-%        \usetikzlibrary{decorations.fractals}
-%\usepackage{booktabs}
-%\usepackage[english]{babel}
-%\usepackage[font=scriptsize]{caption}
-%        \captionsetup[figure]{labelformat=empty}
-%\usepackage[font=scriptsize]{subcaption}
-%        \captionsetup{font=scriptsize,labelfont=scriptsize}
-%\usepackage[absolute,overlay]{textpos}
-%\usepackage{amsmath,bm}
-%\usepackage{mathtools}
-%\usepackage{color}
-%\usepackage[absolute,overlay]{textpos}
-%\usepackage{animate}
-%\usepackage{xcolor} % For text coloring
-%
-%
-%%=====================================================================
-%
-%%=====================================================================
-%% Custom Commands
-%
-%% Adjust footnote position
-%\newcommand\blfootnote[1]{%
-%  \begingroup
-%  \renewcommand\thefootnote{}\footnote{#1}%
-%  \addtocounter{footnote}{-1}%
-%  \endgroup
-%}
-%
-%\renewcommand{\footnoterule}{%
-%  \noindent\hspace{9pt}\rule{0.5\textwidth}{.4pt}
-%  \vspace{-1pt}
-%}
-%
-%\setbeamertemplate{footnote}{
-%  \hspace*{0.3cm}%
-%  \insertfootnotemark
-%  \parbox[b][0.5cm]{0.9\textwidth}{
-%    \insertfootnotetext%
-%  }%
-%  \vspace{1pt}
-%}
-%
-%% Transparent hidden bullets
-%\setbeamercovered{transparent}
-%%=====================================================================
-%
-%
-%%=====================================================================
-%% Author and Institute
-%\author{Justin Pascual}
-%\newcommand{\otherauthor}{\null}
-%\newcommand{\designation}[1]{Computational Aerodynamics Lab}
-%\institute{University of Toronto Institute for Aerospace Studies}
-%%=====================================================================
-%% Title, Event, and Date
-%\title{Development of an Aerodynamic Shape
-%Optimization Capability with Active Laminar
-%Flow Control and Application to Wings and
-%Aircraft}
-% \subtitle{Supervised by: Dr. David Zingg}
-%\def\course{SciTech 2025}
-%\date{January 6, 2025}
-%%=====================================================================
-%
-%
-%%=====================================================================
-%% Document
-%\begin{document}
-%
-%\normalsize % default font size
-%
-%%=========================
-%% Title Frame
-%\begin{frame}
-%  \maketitle
-%  \vfill
-%\end{frame}
-%
-%%=========================
-%% Main Body
-%
-%% Place the U of T Logo on bottom-left of slides
-%\setbeamertemplate{logo}{
-%  \pgfputat{\pgfxy(-12.3,-0.2)}{
-%    \pgfbox[center,base]{
-%      \includegraphics[width=1.1cm]{Logos/uoft_logo}}}}
-%
-%% Motivation
-%\begin{frame} 
-%  \frametitle{Motivation and Design Challenges}
-%  	\begin{itemize}
-%  		\setlength\itemsep{1.5em}
-%		\item The projected growth of the commercial aviation industry motivates aircraft design to reduce emissions
-%		\item As air flows over a wing, it transitions from laminar to turbulent, with turbulent flow contributing more viscous drag
-%		\item Flow control methods are used to delay the transition to turbulence using both active and passive means
-%		\item Limited research has been done in the numerical optimization of hybrid laminar flow control (HLFC)
-%	\end{itemize}
-%\end{frame}
-%
-%% Background: Transition Mechanisms
-%\begin{frame} 
-%  \frametitle{Background: Transition Mechanisms}
-%\end{frame}
-%
-%% Background: State of HLFC
-%\begin{frame} 
-%  \frametitle{Background: Review of Hybrid Laminar Flow Control}
-%  \begin{itemize}
-%  	\item asdf
-%  \end{itemize}
-%\end{frame}
-%
-%% Objectives
-%\begin{frame}
-%	\frametitle{Objectives}
-%	\begin{itemize}
-%		\setlength\itemsep{1.5em}
-%		\item To develop and integrate boundary-layer suction into aerodynamic shape optimization.
-%		\item Obtain a reduction of drag through the optimization of suction velocity and location while providing a net decrease in power.
-%		\item Apply the resulting capability to the design of wings on high-speed high sweep aircraft.
-%	\end{itemize}
-%\end{frame}
-%
-%% Methodology: Aerodynamic Shape Optimization
-%\begin{frame} 
-%  \frametitle{Methodology: Aerodynamic Shape Optimization}
-%  \begin{itemize}
-%  	\item Performed using the University of Toronto's high-fidelity aerodynamic shape optimization framework, Jetstream, with the following components:
-%  	\begin{itemize}
-%  		\item Newton-Krylov-Schur RANS-based flow solver 
-%  		\item SA-sLM2015cc transition-prediction model 
-%  		\item Gradient-based optimization algorithm - SNOPT
-%  		\item Geometry control technique using axial and free-form deformation (FFD)
-%  		\item Suction boundary condition 
-%  	\end{itemize}
-%  \end{itemize}
-%\end{frame}
-%
-%% Methodology: Transition Prediction Model
-%\begin{frame} 
-%  \frametitle{Methodology: Transition Prediction Model}
-%  \textbf{SA-sLM2015cc Transition Model (Piotrowski and Zingg \footnotemark):}
-%  \begin{itemize}
-%    	\setlength\itemsep{1.5em}
-%  	\item Based on the $\gamma-Re_{\theta t}$ model for TS and CF instabilities (Langtry and Menter, 2015)
-%  	
-%  	\item Consists of two transport equations; one for momentum-thickness Reynolds number ($Re_{\theta t}$) and one for intermittency ($\gamma$) 	
-%  	
-%  	\item Coupled with the one-equation Spalart-Allmaras (SA) turbulence model through the $\gamma$ term, where $\gamma$ scales the SA model production term:
-%  	 	\[
-%  		\tilde{P}_{\tilde{\nu}} = \gamma P_{\tilde{\nu}}
-%  		\]
-%  \end{itemize}
-%
-%\end{frame}
-%
-%% Methodology: Suction Boundary Condition
-%\begin{frame} 
-%  \frametitle{Methodology: Suction Boundary Condition}
-%  \begin{itemize}
-%  	\item Suction is modelled as a no-slip wall with a negative normal velocity and uses summation-by-parts operators and simultaneous approximate terms (SATs) to enforce a boundary condition.
-%  	\item User-defined local suction speed, $v_{\text{suc}}$, is specified at each node.
-%  \end{itemize}
-%    \centering
-%    \animategraphics[loop, autoplay, width=0.8\linewidth]{10}{GIFs/suction_boundary_}{1}{189}
-%    % Syntax:
-%    % {frame rate} {base filename} {start frame number} {end frame number}
-%\end{frame}
-%
-%% Methodology: Suction Boundary Condition
-%\begin{frame} 
-%  \frametitle{Methodology: Suction Boundary Condition}
-%  \begin{itemize}
-%	\item The solution vector, $\textbf{Q}_{\text{target}}$ is modified to model suction and is defined as: \newline
-%	\end{itemize} 
-%	\begin{scriptsize}
-%		\[	
-%			\textbf{Q}_{\text{target}} = \begin{bmatrix}
-%			\vspace{0.3 cm}
-%			\rho \\ \vspace{0.3 cm}
-%			\displaystyle \frac{\frac{\partial \xi}{\partial x} \cdot v_{\text{suc}} \cdot \rho}{\sqrt{\left(\frac{\partial \xi}{\partial x}\right)^2+\left(\frac{\partial \xi}{\partial y}\right)^2 + \left(\frac{\partial \xi}{\partial z}\right)^2}} \\ \vspace{0.3 cm}
-%			\displaystyle \frac{\frac{\partial \xi}{\partial y} \cdot v_{\text{suc}} \cdot \rho}{\sqrt{\left(\frac{\partial \xi}{\partial x}\right)^2+\left(\frac{\partial \xi}{\partial y}\right)^2 + \left(\frac{\partial \xi}{\partial z}\right)^2}} \\ \vspace{0.3 cm}
-%			\displaystyle \frac{\frac{\partial \xi}{\partial z} \cdot v_{\text{suc}} \cdot \rho}{\sqrt{\left(\frac{\partial \xi}{\partial x}\right)^2+\left(\frac{\partial \xi}{\partial y}\right)^2 + \left(\frac{\partial \xi}{\partial z}\right)^2}} \\ \vspace{0.3 cm}
-%			e
-%			\end{bmatrix}
-%		\] 
-%	 \end{scriptsize}
-%\end{frame}
-%
-%% Methodology: Suction Boundary Condition
-%\begin{frame}
-%  	\frametitle{Methodology: Boundary Condition}
-%	This new target value for $\textbf{Q}_{\text{target}}$ is used and the inviscid portion of the SAT is defined as:  \\
-%	\[
-%	\text{SAT}_{\text{inv\_suction}} = -H_b^{-1}J^{-1}A_\xi^+\left( \textbf{Q} - \textbf{Q}_{\text{target}} \right)
-%	\] \newline
-%	where $H_b$ is the boundary node element of the diagonal norm matrix $H$, 
-%	\[
-%	A_\xi^+ = \dfrac{A_\xi + |A_\xi|}{2}, \hspace{0.5 cm} A_\xi = \dfrac{\partial \hat{\textbf{E}}}{\partial \hat{\textbf{Q}}}
-%	\]
-%\end{frame}
-%
-%% Methodology: Suction Boundary Condition
-%\begin{frame}
-%  	\frametitle{Methodology: Boundary Condition}
-%	The overall form of the viscous SAT uses a surface penalty and the viscous flux penalty and is defined as:
-%	\[
-%	\centering
-%	\text{SAT}_{\text{suction\_visc\_overall}} = \frac{H_b^{-1}}{Re}\left[\sigma^W (\textbf{Q}-\textbf{Q}_{\text{target}})+ \sigma^V \left(\hat{\textbf{E}}_\text{v} - \hat{\textbf{E}}_\text{v,target}\right)  \right]
-%	\]
-%	where:
-%	\begin{scriptsize}
-%		\[
-%		\centering
-%		\underbrace{\text{SAT}_{\text{visc\_surface}} = \frac{H_b^{-1}\sigma^W}{Re}(\textbf{Q}-\textbf{Q}_{\text{target}})}_{\text{Surface Penalty}}
-%		\hspace{1 cm}
-%		\underbrace{\text{SAT}_{\text{visc\_flux}} = \frac{H_b^{-1}\sigma^V}{Re}\left(\hat{\textbf{E}}_\text{v} - \hat{\textbf{E}}_\text{v,target}\right)}_{\text{Viscous Flux Penalty}}
-%		\]
-%	\end{scriptsize}
-%\end{frame}
-%
-%
-%\begin{frame}{Single Application of Suction}
-%    \centering
-%    \animategraphics[loop, autoplay, width=0.8\linewidth]{10}{GIFs/suction1_}{1}{61}
-%    % Syntax:
-%    % {frame rate} {base filename} {start frame number} {end frame number}
-%\end{frame}
-%
-%\begin{frame}{Sequential Application of Suction}
-%    \centering
-%    \animategraphics[loop, autoplay, width=0.8\linewidth]{10}{GIFs/suction2_}{1}{95}
-%    % Syntax:
-%    % {frame rate} {base filename} {start frame number} {end frame number}
-%\end{frame}
-%
-%\begin{frame}{Application of Suction to an Optimized Geometry}
-%    \centering
-%    \animategraphics[loop, autoplay, width=0.8\linewidth]{20}{GIFs/suction+opt_}{1}{189}
-%    % Syntax:
-%    % {frame rate} {base filename} {start frame number} {end frame number}
-%\end{frame}
-%
-%\begin{frame}{Optimization with Suction Boundary Condition}
-%    \centering
-%    \animategraphics[loop, autoplay, width=0.8\linewidth]{20}{GIFs/optimization_}{1}{267}
-%    % Syntax:
-%    % {frame rate} {base filename} {start frame number} {end frame number}
-%\end{frame}
-%
-%\begin{frame}{Optimization with Suction Boundary Condition}
-%    \centering
-%    \animategraphics[loop, autoplay, width=0.8\linewidth]{20}{GIFs/extents_}{1}{231}
-%    % Syntax:
-%    % {frame rate} {base filename} {start frame number} {end frame number}
-%\end{frame}
-%
-%
-%
-%% Conclusions
-%\begin{frame} 
-%  \frametitle{Conclusions}
-%\end{frame}
-%
-%
-%
-%
-%
-%
-%
-%
-%\end{document}
-%%=====================================================================
-%
-%%%% Local Variables:
-%%%% mode: latex
-%%%% TeX-master: t
-%%%% End:

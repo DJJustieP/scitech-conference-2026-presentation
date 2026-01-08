@@ -1,0 +1,235 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{nty/global//global/global/global}
+    \entry{Braslow1951}{report}{}{}
+      \name{author}{4}{}{%
+        {{hash=848f15d37454e8dfecaf5ba249622c00}{%
+           family={Braslow},
+           familyi={B\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod}}}%
+        {{hash=0820211fa7c42df32d6acc583d58d05a}{%
+           family={Burrows},
+           familyi={B\bibinitperiod},
+           given={D.},
+           giveni={D\bibinitperiod}}}%
+        {{hash=b922f732d842334edcb80131403cfaf3}{%
+           family={Tetervin},
+           familyi={T\bibinitperiod},
+           given={N.},
+           giveni={N\bibinitperiod}}}%
+        {{hash=ce310595d6360984eaecfef2dd5b49b5}{%
+           family={Visconti},
+           familyi={V\bibinitperiod},
+           given={F.},
+           giveni={F\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {NACA}%
+      }
+      \strng{namehash}{7ed1bb340534328ebfe1e3dfc9f40f64}
+      \strng{fullhash}{92c7fc0b62a8f0ad3054791409e3d3f9}
+      \strng{fullhashraw}{92c7fc0b62a8f0ad3054791409e3d3f9}
+      \strng{bibnamehash}{7ed1bb340534328ebfe1e3dfc9f40f64}
+      \strng{authorbibnamehash}{7ed1bb340534328ebfe1e3dfc9f40f64}
+      \strng{authornamehash}{7ed1bb340534328ebfe1e3dfc9f40f64}
+      \strng{authorfullhash}{92c7fc0b62a8f0ad3054791409e3d3f9}
+      \strng{authorfullhashraw}{92c7fc0b62a8f0ad3054791409e3d3f9}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{number}{Report 1025}
+      \field{title}{Experimental and Theoretical Studies of Area Suction for the Control of the Laminar Boundary Layer on an NACA 64A010 Airfoil}
+      \field{type}{techreport}
+      \field{year}{1951}
+    \endentry
+    \entry{Fehrs2020-qg}{incollection}{}{}
+      \name{author}{1}{}{%
+        {{hash=849760fe383bc35bc813e0c000758d09}{%
+           family={Fehrs},
+           familyi={F\bibinitperiod},
+           given={Michael},
+           giveni={M\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Cham}%
+      }
+      \list{publisher}{1}{%
+        {Springer International Publishing}%
+      }
+      \strng{namehash}{849760fe383bc35bc813e0c000758d09}
+      \strng{fullhash}{849760fe383bc35bc813e0c000758d09}
+      \strng{fullhashraw}{849760fe383bc35bc813e0c000758d09}
+      \strng{bibnamehash}{849760fe383bc35bc813e0c000758d09}
+      \strng{authorbibnamehash}{849760fe383bc35bc813e0c000758d09}
+      \strng{authornamehash}{849760fe383bc35bc813e0c000758d09}
+      \strng{authorfullhash}{849760fe383bc35bc813e0c000758d09}
+      \strng{authorfullhashraw}{849760fe383bc35bc813e0c000758d09}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Notes on Numerical Fluid Mechanics and Multidisciplinary Design}
+      \field{series}{Notes on numerical fluid mechanics and multidisciplinary design}
+      \field{title}{Boundary Layer Suction Modeling based on the {DLR} {TAU-code} Effusion Mass Flux Boundary Condition}
+      \field{year}{2020}
+      \field{pages}{175\bibrangedash 184}
+      \range{pages}{10}
+    \endentry
+    \entry{piotrowski_compressibility_2023}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=4e2e72a4d3e7a888f1b96b2103b5c85d}{%
+           family={Piotrowski},
+           familyi={P\bibinitperiod},
+           given={M.G.H.},
+           giveni={M\bibinitperiod}}}%
+        {{hash=db0934cefe0b8cacb43de94a71c23fe8}{%
+           family={Zingg},
+           familyi={Z\bibinitperiod},
+           given={D.W.},
+           giveni={D\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{822914dc912b704b4cc66dbbc7c9255f}
+      \strng{fullhash}{822914dc912b704b4cc66dbbc7c9255f}
+      \strng{fullhashraw}{822914dc912b704b4cc66dbbc7c9255f}
+      \strng{bibnamehash}{822914dc912b704b4cc66dbbc7c9255f}
+      \strng{authorbibnamehash}{822914dc912b704b4cc66dbbc7c9255f}
+      \strng{authornamehash}{822914dc912b704b4cc66dbbc7c9255f}
+      \strng{authorfullhash}{822914dc912b704b4cc66dbbc7c9255f}
+      \strng{authorfullhashraw}{822914dc912b704b4cc66dbbc7c9255f}
+      \field{extraname}{1}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{This paper presents progress towards a transition modelling capability for use in the numerical solution of the Reynolds-averaged Navier-Stokes equations that provides accurate predictions for transonic ﬂows and is thus suitable for use in the design of wings for aircraft ﬂying at transonic speeds. To this end, compressibility corrections are developed and investigated to extend commonly used empirical correlations to transonic ﬂight conditions while retaining their accuracy at low speeds. A compressibility correction for Tollmien-Schlichting instabilities is developed and applied to a smooth local correlation-based transition model and a stationary crossﬂow instability compressibility correction is included by adding a new crossﬂow source term function. Two- and three-dimensional transonic transition test cases demonstrate that the Tollmien-Schlichting compressibility correction produces substantially improved agreement with the experimental transition locations, particularly for higher Reynolds number applications where the eﬀects of ﬂow compressibility are expected to be more significant, such as the NASA CRM-NLF wing-body conﬁguration, while the crossﬂow compressibility correction prevents an inaccurate, upstream transition front. The compressibility corrections and modiﬁcations do not signiﬁcantly aﬀect the numerical behaviour of the model, which provides an eﬃcient alternative to non-local and higher-ﬁdelity approaches, and can be applied to other transport-equation-based transition models with low-speed empirical correlations without aﬀecting their predictive capability in the incompressible regime.}
+      \field{issn}{0001-9240, 2059-6464}
+      \field{journaltitle}{The Aeronautical Journal}
+      \field{month}{7}
+      \field{number}{1313}
+      \field{title}{Compressibility Corrections to Extend a Smooth Local Correlation-based Transition Model to Transonic Flows}
+      \field{urlday}{18}
+      \field{urlmonth}{5}
+      \field{urlyear}{2024}
+      \field{volume}{127}
+      \field{year}{2023}
+      \field{urldateera}{ce}
+      \field{pages}{1141\bibrangedash 1170}
+      \range{pages}{30}
+      \verb{doi}
+      \verb 10.1017/aer.2022.105
+      \endverb
+      \verb{file}
+      \verb Piotrowski and Zingg - 2023 - Compressibility corrections to extend a smooth loc.pdf:C\:\\Users\\Justin Pascual\\Zotero\\storage\\CTHW37CC\\Piotrowski and Zingg - 2023 - Compressibility corrections to extend a smooth loc.pdf:application/pdf
+      \endverb
+    \endentry
+    \entry{piotrowski_smooth_2021}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=32e297fb75d80ef00407ccfcd8f49efe}{%
+           family={Piotrowski},
+           familyi={P\bibinitperiod},
+           given={Michael\bibnamedelimb G.\bibnamedelimi H.},
+           giveni={M\bibinitperiod\bibinitdelim G\bibinitperiod\bibinitdelim H\bibinitperiod}}}%
+        {{hash=4b6d488c8d4d345416c88884db4fdf27}{%
+           family={Zingg},
+           familyi={Z\bibinitperiod},
+           given={David\bibnamedelima W.},
+           giveni={D\bibinitperiod\bibinitdelim W\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{d03d14c02561a9a98428f749aa249d65}
+      \strng{fullhash}{d03d14c02561a9a98428f749aa249d65}
+      \strng{fullhashraw}{d03d14c02561a9a98428f749aa249d65}
+      \strng{bibnamehash}{d03d14c02561a9a98428f749aa249d65}
+      \strng{authorbibnamehash}{d03d14c02561a9a98428f749aa249d65}
+      \strng{authornamehash}{d03d14c02561a9a98428f749aa249d65}
+      \strng{authorfullhash}{d03d14c02561a9a98428f749aa249d65}
+      \strng{authorfullhashraw}{d03d14c02561a9a98428f749aa249d65}
+      \field{extraname}{2}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{0001-1452, 1533-385X}
+      \field{journaltitle}{AIAA Journal}
+      \field{month}{2}
+      \field{number}{2}
+      \field{title}{Smooth {Local} {Correlation}-{Based} {Transition} {Model} for the {Spalart}–{Allmaras} {Turbulence} {Model}}
+      \field{urlday}{21}
+      \field{urlmonth}{5}
+      \field{urlyear}{2024}
+      \field{volume}{59}
+      \field{year}{2021}
+      \field{urldateera}{ce}
+      \field{pages}{474\bibrangedash 492}
+      \range{pages}{19}
+      \verb{doi}
+      \verb 10.2514/1.J059784
+      \endverb
+      \verb{file}
+      \verb Piotrowski and Zingg - 2021 - Smooth Local Correlation-Based Transition Model fo.pdf:C\:\\Users\\Justin Pascual\\Zotero\\storage\\8XM3TL3I\\Piotrowski and Zingg - 2021 - Smooth Local Correlation-Based Transition Model fo.pdf:application/pdf
+      \endverb
+    \endentry
+    \entry{Schlichting-BL-book}{book}{}{}
+      \name{author}{2}{}{%
+        {{hash=ef416ea9bab03597ceffb716de9e0996}{%
+           family={Schlichting},
+           familyi={S\bibinitperiod},
+           given={H},
+           giveni={H\bibinitperiod}}}%
+        {{hash=68833a6be38146ead3efea7306af11e0}{%
+           family={Gersten},
+           familyi={G\bibinitperiod},
+           given={K.},
+           giveni={K\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Berlin}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{19222764132ed1c1e50e8ee14782eeb5}
+      \strng{fullhash}{19222764132ed1c1e50e8ee14782eeb5}
+      \strng{fullhashraw}{19222764132ed1c1e50e8ee14782eeb5}
+      \strng{bibnamehash}{19222764132ed1c1e50e8ee14782eeb5}
+      \strng{authorbibnamehash}{19222764132ed1c1e50e8ee14782eeb5}
+      \strng{authornamehash}{19222764132ed1c1e50e8ee14782eeb5}
+      \strng{authorfullhash}{19222764132ed1c1e50e8ee14782eeb5}
+      \strng{authorfullhashraw}{19222764132ed1c1e50e8ee14782eeb5}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{isbn}{978-3-662-52917-1}
+      \field{title}{Boundary-Layer Theory (9th Ed.)}
+      \field{year}{2017}
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+
