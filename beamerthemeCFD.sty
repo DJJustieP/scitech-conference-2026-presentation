@@ -1,0 +1,167 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{beamerthemeAR}[2010/02/06 AR beamer theme]
+
+\mode<presentation>
+
+% DEFINE COLORS. ---------------------------------------------------------------
+\definecolor{main}{RGB}{64, 64, 64}
+\definecolor{background}{RGB}{239, 239, 239}
+\definecolor{bgcolor}{RGB}{6, 41, 88}
+\definecolor{handoutbgcolor}{rgb}{0.85,0.85,0.85}
+
+\definecolor{alert}{RGB}{150, 0, 0}
+\definecolor{example}{RGB}{0, 100, 0}
+
+
+% CUSTOMIZE STRUCTURE ELEMENTS. ------------------------------------------------
+\setbeamertemplate{blocks}[default]
+
+\setbeamercolor{block title}{bg=example!80!background, fg=background}
+\setbeamercolor{block body}{bg=example!10!background, fg=main}
+
+\setbeamercolor{block title alerted}{bg=alert, fg=background}
+\setbeamercolor{block body alerted}{bg=alert!10!background, fg=main}
+
+\setbeamercolor{block title example}{bg=example, fg=background}
+\setbeamercolor{block body example}{bg=example!10!background, fg=main}
+
+\setbeamertemplate{section in toc}[square]
+\setbeamertemplate{subsection in toc}[square]
+
+\setbeamertemplate{itemize items}[circle]
+\setbeamertemplate{itemize subitem}[circle]
+
+%\setbeamertemplate{itemize/enumerate body begin}{\normal}
+\setbeamertemplate{itemize/enumerate subbody begin}{\scriptsize}
+
+%\setbeamerfont{author}{size=\tiny}
+\setbeamerfont{date}{size=\large}
+\setbeamerfont{example text}{series=\bfseries}
+\setbeamerfont{section}{series=\bfseries}
+%\setbeamercolor{structure}{fg=Red}
+%\setbeamercolor{structure}{fg=gray}
+%\definecolor{toccolor}{rgb}{0.2,0.2,0.2}
+\setbeamercolor{structure}{fg=black}
+\setbeamercolor{title}{fg=black}
+
+\setbeamerfont{title}{series=\bfseries}
+
+\setbeamersize{text margin left=0.5cm} 
+\setbeamersize{text margin right=0.3cm} 
+
+% disable navigation symbols (who uses these anyway?)
+\setbeamertemplate{navigation symbols}{}
+
+\definecolor{textcolor}{rgb}{0.90,0.90,0.90}
+%\definecolor{textcolor}{rgb}{1,1,1}
+\setbeamercolor{normal text}{fg=black}
+%\setbeamercolor{normal text}{fg=white}
+
+% frame
+\setbeamercolor{frametitle}{fg=textcolor}
+\setbeamerfont{frametitle}{series=\mdseries,size=\large}
+\setbeamerfont{framesubtitle}{series=\mdseries,size=\large}
+\setbeamertemplate{frametitle}
+{
+  %\ifbeamer@plainframe
+  %\else
+    \vspace{-0.45cm}
+	\hspace{-0.1cm}
+        \insertframetitle
+        \hfill\tiny\insertsection
+%	\hfill\tiny\inserttitle
+    %\vspace{.30cm}
+  %\fi
+}
+
+% headline
+\setbeamercolor{headline}{fg=black}
+\setbeamertemplate{headline}{
+  %\ifbeamer@plainframe
+  %\else
+    \vspace{7mm}
+    %\leavevmode\tiny%
+  %\fi
+}
+
+% title page with ZBH image
+\setbeamertemplate{title page}{
+  \vspace{3mm}
+  \begin{flushright}
+	  {\LARGE\inserttitle}\\[0.20cm]
+	  {\scriptsize\insertsubtitle}
+	  %\hfill\rule{0.60\textwidth}{1pt}\\
+	  %\scriptsize\course
+  \end{flushright}
+  \vspace{1.5cm}
+  \begin{columns}
+  \begin{column}{.40\textwidth}
+    %\pgfimage[width=\textwidth]{house}
+  \end{column}
+  \begin{column}{.60\textwidth}%{.50\textwidth}
+    \flushright
+    \textbf{\small\insertauthor {\otherauthor}}\\
+	\textit{\scriptsize\designation}\\[2mm]
+	\text{\scriptsize\insertinstitute}\\
+    %\scriptsize
+    %\fontsize{6pt}{7pt}\selectfont%
+    %\addresstext
+  \end{column}
+  \end{columns}
+  \normalsize
+}
+
+% footer with name, date and page numbers
+\setbeamercolor{footline}{fg=lightgray}
+\setbeamertemplate{footline}{
+  %\ifbeamer@plainframe
+  %\else
+    \leavevmode\tiny%
+    %\hspace*{2mm}%
+    %\makebox[4cm][l]{\insertauthor}%
+	\hfill \course 
+	\hfill \insertauthor
+	\hfill \insertdate
+    \hfill\insertframenumber/\inserttotalframenumber%
+%	\hfill \insertframenavigationsymbol \insertslidenavigationsymbol
+	\hspace*{2mm}%
+    \vspace{1mm}%
+  %\fi
+}
+
+% use ZBH slide layout template as background image
+
+%\definecolor{bgcolor}{rgb}{0.1,0.20,0.35}
+%\definecolor{bgcolor}{RGB}{6, 41, 88}
+
+\definecolor{framebg}{rgb}{0.00,0.075,0.15}
+%\setbeamercolor{background canvas}{bg=white}
+
+\setbeamertemplate{background} {
+	\begin{tikzpicture}
+		\fill[color=bgcolor] (0,0) rectangle (\paperwidth, -0.09\paperheight);
+		\fill[color=gray] (0, -0.09\paperheight) rectangle (\paperwidth, -0.093\paperheight);
+		\fill[color=bgcolor] (0, -0.96\paperheight) rectangle (\paperwidth, -1.0\paperheight);
+	\end{tikzpicture}
+}
+
+
+\mode<handout>
+{
+	\setbeamercolor{frametitle}{fg=black}
+	\setbeamercolor{footline}{fg=darkgray}
+	\setbeamertemplate{background} {
+		\begin{tikzpicture}
+			\fill[color=handoutbgcolor] (0,0) rectangle (\paperwidth, -0.09\paperheight);
+			\fill[color=lightgray] (0, -0.09\paperheight) rectangle (\paperwidth, -0.093\paperheight);
+			\fill[color=gray] (0, -0.956\paperheight) rectangle (\paperwidth, -0.958\paperheight);
+		\end{tikzpicture}
+	}
+}
+
+\setbeamercolor{button}{bg=white,fg=blue}
+\setbeamertemplate{button}{\tikz \node[inner sep=0pt]{\insertbuttontext};}
+
+
+\mode<all>
+  
